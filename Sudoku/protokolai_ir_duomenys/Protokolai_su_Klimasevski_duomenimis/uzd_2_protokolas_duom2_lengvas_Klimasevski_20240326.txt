@@ -1,0 +1,1273 @@
+2 uzduotis. 8 variantas. A. Klimasevski. 1 kursas. 5 grupe. 1 pogrupis.
+
+Salyga. Sudoku. Parasyti programa, isprendziancia Sudoku.
+
+Veikimas. Algoritmas pradeda nuo langelio X=1, Y=1 ir keliauja iki eilutes galo X=9.
+Taip pereinamaos visos eilutes iki kol yra pasiekiamas langelis X=9, Y=9. 
+Jei sprendinys rastas, programa baigiasi.
+
+
+PIRMA DALIS. Duomenys.
+
+   Duomenu failo pavadinimas: "duom2_lengvas_Klimasevski_2024_03_26.txt".
+   Nuskaityti pradiniai duomenys:
+
+ Y ^
+   |
+ 9 | 0 0 0  0 0 3  0 0 7 
+ 8 | 0 9 3  6 0 2  1 0 0 
+ 7 | 2 7 0  0 8 0  4 0 0 
+   |
+ 6 | 3 2 9  0 1 0  0 4 0 
+ 5 | 0 0 0  3 5 9  0 0 0 
+ 4 | 0 5 0  0 4 0  9 3 8 
+   |
+ 3 | 0 0 2  0 6 0  0 7 1 
+ 2 | 0 0 7  8 0 5  2 6 0 
+ 1 | 6 0 0  1 0 0  0 0 0 
+   ----------------------> X
+     1 2 3  4 5 6  7 8 9
+
+
+ANTRA DALIS. Protokolas.
+
+     1)  X=1; Y=9. Bandomas skaicius 1. GERAI. Skaicius 1 issaugotas.
+     2) - X=2; Y=9. Bandomas skaicius 1. FAIL.
+     3) - X=2; Y=9. Bandomas skaicius 2. FAIL.
+     4) - X=2; Y=9. Bandomas skaicius 3. FAIL.
+     5) - X=2; Y=9. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+     6) -- X=3; Y=9. Bandomas skaicius 1. FAIL.
+     7) -- X=3; Y=9. Bandomas skaicius 2. FAIL.
+     8) -- X=3; Y=9. Bandomas skaicius 3. FAIL.
+     9) -- X=3; Y=9. Bandomas skaicius 4. FAIL.
+    10) -- X=3; Y=9. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+    11) --- X=4; Y=9. Bandomas skaicius 1. FAIL.
+    12) --- X=4; Y=9. Bandomas skaicius 2. FAIL.
+    13) --- X=4; Y=9. Bandomas skaicius 3. FAIL.
+    14) --- X=4; Y=9. Bandomas skaicius 4. FAIL.
+    15) --- X=4; Y=9. Bandomas skaicius 5. FAIL.
+    16) --- X=4; Y=9. Bandomas skaicius 6. FAIL.
+    17) --- X=4; Y=9. Bandomas skaicius 7. FAIL.
+    18) --- X=4; Y=9. Bandomas skaicius 8. FAIL.
+    19) --- X=4; Y=9. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+    20) ---- X=5; Y=9. Bandomas skaicius 1. FAIL.
+    21) ---- X=5; Y=9. Bandomas skaicius 2. FAIL.
+    22) ---- X=5; Y=9. Bandomas skaicius 3. FAIL.
+    23) ---- X=5; Y=9. Bandomas skaicius 4. FAIL.
+    24) ---- X=5; Y=9. Bandomas skaicius 5. FAIL.
+    25) ---- X=5; Y=9. Bandomas skaicius 6. FAIL.
+    26) ---- X=5; Y=9. Bandomas skaicius 7. FAIL.
+    27) ---- X=5; Y=9. Bandomas skaicius 8. FAIL.
+    28) ---- X=5; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK BACKTRACK
+    29) -- X=3; Y=9. Bandomas skaicius 6. GERAI. Skaicius 6 issaugotas.
+    30) --- X=4; Y=9. Bandomas skaicius 1. FAIL.
+    31) --- X=4; Y=9. Bandomas skaicius 2. FAIL.
+    32) --- X=4; Y=9. Bandomas skaicius 3. FAIL.
+    33) --- X=4; Y=9. Bandomas skaicius 4. FAIL.
+    34) --- X=4; Y=9. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+    35) ---- X=5; Y=9. Bandomas skaicius 1. FAIL.
+    36) ---- X=5; Y=9. Bandomas skaicius 2. FAIL.
+    37) ---- X=5; Y=9. Bandomas skaicius 3. FAIL.
+    38) ---- X=5; Y=9. Bandomas skaicius 4. FAIL.
+    39) ---- X=5; Y=9. Bandomas skaicius 5. FAIL.
+    40) ---- X=5; Y=9. Bandomas skaicius 6. FAIL.
+    41) ---- X=5; Y=9. Bandomas skaicius 7. FAIL.
+    42) ---- X=5; Y=9. Bandomas skaicius 8. FAIL.
+    43) ---- X=5; Y=9. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+    44) ----- X=6; Y=9. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+    45) ----- X=7; Y=9. Bandomas skaicius 1. FAIL.
+    46) ----- X=7; Y=9. Bandomas skaicius 2. FAIL.
+    47) ----- X=7; Y=9. Bandomas skaicius 3. FAIL.
+    48) ----- X=7; Y=9. Bandomas skaicius 4. FAIL.
+    49) ----- X=7; Y=9. Bandomas skaicius 5. FAIL.
+    50) ----- X=7; Y=9. Bandomas skaicius 6. FAIL.
+    51) ----- X=7; Y=9. Bandomas skaicius 7. FAIL.
+    52) ----- X=7; Y=9. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+    53) ------ X=8; Y=9. Bandomas skaicius 1. FAIL.
+    54) ------ X=8; Y=9. Bandomas skaicius 2. GERAI. Skaicius 2 issaugotas.
+    55) ------- X=9; Y=9. Langelis uzimtas skaiciumi 7. Pereinama prie sekancio skaiciaus zemesneje eiluteje.
+    56) ------- X=1; Y=8. Bandomas skaicius 1. FAIL.
+    57) ------- X=1; Y=8. Bandomas skaicius 2. FAIL.
+    58) ------- X=1; Y=8. Bandomas skaicius 3. FAIL.
+    59) ------- X=1; Y=8. Bandomas skaicius 4. FAIL.
+    60) ------- X=1; Y=8. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+    61) -------- X=2; Y=8. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+    62) -------- X=3; Y=8. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+    63) -------- X=4; Y=8. Langelis uzimtas skaiciumi 6. Pereinama prie sekancio skaiciaus eiluteje.
+    64) -------- X=5; Y=8. Bandomas skaicius 1. FAIL.
+    65) -------- X=5; Y=8. Bandomas skaicius 2. FAIL.
+    66) -------- X=5; Y=8. Bandomas skaicius 3. FAIL.
+    67) -------- X=5; Y=8. Bandomas skaicius 4. FAIL.
+    68) -------- X=5; Y=8. Bandomas skaicius 5. FAIL.
+    69) -------- X=5; Y=8. Bandomas skaicius 6. FAIL.
+    70) -------- X=5; Y=8. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+    71) --------- X=6; Y=8. Langelis uzimtas skaiciumi 2. Pereinama prie sekancio skaiciaus eiluteje.
+    72) --------- X=7; Y=8. Langelis uzimtas skaiciumi 1. Pereinama prie sekancio skaiciaus eiluteje.
+    73) --------- X=8; Y=8. Bandomas skaicius 1. FAIL.
+    74) --------- X=8; Y=8. Bandomas skaicius 2. FAIL.
+    75) --------- X=8; Y=8. Bandomas skaicius 3. FAIL.
+    76) --------- X=8; Y=8. Bandomas skaicius 4. FAIL.
+    77) --------- X=8; Y=8. Bandomas skaicius 5. FAIL.
+    78) --------- X=8; Y=8. Bandomas skaicius 6. FAIL.
+    79) --------- X=8; Y=8. Bandomas skaicius 7. FAIL.
+    80) --------- X=8; Y=8. Bandomas skaicius 8. FAIL.
+    81) --------- X=8; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+    82) -------- X=5; Y=8. Bandomas skaicius 8. FAIL.
+    83) -------- X=5; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+    84) ------- X=1; Y=8. Bandomas skaicius 6. FAIL.
+    85) ------- X=1; Y=8. Bandomas skaicius 7. FAIL.
+    86) ------- X=1; Y=8. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+    87) -------- X=2; Y=8. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+    88) -------- X=3; Y=8. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+    89) -------- X=4; Y=8. Langelis uzimtas skaiciumi 6. Pereinama prie sekancio skaiciaus eiluteje.
+    90) -------- X=5; Y=8. Bandomas skaicius 1. FAIL.
+    91) -------- X=5; Y=8. Bandomas skaicius 2. FAIL.
+    92) -------- X=5; Y=8. Bandomas skaicius 3. FAIL.
+    93) -------- X=5; Y=8. Bandomas skaicius 4. FAIL.
+    94) -------- X=5; Y=8. Bandomas skaicius 5. FAIL.
+    95) -------- X=5; Y=8. Bandomas skaicius 6. FAIL.
+    96) -------- X=5; Y=8. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+    97) --------- X=6; Y=8. Langelis uzimtas skaiciumi 2. Pereinama prie sekancio skaiciaus eiluteje.
+    98) --------- X=7; Y=8. Langelis uzimtas skaiciumi 1. Pereinama prie sekancio skaiciaus eiluteje.
+    99) --------- X=8; Y=8. Bandomas skaicius 1. FAIL.
+   100) --------- X=8; Y=8. Bandomas skaicius 2. FAIL.
+   101) --------- X=8; Y=8. Bandomas skaicius 3. FAIL.
+   102) --------- X=8; Y=8. Bandomas skaicius 4. FAIL.
+   103) --------- X=8; Y=8. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   104) ---------- X=9; Y=8. Bandomas skaicius 1. FAIL.
+   105) ---------- X=9; Y=8. Bandomas skaicius 2. FAIL.
+   106) ---------- X=9; Y=8. Bandomas skaicius 3. FAIL.
+   107) ---------- X=9; Y=8. Bandomas skaicius 4. FAIL.
+   108) ---------- X=9; Y=8. Bandomas skaicius 5. FAIL.
+   109) ---------- X=9; Y=8. Bandomas skaicius 6. FAIL.
+   110) ---------- X=9; Y=8. Bandomas skaicius 7. FAIL.
+   111) ---------- X=9; Y=8. Bandomas skaicius 8. FAIL.
+   112) ---------- X=9; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   113) --------- X=8; Y=8. Bandomas skaicius 6. FAIL.
+   114) --------- X=8; Y=8. Bandomas skaicius 7. FAIL.
+   115) --------- X=8; Y=8. Bandomas skaicius 8. FAIL.
+   116) --------- X=8; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   117) -------- X=5; Y=8. Bandomas skaicius 8. FAIL.
+   118) -------- X=5; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   119) ------- X=1; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   120) ------ X=8; Y=9. Bandomas skaicius 3. FAIL.
+   121) ------ X=8; Y=9. Bandomas skaicius 4. FAIL.
+   122) ------ X=8; Y=9. Bandomas skaicius 5. FAIL.
+   123) ------ X=8; Y=9. Bandomas skaicius 6. FAIL.
+   124) ------ X=8; Y=9. Bandomas skaicius 7. FAIL.
+   125) ------ X=8; Y=9. Bandomas skaicius 8. FAIL.
+   126) ------ X=8; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK
+   127) ----- X=7; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK BACKTRACK
+   128) --- X=4; Y=9. Bandomas skaicius 6. FAIL.
+   129) --- X=4; Y=9. Bandomas skaicius 7. FAIL.
+   130) --- X=4; Y=9. Bandomas skaicius 8. FAIL.
+   131) --- X=4; Y=9. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+   132) ---- X=5; Y=9. Bandomas skaicius 1. FAIL.
+   133) ---- X=5; Y=9. Bandomas skaicius 2. FAIL.
+   134) ---- X=5; Y=9. Bandomas skaicius 3. FAIL.
+   135) ---- X=5; Y=9. Bandomas skaicius 4. FAIL.
+   136) ---- X=5; Y=9. Bandomas skaicius 5. FAIL.
+   137) ---- X=5; Y=9. Bandomas skaicius 6. FAIL.
+   138) ---- X=5; Y=9. Bandomas skaicius 7. FAIL.
+   139) ---- X=5; Y=9. Bandomas skaicius 8. FAIL.
+   140) ---- X=5; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK BACKTRACK
+   141) -- X=3; Y=9. Bandomas skaicius 7. FAIL.
+   142) -- X=3; Y=9. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+   143) --- X=4; Y=9. Bandomas skaicius 1. FAIL.
+   144) --- X=4; Y=9. Bandomas skaicius 2. FAIL.
+   145) --- X=4; Y=9. Bandomas skaicius 3. FAIL.
+   146) --- X=4; Y=9. Bandomas skaicius 4. FAIL.
+   147) --- X=4; Y=9. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   148) ---- X=5; Y=9. Bandomas skaicius 1. FAIL.
+   149) ---- X=5; Y=9. Bandomas skaicius 2. FAIL.
+   150) ---- X=5; Y=9. Bandomas skaicius 3. FAIL.
+   151) ---- X=5; Y=9. Bandomas skaicius 4. FAIL.
+   152) ---- X=5; Y=9. Bandomas skaicius 5. FAIL.
+   153) ---- X=5; Y=9. Bandomas skaicius 6. FAIL.
+   154) ---- X=5; Y=9. Bandomas skaicius 7. FAIL.
+   155) ---- X=5; Y=9. Bandomas skaicius 8. FAIL.
+   156) ---- X=5; Y=9. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+   157) ----- X=6; Y=9. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   158) ----- X=7; Y=9. Bandomas skaicius 1. FAIL.
+   159) ----- X=7; Y=9. Bandomas skaicius 2. FAIL.
+   160) ----- X=7; Y=9. Bandomas skaicius 3. FAIL.
+   161) ----- X=7; Y=9. Bandomas skaicius 4. FAIL.
+   162) ----- X=7; Y=9. Bandomas skaicius 5. FAIL.
+   163) ----- X=7; Y=9. Bandomas skaicius 6. GERAI. Skaicius 6 issaugotas.
+   164) ------ X=8; Y=9. Bandomas skaicius 1. FAIL.
+   165) ------ X=8; Y=9. Bandomas skaicius 2. GERAI. Skaicius 2 issaugotas.
+   166) ------- X=9; Y=9. Langelis uzimtas skaiciumi 7. Pereinama prie sekancio skaiciaus zemesneje eiluteje.
+   167) ------- X=1; Y=8. Bandomas skaicius 1. FAIL.
+   168) ------- X=1; Y=8. Bandomas skaicius 2. FAIL.
+   169) ------- X=1; Y=8. Bandomas skaicius 3. FAIL.
+   170) ------- X=1; Y=8. Bandomas skaicius 4. FAIL.
+   171) ------- X=1; Y=8. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   172) -------- X=2; Y=8. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+   173) -------- X=3; Y=8. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   174) -------- X=4; Y=8. Langelis uzimtas skaiciumi 6. Pereinama prie sekancio skaiciaus eiluteje.
+   175) -------- X=5; Y=8. Bandomas skaicius 1. FAIL.
+   176) -------- X=5; Y=8. Bandomas skaicius 2. FAIL.
+   177) -------- X=5; Y=8. Bandomas skaicius 3. FAIL.
+   178) -------- X=5; Y=8. Bandomas skaicius 4. FAIL.
+   179) -------- X=5; Y=8. Bandomas skaicius 5. FAIL.
+   180) -------- X=5; Y=8. Bandomas skaicius 6. FAIL.
+   181) -------- X=5; Y=8. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+   182) --------- X=6; Y=8. Langelis uzimtas skaiciumi 2. Pereinama prie sekancio skaiciaus eiluteje.
+   183) --------- X=7; Y=8. Langelis uzimtas skaiciumi 1. Pereinama prie sekancio skaiciaus eiluteje.
+   184) --------- X=8; Y=8. Bandomas skaicius 1. FAIL.
+   185) --------- X=8; Y=8. Bandomas skaicius 2. FAIL.
+   186) --------- X=8; Y=8. Bandomas skaicius 3. FAIL.
+   187) --------- X=8; Y=8. Bandomas skaicius 4. FAIL.
+   188) --------- X=8; Y=8. Bandomas skaicius 5. FAIL.
+   189) --------- X=8; Y=8. Bandomas skaicius 6. FAIL.
+   190) --------- X=8; Y=8. Bandomas skaicius 7. FAIL.
+   191) --------- X=8; Y=8. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+   192) ---------- X=9; Y=8. Bandomas skaicius 1. FAIL.
+   193) ---------- X=9; Y=8. Bandomas skaicius 2. FAIL.
+   194) ---------- X=9; Y=8. Bandomas skaicius 3. FAIL.
+   195) ---------- X=9; Y=8. Bandomas skaicius 4. FAIL.
+   196) ---------- X=9; Y=8. Bandomas skaicius 5. FAIL.
+   197) ---------- X=9; Y=8. Bandomas skaicius 6. FAIL.
+   198) ---------- X=9; Y=8. Bandomas skaicius 7. FAIL.
+   199) ---------- X=9; Y=8. Bandomas skaicius 8. FAIL.
+   200) ---------- X=9; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   201) --------- X=8; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   202) -------- X=5; Y=8. Bandomas skaicius 8. FAIL.
+   203) -------- X=5; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   204) ------- X=1; Y=8. Bandomas skaicius 6. FAIL.
+   205) ------- X=1; Y=8. Bandomas skaicius 7. FAIL.
+   206) ------- X=1; Y=8. Bandomas skaicius 8. FAIL.
+   207) ------- X=1; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   208) ------ X=8; Y=9. Bandomas skaicius 3. FAIL.
+   209) ------ X=8; Y=9. Bandomas skaicius 4. FAIL.
+   210) ------ X=8; Y=9. Bandomas skaicius 5. FAIL.
+   211) ------ X=8; Y=9. Bandomas skaicius 6. FAIL.
+   212) ------ X=8; Y=9. Bandomas skaicius 7. FAIL.
+   213) ------ X=8; Y=9. Bandomas skaicius 8. FAIL.
+   214) ------ X=8; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK
+   215) ----- X=7; Y=9. Bandomas skaicius 7. FAIL.
+   216) ----- X=7; Y=9. Bandomas skaicius 8. FAIL.
+   217) ----- X=7; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK BACKTRACK
+   218) --- X=4; Y=9. Bandomas skaicius 6. FAIL.
+   219) --- X=4; Y=9. Bandomas skaicius 7. FAIL.
+   220) --- X=4; Y=9. Bandomas skaicius 8. FAIL.
+   221) --- X=4; Y=9. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+   222) ---- X=5; Y=9. Bandomas skaicius 1. FAIL.
+   223) ---- X=5; Y=9. Bandomas skaicius 2. FAIL.
+   224) ---- X=5; Y=9. Bandomas skaicius 3. FAIL.
+   225) ---- X=5; Y=9. Bandomas skaicius 4. FAIL.
+   226) ---- X=5; Y=9. Bandomas skaicius 5. FAIL.
+   227) ---- X=5; Y=9. Bandomas skaicius 6. FAIL.
+   228) ---- X=5; Y=9. Bandomas skaicius 7. FAIL.
+   229) ---- X=5; Y=9. Bandomas skaicius 8. FAIL.
+   230) ---- X=5; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK BACKTRACK
+   231) -- X=3; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK
+   232) - X=2; Y=9. Bandomas skaicius 5. FAIL.
+   233) - X=2; Y=9. Bandomas skaicius 6. GERAI. Skaicius 6 issaugotas.
+   234) -- X=3; Y=9. Bandomas skaicius 1. FAIL.
+   235) -- X=3; Y=9. Bandomas skaicius 2. FAIL.
+   236) -- X=3; Y=9. Bandomas skaicius 3. FAIL.
+   237) -- X=3; Y=9. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+   238) --- X=4; Y=9. Bandomas skaicius 1. FAIL.
+   239) --- X=4; Y=9. Bandomas skaicius 2. FAIL.
+   240) --- X=4; Y=9. Bandomas skaicius 3. FAIL.
+   241) --- X=4; Y=9. Bandomas skaicius 4. FAIL.
+   242) --- X=4; Y=9. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   243) ---- X=5; Y=9. Bandomas skaicius 1. FAIL.
+   244) ---- X=5; Y=9. Bandomas skaicius 2. FAIL.
+   245) ---- X=5; Y=9. Bandomas skaicius 3. FAIL.
+   246) ---- X=5; Y=9. Bandomas skaicius 4. FAIL.
+   247) ---- X=5; Y=9. Bandomas skaicius 5. FAIL.
+   248) ---- X=5; Y=9. Bandomas skaicius 6. FAIL.
+   249) ---- X=5; Y=9. Bandomas skaicius 7. FAIL.
+   250) ---- X=5; Y=9. Bandomas skaicius 8. FAIL.
+   251) ---- X=5; Y=9. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+   252) ----- X=6; Y=9. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   253) ----- X=7; Y=9. Bandomas skaicius 1. FAIL.
+   254) ----- X=7; Y=9. Bandomas skaicius 2. FAIL.
+   255) ----- X=7; Y=9. Bandomas skaicius 3. FAIL.
+   256) ----- X=7; Y=9. Bandomas skaicius 4. FAIL.
+   257) ----- X=7; Y=9. Bandomas skaicius 5. FAIL.
+   258) ----- X=7; Y=9. Bandomas skaicius 6. FAIL.
+   259) ----- X=7; Y=9. Bandomas skaicius 7. FAIL.
+   260) ----- X=7; Y=9. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+   261) ------ X=8; Y=9. Bandomas skaicius 1. FAIL.
+   262) ------ X=8; Y=9. Bandomas skaicius 2. GERAI. Skaicius 2 issaugotas.
+   263) ------- X=9; Y=9. Langelis uzimtas skaiciumi 7. Pereinama prie sekancio skaiciaus zemesneje eiluteje.
+   264) ------- X=1; Y=8. Bandomas skaicius 1. FAIL.
+   265) ------- X=1; Y=8. Bandomas skaicius 2. FAIL.
+   266) ------- X=1; Y=8. Bandomas skaicius 3. FAIL.
+   267) ------- X=1; Y=8. Bandomas skaicius 4. FAIL.
+   268) ------- X=1; Y=8. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   269) -------- X=2; Y=8. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+   270) -------- X=3; Y=8. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   271) -------- X=4; Y=8. Langelis uzimtas skaiciumi 6. Pereinama prie sekancio skaiciaus eiluteje.
+   272) -------- X=5; Y=8. Bandomas skaicius 1. FAIL.
+   273) -------- X=5; Y=8. Bandomas skaicius 2. FAIL.
+   274) -------- X=5; Y=8. Bandomas skaicius 3. FAIL.
+   275) -------- X=5; Y=8. Bandomas skaicius 4. FAIL.
+   276) -------- X=5; Y=8. Bandomas skaicius 5. FAIL.
+   277) -------- X=5; Y=8. Bandomas skaicius 6. FAIL.
+   278) -------- X=5; Y=8. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+   279) --------- X=6; Y=8. Langelis uzimtas skaiciumi 2. Pereinama prie sekancio skaiciaus eiluteje.
+   280) --------- X=7; Y=8. Langelis uzimtas skaiciumi 1. Pereinama prie sekancio skaiciaus eiluteje.
+   281) --------- X=8; Y=8. Bandomas skaicius 1. FAIL.
+   282) --------- X=8; Y=8. Bandomas skaicius 2. FAIL.
+   283) --------- X=8; Y=8. Bandomas skaicius 3. FAIL.
+   284) --------- X=8; Y=8. Bandomas skaicius 4. FAIL.
+   285) --------- X=8; Y=8. Bandomas skaicius 5. FAIL.
+   286) --------- X=8; Y=8. Bandomas skaicius 6. FAIL.
+   287) --------- X=8; Y=8. Bandomas skaicius 7. FAIL.
+   288) --------- X=8; Y=8. Bandomas skaicius 8. FAIL.
+   289) --------- X=8; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   290) -------- X=5; Y=8. Bandomas skaicius 8. FAIL.
+   291) -------- X=5; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   292) ------- X=1; Y=8. Bandomas skaicius 6. FAIL.
+   293) ------- X=1; Y=8. Bandomas skaicius 7. FAIL.
+   294) ------- X=1; Y=8. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+   295) -------- X=2; Y=8. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+   296) -------- X=3; Y=8. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   297) -------- X=4; Y=8. Langelis uzimtas skaiciumi 6. Pereinama prie sekancio skaiciaus eiluteje.
+   298) -------- X=5; Y=8. Bandomas skaicius 1. FAIL.
+   299) -------- X=5; Y=8. Bandomas skaicius 2. FAIL.
+   300) -------- X=5; Y=8. Bandomas skaicius 3. FAIL.
+   301) -------- X=5; Y=8. Bandomas skaicius 4. FAIL.
+   302) -------- X=5; Y=8. Bandomas skaicius 5. FAIL.
+   303) -------- X=5; Y=8. Bandomas skaicius 6. FAIL.
+   304) -------- X=5; Y=8. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+   305) --------- X=6; Y=8. Langelis uzimtas skaiciumi 2. Pereinama prie sekancio skaiciaus eiluteje.
+   306) --------- X=7; Y=8. Langelis uzimtas skaiciumi 1. Pereinama prie sekancio skaiciaus eiluteje.
+   307) --------- X=8; Y=8. Bandomas skaicius 1. FAIL.
+   308) --------- X=8; Y=8. Bandomas skaicius 2. FAIL.
+   309) --------- X=8; Y=8. Bandomas skaicius 3. FAIL.
+   310) --------- X=8; Y=8. Bandomas skaicius 4. FAIL.
+   311) --------- X=8; Y=8. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   312) ---------- X=9; Y=8. Bandomas skaicius 1. FAIL.
+   313) ---------- X=9; Y=8. Bandomas skaicius 2. FAIL.
+   314) ---------- X=9; Y=8. Bandomas skaicius 3. FAIL.
+   315) ---------- X=9; Y=8. Bandomas skaicius 4. FAIL.
+   316) ---------- X=9; Y=8. Bandomas skaicius 5. FAIL.
+   317) ---------- X=9; Y=8. Bandomas skaicius 6. FAIL.
+   318) ---------- X=9; Y=8. Bandomas skaicius 7. FAIL.
+   319) ---------- X=9; Y=8. Bandomas skaicius 8. FAIL.
+   320) ---------- X=9; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   321) --------- X=8; Y=8. Bandomas skaicius 6. FAIL.
+   322) --------- X=8; Y=8. Bandomas skaicius 7. FAIL.
+   323) --------- X=8; Y=8. Bandomas skaicius 8. FAIL.
+   324) --------- X=8; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   325) -------- X=5; Y=8. Bandomas skaicius 8. FAIL.
+   326) -------- X=5; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   327) ------- X=1; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   328) ------ X=8; Y=9. Bandomas skaicius 3. FAIL.
+   329) ------ X=8; Y=9. Bandomas skaicius 4. FAIL.
+   330) ------ X=8; Y=9. Bandomas skaicius 5. FAIL.
+   331) ------ X=8; Y=9. Bandomas skaicius 6. FAIL.
+   332) ------ X=8; Y=9. Bandomas skaicius 7. FAIL.
+   333) ------ X=8; Y=9. Bandomas skaicius 8. FAIL.
+   334) ------ X=8; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK
+   335) ----- X=7; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK BACKTRACK
+   336) --- X=4; Y=9. Bandomas skaicius 6. FAIL.
+   337) --- X=4; Y=9. Bandomas skaicius 7. FAIL.
+   338) --- X=4; Y=9. Bandomas skaicius 8. FAIL.
+   339) --- X=4; Y=9. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+   340) ---- X=5; Y=9. Bandomas skaicius 1. FAIL.
+   341) ---- X=5; Y=9. Bandomas skaicius 2. FAIL.
+   342) ---- X=5; Y=9. Bandomas skaicius 3. FAIL.
+   343) ---- X=5; Y=9. Bandomas skaicius 4. FAIL.
+   344) ---- X=5; Y=9. Bandomas skaicius 5. FAIL.
+   345) ---- X=5; Y=9. Bandomas skaicius 6. FAIL.
+   346) ---- X=5; Y=9. Bandomas skaicius 7. FAIL.
+   347) ---- X=5; Y=9. Bandomas skaicius 8. FAIL.
+   348) ---- X=5; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK BACKTRACK
+   349) -- X=3; Y=9. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   350) --- X=4; Y=9. Bandomas skaicius 1. FAIL.
+   351) --- X=4; Y=9. Bandomas skaicius 2. FAIL.
+   352) --- X=4; Y=9. Bandomas skaicius 3. FAIL.
+   353) --- X=4; Y=9. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+   354) ---- X=5; Y=9. Bandomas skaicius 1. FAIL.
+   355) ---- X=5; Y=9. Bandomas skaicius 2. FAIL.
+   356) ---- X=5; Y=9. Bandomas skaicius 3. FAIL.
+   357) ---- X=5; Y=9. Bandomas skaicius 4. FAIL.
+   358) ---- X=5; Y=9. Bandomas skaicius 5. FAIL.
+   359) ---- X=5; Y=9. Bandomas skaicius 6. FAIL.
+   360) ---- X=5; Y=9. Bandomas skaicius 7. FAIL.
+   361) ---- X=5; Y=9. Bandomas skaicius 8. FAIL.
+   362) ---- X=5; Y=9. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+   363) ----- X=6; Y=9. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   364) ----- X=7; Y=9. Bandomas skaicius 1. FAIL.
+   365) ----- X=7; Y=9. Bandomas skaicius 2. FAIL.
+   366) ----- X=7; Y=9. Bandomas skaicius 3. FAIL.
+   367) ----- X=7; Y=9. Bandomas skaicius 4. FAIL.
+   368) ----- X=7; Y=9. Bandomas skaicius 5. FAIL.
+   369) ----- X=7; Y=9. Bandomas skaicius 6. FAIL.
+   370) ----- X=7; Y=9. Bandomas skaicius 7. FAIL.
+   371) ----- X=7; Y=9. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+   372) ------ X=8; Y=9. Bandomas skaicius 1. FAIL.
+   373) ------ X=8; Y=9. Bandomas skaicius 2. GERAI. Skaicius 2 issaugotas.
+   374) ------- X=9; Y=9. Langelis uzimtas skaiciumi 7. Pereinama prie sekancio skaiciaus zemesneje eiluteje.
+   375) ------- X=1; Y=8. Bandomas skaicius 1. FAIL.
+   376) ------- X=1; Y=8. Bandomas skaicius 2. FAIL.
+   377) ------- X=1; Y=8. Bandomas skaicius 3. FAIL.
+   378) ------- X=1; Y=8. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+   379) -------- X=2; Y=8. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+   380) -------- X=3; Y=8. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   381) -------- X=4; Y=8. Langelis uzimtas skaiciumi 6. Pereinama prie sekancio skaiciaus eiluteje.
+   382) -------- X=5; Y=8. Bandomas skaicius 1. FAIL.
+   383) -------- X=5; Y=8. Bandomas skaicius 2. FAIL.
+   384) -------- X=5; Y=8. Bandomas skaicius 3. FAIL.
+   385) -------- X=5; Y=8. Bandomas skaicius 4. FAIL.
+   386) -------- X=5; Y=8. Bandomas skaicius 5. FAIL.
+   387) -------- X=5; Y=8. Bandomas skaicius 6. FAIL.
+   388) -------- X=5; Y=8. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+   389) --------- X=6; Y=8. Langelis uzimtas skaiciumi 2. Pereinama prie sekancio skaiciaus eiluteje.
+   390) --------- X=7; Y=8. Langelis uzimtas skaiciumi 1. Pereinama prie sekancio skaiciaus eiluteje.
+   391) --------- X=8; Y=8. Bandomas skaicius 1. FAIL.
+   392) --------- X=8; Y=8. Bandomas skaicius 2. FAIL.
+   393) --------- X=8; Y=8. Bandomas skaicius 3. FAIL.
+   394) --------- X=8; Y=8. Bandomas skaicius 4. FAIL.
+   395) --------- X=8; Y=8. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   396) ---------- X=9; Y=8. Bandomas skaicius 1. FAIL.
+   397) ---------- X=9; Y=8. Bandomas skaicius 2. FAIL.
+   398) ---------- X=9; Y=8. Bandomas skaicius 3. FAIL.
+   399) ---------- X=9; Y=8. Bandomas skaicius 4. FAIL.
+   400) ---------- X=9; Y=8. Bandomas skaicius 5. FAIL.
+   401) ---------- X=9; Y=8. Bandomas skaicius 6. FAIL.
+   402) ---------- X=9; Y=8. Bandomas skaicius 7. FAIL.
+   403) ---------- X=9; Y=8. Bandomas skaicius 8. FAIL.
+   404) ---------- X=9; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   405) --------- X=8; Y=8. Bandomas skaicius 6. FAIL.
+   406) --------- X=8; Y=8. Bandomas skaicius 7. FAIL.
+   407) --------- X=8; Y=8. Bandomas skaicius 8. FAIL.
+   408) --------- X=8; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   409) -------- X=5; Y=8. Bandomas skaicius 8. FAIL.
+   410) -------- X=5; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   411) ------- X=1; Y=8. Bandomas skaicius 5. FAIL.
+   412) ------- X=1; Y=8. Bandomas skaicius 6. FAIL.
+   413) ------- X=1; Y=8. Bandomas skaicius 7. FAIL.
+   414) ------- X=1; Y=8. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+   415) -------- X=2; Y=8. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+   416) -------- X=3; Y=8. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   417) -------- X=4; Y=8. Langelis uzimtas skaiciumi 6. Pereinama prie sekancio skaiciaus eiluteje.
+   418) -------- X=5; Y=8. Bandomas skaicius 1. FAIL.
+   419) -------- X=5; Y=8. Bandomas skaicius 2. FAIL.
+   420) -------- X=5; Y=8. Bandomas skaicius 3. FAIL.
+   421) -------- X=5; Y=8. Bandomas skaicius 4. FAIL.
+   422) -------- X=5; Y=8. Bandomas skaicius 5. FAIL.
+   423) -------- X=5; Y=8. Bandomas skaicius 6. FAIL.
+   424) -------- X=5; Y=8. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+   425) --------- X=6; Y=8. Langelis uzimtas skaiciumi 2. Pereinama prie sekancio skaiciaus eiluteje.
+   426) --------- X=7; Y=8. Langelis uzimtas skaiciumi 1. Pereinama prie sekancio skaiciaus eiluteje.
+   427) --------- X=8; Y=8. Bandomas skaicius 1. FAIL.
+   428) --------- X=8; Y=8. Bandomas skaicius 2. FAIL.
+   429) --------- X=8; Y=8. Bandomas skaicius 3. FAIL.
+   430) --------- X=8; Y=8. Bandomas skaicius 4. FAIL.
+   431) --------- X=8; Y=8. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   432) ---------- X=9; Y=8. Bandomas skaicius 1. FAIL.
+   433) ---------- X=9; Y=8. Bandomas skaicius 2. FAIL.
+   434) ---------- X=9; Y=8. Bandomas skaicius 3. FAIL.
+   435) ---------- X=9; Y=8. Bandomas skaicius 4. FAIL.
+   436) ---------- X=9; Y=8. Bandomas skaicius 5. FAIL.
+   437) ---------- X=9; Y=8. Bandomas skaicius 6. FAIL.
+   438) ---------- X=9; Y=8. Bandomas skaicius 7. FAIL.
+   439) ---------- X=9; Y=8. Bandomas skaicius 8. FAIL.
+   440) ---------- X=9; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   441) --------- X=8; Y=8. Bandomas skaicius 6. FAIL.
+   442) --------- X=8; Y=8. Bandomas skaicius 7. FAIL.
+   443) --------- X=8; Y=8. Bandomas skaicius 8. FAIL.
+   444) --------- X=8; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   445) -------- X=5; Y=8. Bandomas skaicius 8. FAIL.
+   446) -------- X=5; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   447) ------- X=1; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   448) ------ X=8; Y=9. Bandomas skaicius 3. FAIL.
+   449) ------ X=8; Y=9. Bandomas skaicius 4. FAIL.
+   450) ------ X=8; Y=9. Bandomas skaicius 5. FAIL.
+   451) ------ X=8; Y=9. Bandomas skaicius 6. FAIL.
+   452) ------ X=8; Y=9. Bandomas skaicius 7. FAIL.
+   453) ------ X=8; Y=9. Bandomas skaicius 8. FAIL.
+   454) ------ X=8; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK
+   455) ----- X=7; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK BACKTRACK
+   456) --- X=4; Y=9. Bandomas skaicius 5. FAIL.
+   457) --- X=4; Y=9. Bandomas skaicius 6. FAIL.
+   458) --- X=4; Y=9. Bandomas skaicius 7. FAIL.
+   459) --- X=4; Y=9. Bandomas skaicius 8. FAIL.
+   460) --- X=4; Y=9. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+   461) ---- X=5; Y=9. Bandomas skaicius 1. FAIL.
+   462) ---- X=5; Y=9. Bandomas skaicius 2. FAIL.
+   463) ---- X=5; Y=9. Bandomas skaicius 3. FAIL.
+   464) ---- X=5; Y=9. Bandomas skaicius 4. FAIL.
+   465) ---- X=5; Y=9. Bandomas skaicius 5. FAIL.
+   466) ---- X=5; Y=9. Bandomas skaicius 6. FAIL.
+   467) ---- X=5; Y=9. Bandomas skaicius 7. FAIL.
+   468) ---- X=5; Y=9. Bandomas skaicius 8. FAIL.
+   469) ---- X=5; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK BACKTRACK
+   470) -- X=3; Y=9. Bandomas skaicius 6. FAIL.
+   471) -- X=3; Y=9. Bandomas skaicius 7. FAIL.
+   472) -- X=3; Y=9. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+   473) --- X=4; Y=9. Bandomas skaicius 1. FAIL.
+   474) --- X=4; Y=9. Bandomas skaicius 2. FAIL.
+   475) --- X=4; Y=9. Bandomas skaicius 3. FAIL.
+   476) --- X=4; Y=9. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+   477) ---- X=5; Y=9. Bandomas skaicius 1. FAIL.
+   478) ---- X=5; Y=9. Bandomas skaicius 2. FAIL.
+   479) ---- X=5; Y=9. Bandomas skaicius 3. FAIL.
+   480) ---- X=5; Y=9. Bandomas skaicius 4. FAIL.
+   481) ---- X=5; Y=9. Bandomas skaicius 5. FAIL.
+   482) ---- X=5; Y=9. Bandomas skaicius 6. FAIL.
+   483) ---- X=5; Y=9. Bandomas skaicius 7. FAIL.
+   484) ---- X=5; Y=9. Bandomas skaicius 8. FAIL.
+   485) ---- X=5; Y=9. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+   486) ----- X=6; Y=9. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   487) ----- X=7; Y=9. Bandomas skaicius 1. FAIL.
+   488) ----- X=7; Y=9. Bandomas skaicius 2. FAIL.
+   489) ----- X=7; Y=9. Bandomas skaicius 3. FAIL.
+   490) ----- X=7; Y=9. Bandomas skaicius 4. FAIL.
+   491) ----- X=7; Y=9. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   492) ------ X=8; Y=9. Bandomas skaicius 1. FAIL.
+   493) ------ X=8; Y=9. Bandomas skaicius 2. GERAI. Skaicius 2 issaugotas.
+   494) ------- X=9; Y=9. Langelis uzimtas skaiciumi 7. Pereinama prie sekancio skaiciaus zemesneje eiluteje.
+   495) ------- X=1; Y=8. Bandomas skaicius 1. FAIL.
+   496) ------- X=1; Y=8. Bandomas skaicius 2. FAIL.
+   497) ------- X=1; Y=8. Bandomas skaicius 3. FAIL.
+   498) ------- X=1; Y=8. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+   499) -------- X=2; Y=8. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+   500) -------- X=3; Y=8. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   501) -------- X=4; Y=8. Langelis uzimtas skaiciumi 6. Pereinama prie sekancio skaiciaus eiluteje.
+   502) -------- X=5; Y=8. Bandomas skaicius 1. FAIL.
+   503) -------- X=5; Y=8. Bandomas skaicius 2. FAIL.
+   504) -------- X=5; Y=8. Bandomas skaicius 3. FAIL.
+   505) -------- X=5; Y=8. Bandomas skaicius 4. FAIL.
+   506) -------- X=5; Y=8. Bandomas skaicius 5. FAIL.
+   507) -------- X=5; Y=8. Bandomas skaicius 6. FAIL.
+   508) -------- X=5; Y=8. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+   509) --------- X=6; Y=8. Langelis uzimtas skaiciumi 2. Pereinama prie sekancio skaiciaus eiluteje.
+   510) --------- X=7; Y=8. Langelis uzimtas skaiciumi 1. Pereinama prie sekancio skaiciaus eiluteje.
+   511) --------- X=8; Y=8. Bandomas skaicius 1. FAIL.
+   512) --------- X=8; Y=8. Bandomas skaicius 2. FAIL.
+   513) --------- X=8; Y=8. Bandomas skaicius 3. FAIL.
+   514) --------- X=8; Y=8. Bandomas skaicius 4. FAIL.
+   515) --------- X=8; Y=8. Bandomas skaicius 5. FAIL.
+   516) --------- X=8; Y=8. Bandomas skaicius 6. FAIL.
+   517) --------- X=8; Y=8. Bandomas skaicius 7. FAIL.
+   518) --------- X=8; Y=8. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+   519) ---------- X=9; Y=8. Bandomas skaicius 1. FAIL.
+   520) ---------- X=9; Y=8. Bandomas skaicius 2. FAIL.
+   521) ---------- X=9; Y=8. Bandomas skaicius 3. FAIL.
+   522) ---------- X=9; Y=8. Bandomas skaicius 4. FAIL.
+   523) ---------- X=9; Y=8. Bandomas skaicius 5. FAIL.
+   524) ---------- X=9; Y=8. Bandomas skaicius 6. FAIL.
+   525) ---------- X=9; Y=8. Bandomas skaicius 7. FAIL.
+   526) ---------- X=9; Y=8. Bandomas skaicius 8. FAIL.
+   527) ---------- X=9; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   528) --------- X=8; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   529) -------- X=5; Y=8. Bandomas skaicius 8. FAIL.
+   530) -------- X=5; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   531) ------- X=1; Y=8. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   532) -------- X=2; Y=8. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+   533) -------- X=3; Y=8. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   534) -------- X=4; Y=8. Langelis uzimtas skaiciumi 6. Pereinama prie sekancio skaiciaus eiluteje.
+   535) -------- X=5; Y=8. Bandomas skaicius 1. FAIL.
+   536) -------- X=5; Y=8. Bandomas skaicius 2. FAIL.
+   537) -------- X=5; Y=8. Bandomas skaicius 3. FAIL.
+   538) -------- X=5; Y=8. Bandomas skaicius 4. FAIL.
+   539) -------- X=5; Y=8. Bandomas skaicius 5. FAIL.
+   540) -------- X=5; Y=8. Bandomas skaicius 6. FAIL.
+   541) -------- X=5; Y=8. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+   542) --------- X=6; Y=8. Langelis uzimtas skaiciumi 2. Pereinama prie sekancio skaiciaus eiluteje.
+   543) --------- X=7; Y=8. Langelis uzimtas skaiciumi 1. Pereinama prie sekancio skaiciaus eiluteje.
+   544) --------- X=8; Y=8. Bandomas skaicius 1. FAIL.
+   545) --------- X=8; Y=8. Bandomas skaicius 2. FAIL.
+   546) --------- X=8; Y=8. Bandomas skaicius 3. FAIL.
+   547) --------- X=8; Y=8. Bandomas skaicius 4. FAIL.
+   548) --------- X=8; Y=8. Bandomas skaicius 5. FAIL.
+   549) --------- X=8; Y=8. Bandomas skaicius 6. FAIL.
+   550) --------- X=8; Y=8. Bandomas skaicius 7. FAIL.
+   551) --------- X=8; Y=8. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+   552) ---------- X=9; Y=8. Bandomas skaicius 1. FAIL.
+   553) ---------- X=9; Y=8. Bandomas skaicius 2. FAIL.
+   554) ---------- X=9; Y=8. Bandomas skaicius 3. FAIL.
+   555) ---------- X=9; Y=8. Bandomas skaicius 4. FAIL.
+   556) ---------- X=9; Y=8. Bandomas skaicius 5. FAIL.
+   557) ---------- X=9; Y=8. Bandomas skaicius 6. FAIL.
+   558) ---------- X=9; Y=8. Bandomas skaicius 7. FAIL.
+   559) ---------- X=9; Y=8. Bandomas skaicius 8. FAIL.
+   560) ---------- X=9; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   561) --------- X=8; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   562) -------- X=5; Y=8. Bandomas skaicius 8. FAIL.
+   563) -------- X=5; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   564) ------- X=1; Y=8. Bandomas skaicius 6. FAIL.
+   565) ------- X=1; Y=8. Bandomas skaicius 7. FAIL.
+   566) ------- X=1; Y=8. Bandomas skaicius 8. FAIL.
+   567) ------- X=1; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   568) ------ X=8; Y=9. Bandomas skaicius 3. FAIL.
+   569) ------ X=8; Y=9. Bandomas skaicius 4. FAIL.
+   570) ------ X=8; Y=9. Bandomas skaicius 5. FAIL.
+   571) ------ X=8; Y=9. Bandomas skaicius 6. FAIL.
+   572) ------ X=8; Y=9. Bandomas skaicius 7. FAIL.
+   573) ------ X=8; Y=9. Bandomas skaicius 8. FAIL.
+   574) ------ X=8; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK
+   575) ----- X=7; Y=9. Bandomas skaicius 6. FAIL.
+   576) ----- X=7; Y=9. Bandomas skaicius 7. FAIL.
+   577) ----- X=7; Y=9. Bandomas skaicius 8. FAIL.
+   578) ----- X=7; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK BACKTRACK
+   579) --- X=4; Y=9. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   580) ---- X=5; Y=9. Bandomas skaicius 1. FAIL.
+   581) ---- X=5; Y=9. Bandomas skaicius 2. FAIL.
+   582) ---- X=5; Y=9. Bandomas skaicius 3. FAIL.
+   583) ---- X=5; Y=9. Bandomas skaicius 4. FAIL.
+   584) ---- X=5; Y=9. Bandomas skaicius 5. FAIL.
+   585) ---- X=5; Y=9. Bandomas skaicius 6. FAIL.
+   586) ---- X=5; Y=9. Bandomas skaicius 7. FAIL.
+   587) ---- X=5; Y=9. Bandomas skaicius 8. FAIL.
+   588) ---- X=5; Y=9. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+   589) ----- X=6; Y=9. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   590) ----- X=7; Y=9. Bandomas skaicius 1. FAIL.
+   591) ----- X=7; Y=9. Bandomas skaicius 2. FAIL.
+   592) ----- X=7; Y=9. Bandomas skaicius 3. FAIL.
+   593) ----- X=7; Y=9. Bandomas skaicius 4. FAIL.
+   594) ----- X=7; Y=9. Bandomas skaicius 5. FAIL.
+   595) ----- X=7; Y=9. Bandomas skaicius 6. FAIL.
+   596) ----- X=7; Y=9. Bandomas skaicius 7. FAIL.
+   597) ----- X=7; Y=9. Bandomas skaicius 8. FAIL.
+   598) ----- X=7; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK BACKTRACK
+   599) --- X=4; Y=9. Bandomas skaicius 6. FAIL.
+   600) --- X=4; Y=9. Bandomas skaicius 7. FAIL.
+   601) --- X=4; Y=9. Bandomas skaicius 8. FAIL.
+   602) --- X=4; Y=9. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+   603) ---- X=5; Y=9. Bandomas skaicius 1. FAIL.
+   604) ---- X=5; Y=9. Bandomas skaicius 2. FAIL.
+   605) ---- X=5; Y=9. Bandomas skaicius 3. FAIL.
+   606) ---- X=5; Y=9. Bandomas skaicius 4. FAIL.
+   607) ---- X=5; Y=9. Bandomas skaicius 5. FAIL.
+   608) ---- X=5; Y=9. Bandomas skaicius 6. FAIL.
+   609) ---- X=5; Y=9. Bandomas skaicius 7. FAIL.
+   610) ---- X=5; Y=9. Bandomas skaicius 8. FAIL.
+   611) ---- X=5; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK BACKTRACK
+   612) -- X=3; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK
+   613) - X=2; Y=9. Bandomas skaicius 7. FAIL.
+   614) - X=2; Y=9. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+   615) -- X=3; Y=9. Bandomas skaicius 1. FAIL.
+   616) -- X=3; Y=9. Bandomas skaicius 2. FAIL.
+   617) -- X=3; Y=9. Bandomas skaicius 3. FAIL.
+   618) -- X=3; Y=9. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+   619) --- X=4; Y=9. Bandomas skaicius 1. FAIL.
+   620) --- X=4; Y=9. Bandomas skaicius 2. FAIL.
+   621) --- X=4; Y=9. Bandomas skaicius 3. FAIL.
+   622) --- X=4; Y=9. Bandomas skaicius 4. FAIL.
+   623) --- X=4; Y=9. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   624) ---- X=5; Y=9. Bandomas skaicius 1. FAIL.
+   625) ---- X=5; Y=9. Bandomas skaicius 2. FAIL.
+   626) ---- X=5; Y=9. Bandomas skaicius 3. FAIL.
+   627) ---- X=5; Y=9. Bandomas skaicius 4. FAIL.
+   628) ---- X=5; Y=9. Bandomas skaicius 5. FAIL.
+   629) ---- X=5; Y=9. Bandomas skaicius 6. FAIL.
+   630) ---- X=5; Y=9. Bandomas skaicius 7. FAIL.
+   631) ---- X=5; Y=9. Bandomas skaicius 8. FAIL.
+   632) ---- X=5; Y=9. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+   633) ----- X=6; Y=9. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   634) ----- X=7; Y=9. Bandomas skaicius 1. FAIL.
+   635) ----- X=7; Y=9. Bandomas skaicius 2. FAIL.
+   636) ----- X=7; Y=9. Bandomas skaicius 3. FAIL.
+   637) ----- X=7; Y=9. Bandomas skaicius 4. FAIL.
+   638) ----- X=7; Y=9. Bandomas skaicius 5. FAIL.
+   639) ----- X=7; Y=9. Bandomas skaicius 6. GERAI. Skaicius 6 issaugotas.
+   640) ------ X=8; Y=9. Bandomas skaicius 1. FAIL.
+   641) ------ X=8; Y=9. Bandomas skaicius 2. GERAI. Skaicius 2 issaugotas.
+   642) ------- X=9; Y=9. Langelis uzimtas skaiciumi 7. Pereinama prie sekancio skaiciaus zemesneje eiluteje.
+   643) ------- X=1; Y=8. Bandomas skaicius 1. FAIL.
+   644) ------- X=1; Y=8. Bandomas skaicius 2. FAIL.
+   645) ------- X=1; Y=8. Bandomas skaicius 3. FAIL.
+   646) ------- X=1; Y=8. Bandomas skaicius 4. FAIL.
+   647) ------- X=1; Y=8. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   648) -------- X=2; Y=8. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+   649) -------- X=3; Y=8. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   650) -------- X=4; Y=8. Langelis uzimtas skaiciumi 6. Pereinama prie sekancio skaiciaus eiluteje.
+   651) -------- X=5; Y=8. Bandomas skaicius 1. FAIL.
+   652) -------- X=5; Y=8. Bandomas skaicius 2. FAIL.
+   653) -------- X=5; Y=8. Bandomas skaicius 3. FAIL.
+   654) -------- X=5; Y=8. Bandomas skaicius 4. FAIL.
+   655) -------- X=5; Y=8. Bandomas skaicius 5. FAIL.
+   656) -------- X=5; Y=8. Bandomas skaicius 6. FAIL.
+   657) -------- X=5; Y=8. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+   658) --------- X=6; Y=8. Langelis uzimtas skaiciumi 2. Pereinama prie sekancio skaiciaus eiluteje.
+   659) --------- X=7; Y=8. Langelis uzimtas skaiciumi 1. Pereinama prie sekancio skaiciaus eiluteje.
+   660) --------- X=8; Y=8. Bandomas skaicius 1. FAIL.
+   661) --------- X=8; Y=8. Bandomas skaicius 2. FAIL.
+   662) --------- X=8; Y=8. Bandomas skaicius 3. FAIL.
+   663) --------- X=8; Y=8. Bandomas skaicius 4. FAIL.
+   664) --------- X=8; Y=8. Bandomas skaicius 5. FAIL.
+   665) --------- X=8; Y=8. Bandomas skaicius 6. FAIL.
+   666) --------- X=8; Y=8. Bandomas skaicius 7. FAIL.
+   667) --------- X=8; Y=8. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+   668) ---------- X=9; Y=8. Bandomas skaicius 1. FAIL.
+   669) ---------- X=9; Y=8. Bandomas skaicius 2. FAIL.
+   670) ---------- X=9; Y=8. Bandomas skaicius 3. FAIL.
+   671) ---------- X=9; Y=8. Bandomas skaicius 4. FAIL.
+   672) ---------- X=9; Y=8. Bandomas skaicius 5. FAIL.
+   673) ---------- X=9; Y=8. Bandomas skaicius 6. FAIL.
+   674) ---------- X=9; Y=8. Bandomas skaicius 7. FAIL.
+   675) ---------- X=9; Y=8. Bandomas skaicius 8. FAIL.
+   676) ---------- X=9; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   677) --------- X=8; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   678) -------- X=5; Y=8. Bandomas skaicius 8. FAIL.
+   679) -------- X=5; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   680) ------- X=1; Y=8. Bandomas skaicius 6. FAIL.
+   681) ------- X=1; Y=8. Bandomas skaicius 7. FAIL.
+   682) ------- X=1; Y=8. Bandomas skaicius 8. FAIL.
+   683) ------- X=1; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   684) ------ X=8; Y=9. Bandomas skaicius 3. FAIL.
+   685) ------ X=8; Y=9. Bandomas skaicius 4. FAIL.
+   686) ------ X=8; Y=9. Bandomas skaicius 5. FAIL.
+   687) ------ X=8; Y=9. Bandomas skaicius 6. FAIL.
+   688) ------ X=8; Y=9. Bandomas skaicius 7. FAIL.
+   689) ------ X=8; Y=9. Bandomas skaicius 8. FAIL.
+   690) ------ X=8; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK
+   691) ----- X=7; Y=9. Bandomas skaicius 7. FAIL.
+   692) ----- X=7; Y=9. Bandomas skaicius 8. FAIL.
+   693) ----- X=7; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK BACKTRACK
+   694) --- X=4; Y=9. Bandomas skaicius 6. FAIL.
+   695) --- X=4; Y=9. Bandomas skaicius 7. FAIL.
+   696) --- X=4; Y=9. Bandomas skaicius 8. FAIL.
+   697) --- X=4; Y=9. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+   698) ---- X=5; Y=9. Bandomas skaicius 1. FAIL.
+   699) ---- X=5; Y=9. Bandomas skaicius 2. FAIL.
+   700) ---- X=5; Y=9. Bandomas skaicius 3. FAIL.
+   701) ---- X=5; Y=9. Bandomas skaicius 4. FAIL.
+   702) ---- X=5; Y=9. Bandomas skaicius 5. FAIL.
+   703) ---- X=5; Y=9. Bandomas skaicius 6. FAIL.
+   704) ---- X=5; Y=9. Bandomas skaicius 7. FAIL.
+   705) ---- X=5; Y=9. Bandomas skaicius 8. FAIL.
+   706) ---- X=5; Y=9. Bandomas skaicius 9. FAIL. BACKTRACK BACKTRACK
+   707) -- X=3; Y=9. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   708) --- X=4; Y=9. Bandomas skaicius 1. FAIL.
+   709) --- X=4; Y=9. Bandomas skaicius 2. FAIL.
+   710) --- X=4; Y=9. Bandomas skaicius 3. FAIL.
+   711) --- X=4; Y=9. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+   712) ---- X=5; Y=9. Bandomas skaicius 1. FAIL.
+   713) ---- X=5; Y=9. Bandomas skaicius 2. FAIL.
+   714) ---- X=5; Y=9. Bandomas skaicius 3. FAIL.
+   715) ---- X=5; Y=9. Bandomas skaicius 4. FAIL.
+   716) ---- X=5; Y=9. Bandomas skaicius 5. FAIL.
+   717) ---- X=5; Y=9. Bandomas skaicius 6. FAIL.
+   718) ---- X=5; Y=9. Bandomas skaicius 7. FAIL.
+   719) ---- X=5; Y=9. Bandomas skaicius 8. FAIL.
+   720) ---- X=5; Y=9. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+   721) ----- X=6; Y=9. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   722) ----- X=7; Y=9. Bandomas skaicius 1. FAIL.
+   723) ----- X=7; Y=9. Bandomas skaicius 2. FAIL.
+   724) ----- X=7; Y=9. Bandomas skaicius 3. FAIL.
+   725) ----- X=7; Y=9. Bandomas skaicius 4. FAIL.
+   726) ----- X=7; Y=9. Bandomas skaicius 5. FAIL.
+   727) ----- X=7; Y=9. Bandomas skaicius 6. GERAI. Skaicius 6 issaugotas.
+   728) ------ X=8; Y=9. Bandomas skaicius 1. FAIL.
+   729) ------ X=8; Y=9. Bandomas skaicius 2. GERAI. Skaicius 2 issaugotas.
+   730) ------- X=9; Y=9. Langelis uzimtas skaiciumi 7. Pereinama prie sekancio skaiciaus zemesneje eiluteje.
+   731) ------- X=1; Y=8. Bandomas skaicius 1. FAIL.
+   732) ------- X=1; Y=8. Bandomas skaicius 2. FAIL.
+   733) ------- X=1; Y=8. Bandomas skaicius 3. FAIL.
+   734) ------- X=1; Y=8. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+   735) -------- X=2; Y=8. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+   736) -------- X=3; Y=8. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   737) -------- X=4; Y=8. Langelis uzimtas skaiciumi 6. Pereinama prie sekancio skaiciaus eiluteje.
+   738) -------- X=5; Y=8. Bandomas skaicius 1. FAIL.
+   739) -------- X=5; Y=8. Bandomas skaicius 2. FAIL.
+   740) -------- X=5; Y=8. Bandomas skaicius 3. FAIL.
+   741) -------- X=5; Y=8. Bandomas skaicius 4. FAIL.
+   742) -------- X=5; Y=8. Bandomas skaicius 5. FAIL.
+   743) -------- X=5; Y=8. Bandomas skaicius 6. FAIL.
+   744) -------- X=5; Y=8. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+   745) --------- X=6; Y=8. Langelis uzimtas skaiciumi 2. Pereinama prie sekancio skaiciaus eiluteje.
+   746) --------- X=7; Y=8. Langelis uzimtas skaiciumi 1. Pereinama prie sekancio skaiciaus eiluteje.
+   747) --------- X=8; Y=8. Bandomas skaicius 1. FAIL.
+   748) --------- X=8; Y=8. Bandomas skaicius 2. FAIL.
+   749) --------- X=8; Y=8. Bandomas skaicius 3. FAIL.
+   750) --------- X=8; Y=8. Bandomas skaicius 4. FAIL.
+   751) --------- X=8; Y=8. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   752) ---------- X=9; Y=8. Bandomas skaicius 1. FAIL.
+   753) ---------- X=9; Y=8. Bandomas skaicius 2. FAIL.
+   754) ---------- X=9; Y=8. Bandomas skaicius 3. FAIL.
+   755) ---------- X=9; Y=8. Bandomas skaicius 4. FAIL.
+   756) ---------- X=9; Y=8. Bandomas skaicius 5. FAIL.
+   757) ---------- X=9; Y=8. Bandomas skaicius 6. FAIL.
+   758) ---------- X=9; Y=8. Bandomas skaicius 7. FAIL.
+   759) ---------- X=9; Y=8. Bandomas skaicius 8. FAIL.
+   760) ---------- X=9; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+   761) --------- X=8; Y=8. Bandomas skaicius 6. FAIL.
+   762) --------- X=8; Y=8. Bandomas skaicius 7. FAIL.
+   763) --------- X=8; Y=8. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+   764) ---------- X=9; Y=8. Bandomas skaicius 1. FAIL.
+   765) ---------- X=9; Y=8. Bandomas skaicius 2. FAIL.
+   766) ---------- X=9; Y=8. Bandomas skaicius 3. FAIL.
+   767) ---------- X=9; Y=8. Bandomas skaicius 4. FAIL.
+   768) ---------- X=9; Y=8. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   769) ----------- X=1; Y=7. Langelis uzimtas skaiciumi 2. Pereinama prie sekancio skaiciaus eiluteje.
+   770) ----------- X=2; Y=7. Langelis uzimtas skaiciumi 7. Pereinama prie sekancio skaiciaus eiluteje.
+   771) ----------- X=3; Y=7. Bandomas skaicius 1. FAIL.
+   772) ----------- X=3; Y=7. Bandomas skaicius 2. FAIL.
+   773) ----------- X=3; Y=7. Bandomas skaicius 3. FAIL.
+   774) ----------- X=3; Y=7. Bandomas skaicius 4. FAIL.
+   775) ----------- X=3; Y=7. Bandomas skaicius 5. FAIL.
+   776) ----------- X=3; Y=7. Bandomas skaicius 6. GERAI. Skaicius 6 issaugotas.
+   777) ------------ X=4; Y=7. Bandomas skaicius 1. FAIL.
+   778) ------------ X=4; Y=7. Bandomas skaicius 2. FAIL.
+   779) ------------ X=4; Y=7. Bandomas skaicius 3. FAIL.
+   780) ------------ X=4; Y=7. Bandomas skaicius 4. FAIL.
+   781) ------------ X=4; Y=7. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   782) ------------- X=5; Y=7. Langelis uzimtas skaiciumi 8. Pereinama prie sekancio skaiciaus eiluteje.
+   783) ------------- X=6; Y=7. Bandomas skaicius 1. GERAI. Skaicius 1 issaugotas.
+   784) -------------- X=7; Y=7. Langelis uzimtas skaiciumi 4. Pereinama prie sekancio skaiciaus eiluteje.
+   785) -------------- X=8; Y=7. Bandomas skaicius 1. FAIL.
+   786) -------------- X=8; Y=7. Bandomas skaicius 2. FAIL.
+   787) -------------- X=8; Y=7. Bandomas skaicius 3. FAIL.
+   788) -------------- X=8; Y=7. Bandomas skaicius 4. FAIL.
+   789) -------------- X=8; Y=7. Bandomas skaicius 5. FAIL.
+   790) -------------- X=8; Y=7. Bandomas skaicius 6. FAIL.
+   791) -------------- X=8; Y=7. Bandomas skaicius 7. FAIL.
+   792) -------------- X=8; Y=7. Bandomas skaicius 8. FAIL.
+   793) -------------- X=8; Y=7. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+   794) --------------- X=9; Y=7. Bandomas skaicius 1. FAIL.
+   795) --------------- X=9; Y=7. Bandomas skaicius 2. FAIL.
+   796) --------------- X=9; Y=7. Bandomas skaicius 3. GERAI. Skaicius 3 issaugotas.
+   797) ---------------- X=1; Y=6. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   798) ---------------- X=2; Y=6. Langelis uzimtas skaiciumi 2. Pereinama prie sekancio skaiciaus eiluteje.
+   799) ---------------- X=3; Y=6. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+   800) ---------------- X=4; Y=6. Bandomas skaicius 1. FAIL.
+   801) ---------------- X=4; Y=6. Bandomas skaicius 2. FAIL.
+   802) ---------------- X=4; Y=6. Bandomas skaicius 3. FAIL.
+   803) ---------------- X=4; Y=6. Bandomas skaicius 4. FAIL.
+   804) ---------------- X=4; Y=6. Bandomas skaicius 5. FAIL.
+   805) ---------------- X=4; Y=6. Bandomas skaicius 6. FAIL.
+   806) ---------------- X=4; Y=6. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+   807) ----------------- X=5; Y=6. Langelis uzimtas skaiciumi 1. Pereinama prie sekancio skaiciaus eiluteje.
+   808) ----------------- X=6; Y=6. Bandomas skaicius 1. FAIL.
+   809) ----------------- X=6; Y=6. Bandomas skaicius 2. FAIL.
+   810) ----------------- X=6; Y=6. Bandomas skaicius 3. FAIL.
+   811) ----------------- X=6; Y=6. Bandomas skaicius 4. FAIL.
+   812) ----------------- X=6; Y=6. Bandomas skaicius 5. FAIL.
+   813) ----------------- X=6; Y=6. Bandomas skaicius 6. GERAI. Skaicius 6 issaugotas.
+   814) ------------------ X=7; Y=6. Bandomas skaicius 1. FAIL.
+   815) ------------------ X=7; Y=6. Bandomas skaicius 2. FAIL.
+   816) ------------------ X=7; Y=6. Bandomas skaicius 3. FAIL.
+   817) ------------------ X=7; Y=6. Bandomas skaicius 4. FAIL.
+   818) ------------------ X=7; Y=6. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   819) ------------------- X=8; Y=6. Langelis uzimtas skaiciumi 4. Pereinama prie sekancio skaiciaus eiluteje.
+   820) ------------------- X=9; Y=6. Bandomas skaicius 1. FAIL.
+   821) ------------------- X=9; Y=6. Bandomas skaicius 2. FAIL.
+   822) ------------------- X=9; Y=6. Bandomas skaicius 3. FAIL.
+   823) ------------------- X=9; Y=6. Bandomas skaicius 4. FAIL.
+   824) ------------------- X=9; Y=6. Bandomas skaicius 5. FAIL.
+   825) ------------------- X=9; Y=6. Bandomas skaicius 6. FAIL.
+   826) ------------------- X=9; Y=6. Bandomas skaicius 7. FAIL.
+   827) ------------------- X=9; Y=6. Bandomas skaicius 8. FAIL.
+   828) ------------------- X=9; Y=6. Bandomas skaicius 9. FAIL. BACKTRACK
+   829) ------------------ X=7; Y=6. Bandomas skaicius 6. FAIL.
+   830) ------------------ X=7; Y=6. Bandomas skaicius 7. FAIL.
+   831) ------------------ X=7; Y=6. Bandomas skaicius 8. FAIL.
+   832) ------------------ X=7; Y=6. Bandomas skaicius 9. FAIL. BACKTRACK
+   833) ----------------- X=6; Y=6. Bandomas skaicius 7. FAIL.
+   834) ----------------- X=6; Y=6. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+   835) ------------------ X=7; Y=6. Bandomas skaicius 1. FAIL.
+   836) ------------------ X=7; Y=6. Bandomas skaicius 2. FAIL.
+   837) ------------------ X=7; Y=6. Bandomas skaicius 3. FAIL.
+   838) ------------------ X=7; Y=6. Bandomas skaicius 4. FAIL.
+   839) ------------------ X=7; Y=6. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+   840) ------------------- X=8; Y=6. Langelis uzimtas skaiciumi 4. Pereinama prie sekancio skaiciaus eiluteje.
+   841) ------------------- X=9; Y=6. Bandomas skaicius 1. FAIL.
+   842) ------------------- X=9; Y=6. Bandomas skaicius 2. FAIL.
+   843) ------------------- X=9; Y=6. Bandomas skaicius 3. FAIL.
+   844) ------------------- X=9; Y=6. Bandomas skaicius 4. FAIL.
+   845) ------------------- X=9; Y=6. Bandomas skaicius 5. FAIL.
+   846) ------------------- X=9; Y=6. Bandomas skaicius 6. GERAI. Skaicius 6 issaugotas.
+   847) -------------------- X=1; Y=5. Bandomas skaicius 1. FAIL.
+   848) -------------------- X=1; Y=5. Bandomas skaicius 2. FAIL.
+   849) -------------------- X=1; Y=5. Bandomas skaicius 3. FAIL.
+   850) -------------------- X=1; Y=5. Bandomas skaicius 4. FAIL.
+   851) -------------------- X=1; Y=5. Bandomas skaicius 5. FAIL.
+   852) -------------------- X=1; Y=5. Bandomas skaicius 6. FAIL.
+   853) -------------------- X=1; Y=5. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+   854) --------------------- X=2; Y=5. Bandomas skaicius 1. GERAI. Skaicius 1 issaugotas.
+   855) ---------------------- X=3; Y=5. Bandomas skaicius 1. FAIL.
+   856) ---------------------- X=3; Y=5. Bandomas skaicius 2. FAIL.
+   857) ---------------------- X=3; Y=5. Bandomas skaicius 3. FAIL.
+   858) ---------------------- X=3; Y=5. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+   859) ----------------------- X=4; Y=5. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   860) ----------------------- X=5; Y=5. Langelis uzimtas skaiciumi 5. Pereinama prie sekancio skaiciaus eiluteje.
+   861) ----------------------- X=6; Y=5. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+   862) ----------------------- X=7; Y=5. Bandomas skaicius 1. FAIL.
+   863) ----------------------- X=7; Y=5. Bandomas skaicius 2. FAIL.
+   864) ----------------------- X=7; Y=5. Bandomas skaicius 3. FAIL.
+   865) ----------------------- X=7; Y=5. Bandomas skaicius 4. FAIL.
+   866) ----------------------- X=7; Y=5. Bandomas skaicius 5. FAIL.
+   867) ----------------------- X=7; Y=5. Bandomas skaicius 6. FAIL.
+   868) ----------------------- X=7; Y=5. Bandomas skaicius 7. FAIL.
+   869) ----------------------- X=7; Y=5. Bandomas skaicius 8. FAIL.
+   870) ----------------------- X=7; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+   871) ---------------------- X=3; Y=5. Bandomas skaicius 5. FAIL.
+   872) ---------------------- X=3; Y=5. Bandomas skaicius 6. FAIL.
+   873) ---------------------- X=3; Y=5. Bandomas skaicius 7. FAIL.
+   874) ---------------------- X=3; Y=5. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+   875) ----------------------- X=4; Y=5. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   876) ----------------------- X=5; Y=5. Langelis uzimtas skaiciumi 5. Pereinama prie sekancio skaiciaus eiluteje.
+   877) ----------------------- X=6; Y=5. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+   878) ----------------------- X=7; Y=5. Bandomas skaicius 1. FAIL.
+   879) ----------------------- X=7; Y=5. Bandomas skaicius 2. FAIL.
+   880) ----------------------- X=7; Y=5. Bandomas skaicius 3. FAIL.
+   881) ----------------------- X=7; Y=5. Bandomas skaicius 4. FAIL.
+   882) ----------------------- X=7; Y=5. Bandomas skaicius 5. FAIL.
+   883) ----------------------- X=7; Y=5. Bandomas skaicius 6. FAIL.
+   884) ----------------------- X=7; Y=5. Bandomas skaicius 7. FAIL.
+   885) ----------------------- X=7; Y=5. Bandomas skaicius 8. FAIL.
+   886) ----------------------- X=7; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+   887) ---------------------- X=3; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+   888) --------------------- X=2; Y=5. Bandomas skaicius 2. FAIL.
+   889) --------------------- X=2; Y=5. Bandomas skaicius 3. FAIL.
+   890) --------------------- X=2; Y=5. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+   891) ---------------------- X=3; Y=5. Bandomas skaicius 1. GERAI. Skaicius 1 issaugotas.
+   892) ----------------------- X=4; Y=5. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   893) ----------------------- X=5; Y=5. Langelis uzimtas skaiciumi 5. Pereinama prie sekancio skaiciaus eiluteje.
+   894) ----------------------- X=6; Y=5. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+   895) ----------------------- X=7; Y=5. Bandomas skaicius 1. FAIL.
+   896) ----------------------- X=7; Y=5. Bandomas skaicius 2. FAIL.
+   897) ----------------------- X=7; Y=5. Bandomas skaicius 3. FAIL.
+   898) ----------------------- X=7; Y=5. Bandomas skaicius 4. FAIL.
+   899) ----------------------- X=7; Y=5. Bandomas skaicius 5. FAIL.
+   900) ----------------------- X=7; Y=5. Bandomas skaicius 6. FAIL.
+   901) ----------------------- X=7; Y=5. Bandomas skaicius 7. FAIL.
+   902) ----------------------- X=7; Y=5. Bandomas skaicius 8. FAIL.
+   903) ----------------------- X=7; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+   904) ---------------------- X=3; Y=5. Bandomas skaicius 2. FAIL.
+   905) ---------------------- X=3; Y=5. Bandomas skaicius 3. FAIL.
+   906) ---------------------- X=3; Y=5. Bandomas skaicius 4. FAIL.
+   907) ---------------------- X=3; Y=5. Bandomas skaicius 5. FAIL.
+   908) ---------------------- X=3; Y=5. Bandomas skaicius 6. FAIL.
+   909) ---------------------- X=3; Y=5. Bandomas skaicius 7. FAIL.
+   910) ---------------------- X=3; Y=5. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+   911) ----------------------- X=4; Y=5. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   912) ----------------------- X=5; Y=5. Langelis uzimtas skaiciumi 5. Pereinama prie sekancio skaiciaus eiluteje.
+   913) ----------------------- X=6; Y=5. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+   914) ----------------------- X=7; Y=5. Bandomas skaicius 1. FAIL.
+   915) ----------------------- X=7; Y=5. Bandomas skaicius 2. FAIL.
+   916) ----------------------- X=7; Y=5. Bandomas skaicius 3. FAIL.
+   917) ----------------------- X=7; Y=5. Bandomas skaicius 4. FAIL.
+   918) ----------------------- X=7; Y=5. Bandomas skaicius 5. FAIL.
+   919) ----------------------- X=7; Y=5. Bandomas skaicius 6. FAIL.
+   920) ----------------------- X=7; Y=5. Bandomas skaicius 7. FAIL.
+   921) ----------------------- X=7; Y=5. Bandomas skaicius 8. FAIL.
+   922) ----------------------- X=7; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+   923) ---------------------- X=3; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+   924) --------------------- X=2; Y=5. Bandomas skaicius 5. FAIL.
+   925) --------------------- X=2; Y=5. Bandomas skaicius 6. GERAI. Skaicius 6 issaugotas.
+   926) ---------------------- X=3; Y=5. Bandomas skaicius 1. GERAI. Skaicius 1 issaugotas.
+   927) ----------------------- X=4; Y=5. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   928) ----------------------- X=5; Y=5. Langelis uzimtas skaiciumi 5. Pereinama prie sekancio skaiciaus eiluteje.
+   929) ----------------------- X=6; Y=5. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+   930) ----------------------- X=7; Y=5. Bandomas skaicius 1. FAIL.
+   931) ----------------------- X=7; Y=5. Bandomas skaicius 2. FAIL.
+   932) ----------------------- X=7; Y=5. Bandomas skaicius 3. FAIL.
+   933) ----------------------- X=7; Y=5. Bandomas skaicius 4. FAIL.
+   934) ----------------------- X=7; Y=5. Bandomas skaicius 5. FAIL.
+   935) ----------------------- X=7; Y=5. Bandomas skaicius 6. FAIL.
+   936) ----------------------- X=7; Y=5. Bandomas skaicius 7. FAIL.
+   937) ----------------------- X=7; Y=5. Bandomas skaicius 8. FAIL.
+   938) ----------------------- X=7; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+   939) ---------------------- X=3; Y=5. Bandomas skaicius 2. FAIL.
+   940) ---------------------- X=3; Y=5. Bandomas skaicius 3. FAIL.
+   941) ---------------------- X=3; Y=5. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+   942) ----------------------- X=4; Y=5. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   943) ----------------------- X=5; Y=5. Langelis uzimtas skaiciumi 5. Pereinama prie sekancio skaiciaus eiluteje.
+   944) ----------------------- X=6; Y=5. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+   945) ----------------------- X=7; Y=5. Bandomas skaicius 1. FAIL.
+   946) ----------------------- X=7; Y=5. Bandomas skaicius 2. FAIL.
+   947) ----------------------- X=7; Y=5. Bandomas skaicius 3. FAIL.
+   948) ----------------------- X=7; Y=5. Bandomas skaicius 4. FAIL.
+   949) ----------------------- X=7; Y=5. Bandomas skaicius 5. FAIL.
+   950) ----------------------- X=7; Y=5. Bandomas skaicius 6. FAIL.
+   951) ----------------------- X=7; Y=5. Bandomas skaicius 7. FAIL.
+   952) ----------------------- X=7; Y=5. Bandomas skaicius 8. FAIL.
+   953) ----------------------- X=7; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+   954) ---------------------- X=3; Y=5. Bandomas skaicius 5. FAIL.
+   955) ---------------------- X=3; Y=5. Bandomas skaicius 6. FAIL.
+   956) ---------------------- X=3; Y=5. Bandomas skaicius 7. FAIL.
+   957) ---------------------- X=3; Y=5. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+   958) ----------------------- X=4; Y=5. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   959) ----------------------- X=5; Y=5. Langelis uzimtas skaiciumi 5. Pereinama prie sekancio skaiciaus eiluteje.
+   960) ----------------------- X=6; Y=5. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+   961) ----------------------- X=7; Y=5. Bandomas skaicius 1. FAIL.
+   962) ----------------------- X=7; Y=5. Bandomas skaicius 2. FAIL.
+   963) ----------------------- X=7; Y=5. Bandomas skaicius 3. FAIL.
+   964) ----------------------- X=7; Y=5. Bandomas skaicius 4. FAIL.
+   965) ----------------------- X=7; Y=5. Bandomas skaicius 5. FAIL.
+   966) ----------------------- X=7; Y=5. Bandomas skaicius 6. FAIL.
+   967) ----------------------- X=7; Y=5. Bandomas skaicius 7. FAIL.
+   968) ----------------------- X=7; Y=5. Bandomas skaicius 8. FAIL.
+   969) ----------------------- X=7; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+   970) ---------------------- X=3; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+   971) --------------------- X=2; Y=5. Bandomas skaicius 7. FAIL.
+   972) --------------------- X=2; Y=5. Bandomas skaicius 8. FAIL.
+   973) --------------------- X=2; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+   974) -------------------- X=1; Y=5. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+   975) --------------------- X=2; Y=5. Bandomas skaicius 1. GERAI. Skaicius 1 issaugotas.
+   976) ---------------------- X=3; Y=5. Bandomas skaicius 1. FAIL.
+   977) ---------------------- X=3; Y=5. Bandomas skaicius 2. FAIL.
+   978) ---------------------- X=3; Y=5. Bandomas skaicius 3. FAIL.
+   979) ---------------------- X=3; Y=5. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+   980) ----------------------- X=4; Y=5. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+   981) ----------------------- X=5; Y=5. Langelis uzimtas skaiciumi 5. Pereinama prie sekancio skaiciaus eiluteje.
+   982) ----------------------- X=6; Y=5. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+   983) ----------------------- X=7; Y=5. Bandomas skaicius 1. FAIL.
+   984) ----------------------- X=7; Y=5. Bandomas skaicius 2. FAIL.
+   985) ----------------------- X=7; Y=5. Bandomas skaicius 3. FAIL.
+   986) ----------------------- X=7; Y=5. Bandomas skaicius 4. FAIL.
+   987) ----------------------- X=7; Y=5. Bandomas skaicius 5. FAIL.
+   988) ----------------------- X=7; Y=5. Bandomas skaicius 6. FAIL.
+   989) ----------------------- X=7; Y=5. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+   990) ------------------------ X=8; Y=5. Bandomas skaicius 1. FAIL.
+   991) ------------------------ X=8; Y=5. Bandomas skaicius 2. FAIL.
+   992) ------------------------ X=8; Y=5. Bandomas skaicius 3. FAIL.
+   993) ------------------------ X=8; Y=5. Bandomas skaicius 4. FAIL.
+   994) ------------------------ X=8; Y=5. Bandomas skaicius 5. FAIL.
+   995) ------------------------ X=8; Y=5. Bandomas skaicius 6. FAIL.
+   996) ------------------------ X=8; Y=5. Bandomas skaicius 7. FAIL.
+   997) ------------------------ X=8; Y=5. Bandomas skaicius 8. FAIL.
+   998) ------------------------ X=8; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+   999) ----------------------- X=7; Y=5. Bandomas skaicius 8. FAIL.
+  1000) ----------------------- X=7; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+  1001) ---------------------- X=3; Y=5. Bandomas skaicius 5. FAIL.
+  1002) ---------------------- X=3; Y=5. Bandomas skaicius 6. FAIL.
+  1003) ---------------------- X=3; Y=5. Bandomas skaicius 7. FAIL.
+  1004) ---------------------- X=3; Y=5. Bandomas skaicius 8. FAIL.
+  1005) ---------------------- X=3; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+  1006) --------------------- X=2; Y=5. Bandomas skaicius 2. FAIL.
+  1007) --------------------- X=2; Y=5. Bandomas skaicius 3. FAIL.
+  1008) --------------------- X=2; Y=5. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+  1009) ---------------------- X=3; Y=5. Bandomas skaicius 1. GERAI. Skaicius 1 issaugotas.
+  1010) ----------------------- X=4; Y=5. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+  1011) ----------------------- X=5; Y=5. Langelis uzimtas skaiciumi 5. Pereinama prie sekancio skaiciaus eiluteje.
+  1012) ----------------------- X=6; Y=5. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+  1013) ----------------------- X=7; Y=5. Bandomas skaicius 1. FAIL.
+  1014) ----------------------- X=7; Y=5. Bandomas skaicius 2. FAIL.
+  1015) ----------------------- X=7; Y=5. Bandomas skaicius 3. FAIL.
+  1016) ----------------------- X=7; Y=5. Bandomas skaicius 4. FAIL.
+  1017) ----------------------- X=7; Y=5. Bandomas skaicius 5. FAIL.
+  1018) ----------------------- X=7; Y=5. Bandomas skaicius 6. FAIL.
+  1019) ----------------------- X=7; Y=5. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+  1020) ------------------------ X=8; Y=5. Bandomas skaicius 1. FAIL.
+  1021) ------------------------ X=8; Y=5. Bandomas skaicius 2. FAIL.
+  1022) ------------------------ X=8; Y=5. Bandomas skaicius 3. FAIL.
+  1023) ------------------------ X=8; Y=5. Bandomas skaicius 4. FAIL.
+  1024) ------------------------ X=8; Y=5. Bandomas skaicius 5. FAIL.
+  1025) ------------------------ X=8; Y=5. Bandomas skaicius 6. FAIL.
+  1026) ------------------------ X=8; Y=5. Bandomas skaicius 7. FAIL.
+  1027) ------------------------ X=8; Y=5. Bandomas skaicius 8. FAIL.
+  1028) ------------------------ X=8; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+  1029) ----------------------- X=7; Y=5. Bandomas skaicius 8. FAIL.
+  1030) ----------------------- X=7; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+  1031) ---------------------- X=3; Y=5. Bandomas skaicius 2. FAIL.
+  1032) ---------------------- X=3; Y=5. Bandomas skaicius 3. FAIL.
+  1033) ---------------------- X=3; Y=5. Bandomas skaicius 4. FAIL.
+  1034) ---------------------- X=3; Y=5. Bandomas skaicius 5. FAIL.
+  1035) ---------------------- X=3; Y=5. Bandomas skaicius 6. FAIL.
+  1036) ---------------------- X=3; Y=5. Bandomas skaicius 7. FAIL.
+  1037) ---------------------- X=3; Y=5. Bandomas skaicius 8. FAIL.
+  1038) ---------------------- X=3; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+  1039) --------------------- X=2; Y=5. Bandomas skaicius 5. FAIL.
+  1040) --------------------- X=2; Y=5. Bandomas skaicius 6. GERAI. Skaicius 6 issaugotas.
+  1041) ---------------------- X=3; Y=5. Bandomas skaicius 1. GERAI. Skaicius 1 issaugotas.
+  1042) ----------------------- X=4; Y=5. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+  1043) ----------------------- X=5; Y=5. Langelis uzimtas skaiciumi 5. Pereinama prie sekancio skaiciaus eiluteje.
+  1044) ----------------------- X=6; Y=5. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+  1045) ----------------------- X=7; Y=5. Bandomas skaicius 1. FAIL.
+  1046) ----------------------- X=7; Y=5. Bandomas skaicius 2. FAIL.
+  1047) ----------------------- X=7; Y=5. Bandomas skaicius 3. FAIL.
+  1048) ----------------------- X=7; Y=5. Bandomas skaicius 4. FAIL.
+  1049) ----------------------- X=7; Y=5. Bandomas skaicius 5. FAIL.
+  1050) ----------------------- X=7; Y=5. Bandomas skaicius 6. FAIL.
+  1051) ----------------------- X=7; Y=5. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+  1052) ------------------------ X=8; Y=5. Bandomas skaicius 1. FAIL.
+  1053) ------------------------ X=8; Y=5. Bandomas skaicius 2. FAIL.
+  1054) ------------------------ X=8; Y=5. Bandomas skaicius 3. FAIL.
+  1055) ------------------------ X=8; Y=5. Bandomas skaicius 4. FAIL.
+  1056) ------------------------ X=8; Y=5. Bandomas skaicius 5. FAIL.
+  1057) ------------------------ X=8; Y=5. Bandomas skaicius 6. FAIL.
+  1058) ------------------------ X=8; Y=5. Bandomas skaicius 7. FAIL.
+  1059) ------------------------ X=8; Y=5. Bandomas skaicius 8. FAIL.
+  1060) ------------------------ X=8; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+  1061) ----------------------- X=7; Y=5. Bandomas skaicius 8. FAIL.
+  1062) ----------------------- X=7; Y=5. Bandomas skaicius 9. FAIL. BACKTRACK
+  1063) ---------------------- X=3; Y=5. Bandomas skaicius 2. FAIL.
+  1064) ---------------------- X=3; Y=5. Bandomas skaicius 3. FAIL.
+  1065) ---------------------- X=3; Y=5. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+  1066) ----------------------- X=4; Y=5. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+  1067) ----------------------- X=5; Y=5. Langelis uzimtas skaiciumi 5. Pereinama prie sekancio skaiciaus eiluteje.
+  1068) ----------------------- X=6; Y=5. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+  1069) ----------------------- X=7; Y=5. Bandomas skaicius 1. FAIL.
+  1070) ----------------------- X=7; Y=5. Bandomas skaicius 2. FAIL.
+  1071) ----------------------- X=7; Y=5. Bandomas skaicius 3. FAIL.
+  1072) ----------------------- X=7; Y=5. Bandomas skaicius 4. FAIL.
+  1073) ----------------------- X=7; Y=5. Bandomas skaicius 5. FAIL.
+  1074) ----------------------- X=7; Y=5. Bandomas skaicius 6. FAIL.
+  1075) ----------------------- X=7; Y=5. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+  1076) ------------------------ X=8; Y=5. Bandomas skaicius 1. GERAI. Skaicius 1 issaugotas.
+  1077) ------------------------- X=9; Y=5. Bandomas skaicius 1. FAIL.
+  1078) ------------------------- X=9; Y=5. Bandomas skaicius 2. GERAI. Skaicius 2 issaugotas.
+  1079) -------------------------- X=1; Y=4. Bandomas skaicius 1. FAIL.
+  1080) -------------------------- X=1; Y=4. Bandomas skaicius 2. FAIL.
+  1081) -------------------------- X=1; Y=4. Bandomas skaicius 3. FAIL.
+  1082) -------------------------- X=1; Y=4. Bandomas skaicius 4. FAIL.
+  1083) -------------------------- X=1; Y=4. Bandomas skaicius 5. FAIL.
+  1084) -------------------------- X=1; Y=4. Bandomas skaicius 6. FAIL.
+  1085) -------------------------- X=1; Y=4. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+  1086) --------------------------- X=2; Y=4. Langelis uzimtas skaiciumi 5. Pereinama prie sekancio skaiciaus eiluteje.
+  1087) --------------------------- X=3; Y=4. Bandomas skaicius 1. GERAI. Skaicius 1 issaugotas.
+  1088) ---------------------------- X=4; Y=4. Bandomas skaicius 1. FAIL.
+  1089) ---------------------------- X=4; Y=4. Bandomas skaicius 2. GERAI. Skaicius 2 issaugotas.
+  1090) ----------------------------- X=5; Y=4. Langelis uzimtas skaiciumi 4. Pereinama prie sekancio skaiciaus eiluteje.
+  1091) ----------------------------- X=6; Y=4. Bandomas skaicius 1. FAIL.
+  1092) ----------------------------- X=6; Y=4. Bandomas skaicius 2. FAIL.
+  1093) ----------------------------- X=6; Y=4. Bandomas skaicius 3. FAIL.
+  1094) ----------------------------- X=6; Y=4. Bandomas skaicius 4. FAIL.
+  1095) ----------------------------- X=6; Y=4. Bandomas skaicius 5. FAIL.
+  1096) ----------------------------- X=6; Y=4. Bandomas skaicius 6. GERAI. Skaicius 6 issaugotas.
+  1097) ------------------------------ X=7; Y=4. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+  1098) ------------------------------ X=8; Y=4. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+  1099) ------------------------------ X=9; Y=4. Langelis uzimtas skaiciumi 8. Pereinama prie sekancio skaiciaus zemesneje eiluteje.
+  1100) ------------------------------ X=1; Y=3. Bandomas skaicius 1. FAIL.
+  1101) ------------------------------ X=1; Y=3. Bandomas skaicius 2. FAIL.
+  1102) ------------------------------ X=1; Y=3. Bandomas skaicius 3. FAIL.
+  1103) ------------------------------ X=1; Y=3. Bandomas skaicius 4. FAIL.
+  1104) ------------------------------ X=1; Y=3. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+  1105) ------------------------------- X=2; Y=3. Bandomas skaicius 1. FAIL.
+  1106) ------------------------------- X=2; Y=3. Bandomas skaicius 2. FAIL.
+  1107) ------------------------------- X=2; Y=3. Bandomas skaicius 3. GERAI. Skaicius 3 issaugotas.
+  1108) -------------------------------- X=3; Y=3. Langelis uzimtas skaiciumi 2. Pereinama prie sekancio skaiciaus eiluteje.
+  1109) -------------------------------- X=4; Y=3. Bandomas skaicius 1. FAIL.
+  1110) -------------------------------- X=4; Y=3. Bandomas skaicius 2. FAIL.
+  1111) -------------------------------- X=4; Y=3. Bandomas skaicius 3. FAIL.
+  1112) -------------------------------- X=4; Y=3. Bandomas skaicius 4. FAIL.
+  1113) -------------------------------- X=4; Y=3. Bandomas skaicius 5. FAIL.
+  1114) -------------------------------- X=4; Y=3. Bandomas skaicius 6. FAIL.
+  1115) -------------------------------- X=4; Y=3. Bandomas skaicius 7. FAIL.
+  1116) -------------------------------- X=4; Y=3. Bandomas skaicius 8. FAIL.
+  1117) -------------------------------- X=4; Y=3. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+  1118) --------------------------------- X=5; Y=3. Langelis uzimtas skaiciumi 6. Pereinama prie sekancio skaiciaus eiluteje.
+  1119) --------------------------------- X=6; Y=3. Bandomas skaicius 1. FAIL.
+  1120) --------------------------------- X=6; Y=3. Bandomas skaicius 2. FAIL.
+  1121) --------------------------------- X=6; Y=3. Bandomas skaicius 3. FAIL.
+  1122) --------------------------------- X=6; Y=3. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+  1123) ---------------------------------- X=7; Y=3. Bandomas skaicius 1. FAIL.
+  1124) ---------------------------------- X=7; Y=3. Bandomas skaicius 2. FAIL.
+  1125) ---------------------------------- X=7; Y=3. Bandomas skaicius 3. FAIL.
+  1126) ---------------------------------- X=7; Y=3. Bandomas skaicius 4. FAIL.
+  1127) ---------------------------------- X=7; Y=3. Bandomas skaicius 5. FAIL.
+  1128) ---------------------------------- X=7; Y=3. Bandomas skaicius 6. FAIL.
+  1129) ---------------------------------- X=7; Y=3. Bandomas skaicius 7. FAIL.
+  1130) ---------------------------------- X=7; Y=3. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+  1131) ----------------------------------- X=8; Y=3. Langelis uzimtas skaiciumi 7. Pereinama prie sekancio skaiciaus eiluteje.
+  1132) ----------------------------------- X=9; Y=3. Langelis uzimtas skaiciumi 1. Pereinama prie sekancio skaiciaus zemesneje eiluteje.
+  1133) ----------------------------------- X=1; Y=2. Bandomas skaicius 1. FAIL.
+  1134) ----------------------------------- X=1; Y=2. Bandomas skaicius 2. FAIL.
+  1135) ----------------------------------- X=1; Y=2. Bandomas skaicius 3. FAIL.
+  1136) ----------------------------------- X=1; Y=2. Bandomas skaicius 4. FAIL.
+  1137) ----------------------------------- X=1; Y=2. Bandomas skaicius 5. FAIL.
+  1138) ----------------------------------- X=1; Y=2. Bandomas skaicius 6. FAIL.
+  1139) ----------------------------------- X=1; Y=2. Bandomas skaicius 7. FAIL.
+  1140) ----------------------------------- X=1; Y=2. Bandomas skaicius 8. FAIL.
+  1141) ----------------------------------- X=1; Y=2. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+  1142) ------------------------------------ X=2; Y=2. Bandomas skaicius 1. GERAI. Skaicius 1 issaugotas.
+  1143) ------------------------------------- X=3; Y=2. Langelis uzimtas skaiciumi 7. Pereinama prie sekancio skaiciaus eiluteje.
+  1144) ------------------------------------- X=4; Y=2. Langelis uzimtas skaiciumi 8. Pereinama prie sekancio skaiciaus eiluteje.
+  1145) ------------------------------------- X=5; Y=2. Bandomas skaicius 1. FAIL.
+  1146) ------------------------------------- X=5; Y=2. Bandomas skaicius 2. FAIL.
+  1147) ------------------------------------- X=5; Y=2. Bandomas skaicius 3. GERAI. Skaicius 3 issaugotas.
+  1148) -------------------------------------- X=6; Y=2. Langelis uzimtas skaiciumi 5. Pereinama prie sekancio skaiciaus eiluteje.
+  1149) -------------------------------------- X=7; Y=2. Langelis uzimtas skaiciumi 2. Pereinama prie sekancio skaiciaus eiluteje.
+  1150) -------------------------------------- X=8; Y=2. Langelis uzimtas skaiciumi 6. Pereinama prie sekancio skaiciaus eiluteje.
+  1151) -------------------------------------- X=9; Y=2. Bandomas skaicius 1. FAIL.
+  1152) -------------------------------------- X=9; Y=2. Bandomas skaicius 2. FAIL.
+  1153) -------------------------------------- X=9; Y=2. Bandomas skaicius 3. FAIL.
+  1154) -------------------------------------- X=9; Y=2. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+  1155) --------------------------------------- X=1; Y=1. Langelis uzimtas skaiciumi 6. Pereinama prie sekancio skaiciaus eiluteje.
+  1156) --------------------------------------- X=2; Y=1. Bandomas skaicius 1. FAIL.
+  1157) --------------------------------------- X=2; Y=1. Bandomas skaicius 2. FAIL.
+  1158) --------------------------------------- X=2; Y=1. Bandomas skaicius 3. FAIL.
+  1159) --------------------------------------- X=2; Y=1. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+  1160) ---------------------------------------- X=3; Y=1. Bandomas skaicius 1. FAIL.
+  1161) ---------------------------------------- X=3; Y=1. Bandomas skaicius 2. FAIL.
+  1162) ---------------------------------------- X=3; Y=1. Bandomas skaicius 3. FAIL.
+  1163) ---------------------------------------- X=3; Y=1. Bandomas skaicius 4. FAIL.
+  1164) ---------------------------------------- X=3; Y=1. Bandomas skaicius 5. FAIL.
+  1165) ---------------------------------------- X=3; Y=1. Bandomas skaicius 6. FAIL.
+  1166) ---------------------------------------- X=3; Y=1. Bandomas skaicius 7. FAIL.
+  1167) ---------------------------------------- X=3; Y=1. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+  1168) ----------------------------------------- X=4; Y=1. Langelis uzimtas skaiciumi 1. Pereinama prie sekancio skaiciaus eiluteje.
+  1169) ----------------------------------------- X=5; Y=1. Bandomas skaicius 1. FAIL.
+  1170) ----------------------------------------- X=5; Y=1. Bandomas skaicius 2. GERAI. Skaicius 2 issaugotas.
+  1171) ------------------------------------------ X=6; Y=1. Bandomas skaicius 1. FAIL.
+  1172) ------------------------------------------ X=6; Y=1. Bandomas skaicius 2. FAIL.
+  1173) ------------------------------------------ X=6; Y=1. Bandomas skaicius 3. FAIL.
+  1174) ------------------------------------------ X=6; Y=1. Bandomas skaicius 4. FAIL.
+  1175) ------------------------------------------ X=6; Y=1. Bandomas skaicius 5. FAIL.
+  1176) ------------------------------------------ X=6; Y=1. Bandomas skaicius 6. FAIL.
+  1177) ------------------------------------------ X=6; Y=1. Bandomas skaicius 7. GERAI. Skaicius 7 issaugotas.
+  1178) ------------------------------------------- X=7; Y=1. Bandomas skaicius 1. FAIL.
+  1179) ------------------------------------------- X=7; Y=1. Bandomas skaicius 2. FAIL.
+  1180) ------------------------------------------- X=7; Y=1. Bandomas skaicius 3. GERAI. Skaicius 3 issaugotas.
+  1181) -------------------------------------------- X=8; Y=1. Bandomas skaicius 1. FAIL.
+  1182) -------------------------------------------- X=8; Y=1. Bandomas skaicius 2. FAIL.
+  1183) -------------------------------------------- X=8; Y=1. Bandomas skaicius 3. FAIL.
+  1184) -------------------------------------------- X=8; Y=1. Bandomas skaicius 4. FAIL.
+  1185) -------------------------------------------- X=8; Y=1. Bandomas skaicius 5. GERAI. Skaicius 5 issaugotas.
+  1186) --------------------------------------------- X=9; Y=1. Bandomas skaicius 1. FAIL.
+  1187) --------------------------------------------- X=9; Y=1. Bandomas skaicius 2. FAIL.
+  1188) --------------------------------------------- X=9; Y=1. Bandomas skaicius 3. FAIL.
+  1189) --------------------------------------------- X=9; Y=1. Bandomas skaicius 4. FAIL.
+  1190) --------------------------------------------- X=9; Y=1. Bandomas skaicius 5. FAIL.
+  1191) --------------------------------------------- X=9; Y=1. Bandomas skaicius 6. FAIL.
+  1192) --------------------------------------------- X=9; Y=1. Bandomas skaicius 7. FAIL.
+  1193) --------------------------------------------- X=9; Y=1. Bandomas skaicius 8. FAIL.
+  1194) --------------------------------------------- X=9; Y=1. Bandomas skaicius 9. GERAI. Skaicius 9 issaugotas.
+	Sprendinys rastas.
+
+
+TRECIA DALIS. Rezultatas.
+
+   Sudoku issprendziamas.
+   Bandymu skaicius: 1194.
+
+   Pradiniai duomenys:
+
+ Y ^
+   |
+ 9 | 0 0 0  0 0 3  0 0 7 
+ 8 | 0 9 3  6 0 2  1 0 0 
+ 7 | 2 7 0  0 8 0  4 0 0 
+   |
+ 6 | 3 2 9  0 1 0  0 4 0 
+ 5 | 0 0 0  3 5 9  0 0 0 
+ 4 | 0 5 0  0 4 0  9 3 8 
+   |
+ 3 | 0 0 2  0 6 0  0 7 1 
+ 2 | 0 0 7  8 0 5  2 6 0 
+ 1 | 6 0 0  1 0 0  0 0 0 
+   ----------------------> X
+     1 2 3  4 5 6  7 8 9
+
+
+   Sprendinys:
+
+ Y ^
+   |
+ 9 | 1 8 5  4 9 3  6 2 7 
+ 8 | 4 9 3  6 7 2  1 8 5 
+ 7 | 2 7 6  5 8 1  4 9 3 
+   |
+ 6 | 3 2 9  7 1 8  5 4 6 
+ 5 | 8 6 4  3 5 9  7 1 2 
+ 4 | 7 5 1  2 4 6  9 3 8 
+   |
+ 3 | 5 3 2  9 6 4  8 7 1 
+ 2 | 9 1 7  8 3 5  2 6 4 
+ 1 | 6 4 8  1 2 7  3 5 9 
+   ----------------------> X
+     1 2 3  4 5 6  7 8 9
+
+

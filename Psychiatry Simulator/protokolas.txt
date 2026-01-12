@@ -1,0 +1,400 @@
+3 uzduotis. 10 variantas. A. Klimasevski. 1 kursas. 5 grupe. 1 pogrupis.
+
+Salyga. Apsilankymas pas psichologa.
+
+Konsultacijas teikia keli psichologai. Dalis ju (N) formuoja grupes is K zmoniu (grupines terapijos trukme GrT valandu). Kiti (M) priima pacientus individualiai terapijai (trukme InT valandu). Kiekvienas naujai atejes pacientas (naujo paciento pasirodymo tikimybe P1, pakartotinai pacientai ateina po tam tikro laiko D) gali pasirinkti individualia terapija (su tikimybe P3) ar grupine terapija (su tikimybe 1–P3). Kol susirenka grupe grupinei terapijai, i ja pretenduojantys pacientai turi laukti. Pakartotinai ateje pacientai pas savo psichologa gali rinktis ir mazesnemis grupemis, taciau negali eiti kartu su naujokais. Individualus pacientai sveiksta greiciau nei grupiniai (jiems butina maziau terapiju). Taciau pasitaiko isimciu, kai grupiniai pacientai (tikimybe P2) pasveiksta per H procentu butinu grupiniu terapiju. Individuli terapija kainuoja InK euru, grupine GrK euru.
+
+
+PIRMA DALIS. Duomenys.
+...
+
+ANTRA DALIS. Protokolas.
+
+
+T = 0
+   Pacientai, laukiantys, kol susidarys grupe:
+	Tuscia.
+
+   Pacientai, kurie yra aptarnaujami:
+	Tuscia.
+
+   Psichiatrai, laukiantys klientu:
+	Tuscia.
+
+   Psichiatrai, dirbantys su pacientais:
+	Tuscia.
+
+   Atejo naujas klientas Pac_1_ind, kuris nori lankytis pas psichologa individualiai.
+
+T = 1
+   Pacientai, laukiantys, kol susidarys grupe:
+	Tuscia.
+
+   Pacientai, kurie yra aptarnaujami:
+	Pac_1_ind individualioje terapijoje pas Psi_1_ind. Likes laikas: 2.
+
+   Psichiatrai, laukiantys klientu:
+	Tuscia.
+
+   Psichiatrai, dirbantys su pacientais:
+	Psi_1_ind dirba individualiai su Pac_1_ind.
+
+   Atejo naujas klientas Pac_2_ind, kuris nori lankytis pas psichologa individualiai.
+
+T = 2
+   Pacientai, laukiantys, kol susidarys grupe:
+	Tuscia.
+
+   Pacientai, kurie yra aptarnaujami:
+	Pac_1_ind individualioje terapijoje pas Psi_1_ind. Likes laikas: 1.
+	Pac_2_ind individualioje terapijoje pas Psi_2_ind. Likes laikas: 2.
+
+   Psichiatrai, laukiantys klientu:
+	Tuscia.
+
+   Psichiatrai, dirbantys su pacientais:
+	Psi_1_ind dirba individualiai su Pac_1_ind.
+	Psi_2_ind dirba individualiai su Pac_2_ind.
+
+   Naujas klientas neatejo.
+
+T = 3
+   Pacientai, laukiantys, kol susidarys grupe:
+	Tuscia.
+
+   Pacientai, kurie yra aptarnaujami:
+	Pac_1_ind individualioje terapijoje pas Psi_1_ind. Likes laikas: 0.
+	Pac_2_ind individualioje terapijoje pas Psi_2_ind. Likes laikas: 1.
+
+   Psichiatrai, laukiantys klientu:
+	Tuscia.
+
+   Psichiatrai, dirbantys su pacientais:
+	Psi_1_ind dirba individualiai su Pac_1_ind.
+	Psi_2_ind dirba individualiai su Pac_2_ind.
+
+   Atejo naujas klientas Pac_3_ind, kuris nori lankytis pas psichologa individualiai.
+
+T = 4
+   Pacientai, laukiantys, kol susidarys grupe:
+	Tuscia.
+
+   Pacientai, kurie yra aptarnaujami:
+	Pac_2_ind individualioje terapijoje pas Psi_2_ind. Likes laikas: 0.
+	Pac_3_ind individualioje terapijoje pas Psi_3_ind. Likes laikas: 2.
+
+   Psichiatrai, laukiantys klientu:
+	Psi_1_ind laukia paciento individualiai terapijai.
+
+   Psichiatrai, dirbantys su pacientais:
+	Psi_2_ind dirba individualiai su Pac_2_ind.
+	Psi_3_ind dirba individualiai su Pac_3_ind.
+
+   Naujas klientas neatejo.
+
+T = 5
+   Pacientai, laukiantys, kol susidarys grupe:
+	Tuscia.
+
+   Pacientai, kurie yra aptarnaujami:
+	Pac_3_ind individualioje terapijoje pas Psi_3_ind. Likes laikas: 1.
+
+   Psichiatrai, laukiantys klientu:
+	Psi_1_ind laukia paciento individualiai terapijai.
+	Psi_2_ind laukia paciento individualiai terapijai.
+
+   Psichiatrai, dirbantys su pacientais:
+	Psi_3_ind dirba individualiai su Pac_3_ind.
+
+   Atejo naujas klientas Pac_4_ind, kuris nori lankytis pas psichologa individualiai.
+
+T = 6
+   Pacientai, laukiantys, kol susidarys grupe:
+	Tuscia.
+
+   Pacientai, kurie yra aptarnaujami:
+	Pac_3_ind individualioje terapijoje pas Psi_3_ind. Likes laikas: 0.
+	Pac_4_ind individualioje terapijoje pas Psi_1_ind. Likes laikas: 2.
+
+   Psichiatrai, laukiantys klientu:
+	Psi_2_ind laukia paciento individualiai terapijai.
+
+   Psichiatrai, dirbantys su pacientais:
+	Psi_1_ind dirba individualiai su Pac_4_ind.
+	Psi_3_ind dirba individualiai su Pac_3_ind.
+
+   Atejo naujas klientas Pac_5_ind, kuris nori lankytis pas psichologa individualiai.
+
+T = 7
+   Pacientai, laukiantys, kol susidarys grupe:
+	Tuscia.
+
+   Pacientai, kurie yra aptarnaujami:
+	Pac_4_ind individualioje terapijoje pas Psi_1_ind. Likes laikas: 1.
+	Pac_5_ind individualioje terapijoje pas Psi_2_ind. Likes laikas: 2.
+
+   Psichiatrai, laukiantys klientu:
+	Psi_3_ind laukia paciento individualiai terapijai.
+
+   Psichiatrai, dirbantys su pacientais:
+	Psi_1_ind dirba individualiai su Pac_4_ind.
+	Psi_2_ind dirba individualiai su Pac_5_ind.
+
+   Naujas klientas neatejo.
+
+T = 8
+   Pacientai, laukiantys, kol susidarys grupe:
+	Tuscia.
+
+   Pacientai, kurie yra aptarnaujami:
+	Pac_4_ind individualioje terapijoje pas Psi_1_ind. Likes laikas: 0.
+	Pac_5_ind individualioje terapijoje pas Psi_2_ind. Likes laikas: 1.
+
+   Psichiatrai, laukiantys klientu:
+	Psi_3_ind laukia paciento individualiai terapijai.
+
+   Psichiatrai, dirbantys su pacientais:
+	Psi_1_ind dirba individualiai su Pac_4_ind.
+	Psi_2_ind dirba individualiai su Pac_5_ind.
+
+   Naujas klientas neatejo.
+
+T = 9
+   Pacientai, laukiantys, kol susidarys grupe:
+	Tuscia.
+
+   Pacientai, kurie yra aptarnaujami:
+	Pac_5_ind individualioje terapijoje pas Psi_2_ind. Likes laikas: 0.
+
+   Psichiatrai, laukiantys klientu:
+	Psi_1_ind laukia paciento individualiai terapijai.
+	Psi_3_ind laukia paciento individualiai terapijai.
+
+   Psichiatrai, dirbantys su pacientais:
+	Psi_2_ind dirba individualiai su Pac_5_ind.
+
+   Atejo naujas klientas Pac_6_grp, kuris nori lankytis grupinese terapijose.
+
+T = 10
+   Pacientai, laukiantys, kol susidarys grupe:
+	Pac_6_grp
+
+   Pacientai, kurie yra aptarnaujami:
+	Tuscia.
+
+   Psichiatrai, laukiantys klientu:
+	Psi_1_ind laukia paciento individualiai terapijai.
+	Psi_2_ind laukia paciento individualiai terapijai.
+	Psi_3_ind laukia paciento individualiai terapijai.
+
+   Psichiatrai, dirbantys su pacientais:
+	Tuscia.
+
+   Atejo naujas klientas Pac_7_ind, kuris nori lankytis pas psichologa individualiai.
+
+T = 11
+   Pacientai, laukiantys, kol susidarys grupe:
+	Pac_6_grp
+
+   Pacientai, kurie yra aptarnaujami:
+	Pac_7_ind individualioje terapijoje pas Psi_1_ind. Likes laikas: 2.
+
+   Psichiatrai, laukiantys klientu:
+	Psi_2_ind laukia paciento individualiai terapijai.
+	Psi_3_ind laukia paciento individualiai terapijai.
+
+   Psichiatrai, dirbantys su pacientais:
+	Psi_1_ind dirba individualiai su Pac_7_ind.
+
+   Naujas klientas neatejo.
+
+T = 12
+   Pacientai, laukiantys, kol susidarys grupe:
+	Pac_6_grp
+
+   Pacientai, kurie yra aptarnaujami:
+	Pac_7_ind individualioje terapijoje pas Psi_1_ind. Likes laikas: 1.
+
+   Psichiatrai, laukiantys klientu:
+	Psi_2_ind laukia paciento individualiai terapijai.
+	Psi_3_ind laukia paciento individualiai terapijai.
+
+   Psichiatrai, dirbantys su pacientais:
+	Psi_1_ind dirba individualiai su Pac_7_ind.
+
+   Atejo naujas klientas Pac_8_grp, kuris nori lankytis grupinese terapijose.
+
+T = 13
+   Pacientai, laukiantys, kol susidarys grupe:
+	Pac_6_grp
+	Pac_8_grp
+
+   Pacientai, kurie yra aptarnaujami:
+	Pac_7_ind individualioje terapijoje pas Psi_1_ind. Likes laikas: 0.
+
+   Psichiatrai, laukiantys klientu:
+	Psi_2_ind laukia paciento individualiai terapijai.
+	Psi_3_ind laukia paciento individualiai terapijai.
+
+   Psichiatrai, dirbantys su pacientais:
+	Psi_1_ind dirba individualiai su Pac_7_ind.
+
+   Naujas klientas neatejo.
+
+T = 14
+   Pacientai, laukiantys, kol susidarys grupe:
+	Pac_6_grp
+	Pac_8_grp
+
+   Pacientai, kurie yra aptarnaujami:
+	Tuscia.
+
+   Psichiatrai, laukiantys klientu:
+	Psi_1_ind laukia paciento individualiai terapijai.
+	Psi_2_ind laukia paciento individualiai terapijai.
+	Psi_3_ind laukia paciento individualiai terapijai.
+
+   Psichiatrai, dirbantys su pacientais:
+	Tuscia.
+
+   Naujas klientas neatejo.
+
+T = 15
+   Pacientai, laukiantys, kol susidarys grupe:
+	Pac_6_grp
+	Pac_8_grp
+
+   Pacientai, kurie yra aptarnaujami:
+	Tuscia.
+
+   Psichiatrai, laukiantys klientu:
+	Psi_1_ind laukia paciento individualiai terapijai.
+	Psi_2_ind laukia paciento individualiai terapijai.
+	Psi_3_ind laukia paciento individualiai terapijai.
+
+   Psichiatrai, dirbantys su pacientais:
+	Tuscia.
+
+   Atejo naujas klientas Pac_9_grp, kuris nori lankytis grupinese terapijose.
+
+T = 16
+   Pacientai, laukiantys, kol susidarys grupe:
+	Tuscia.
+
+   Pacientai, kurie yra aptarnaujami:
+	Pac_6_grp grupineje terapijoje pas Psi_4_grp. Likes laikas: 3.
+	Pac_8_grp grupineje terapijoje pas Psi_4_grp. Likes laikas: 3.
+	Pac_9_grp grupineje terapijoje pas Psi_4_grp. Likes laikas: 3. Issimtis.
+
+   Psichiatrai, laukiantys klientu:
+	Psi_1_ind laukia paciento individualiai terapijai.
+	Psi_2_ind laukia paciento individualiai terapijai.
+	Psi_3_ind laukia paciento individualiai terapijai.
+
+   Psichiatrai, dirbantys su pacientais:
+	Psi_4_grp dirba su grupe: 
+	   Pac_6_grp;
+	   Pac_8_grp;
+	   Pac_9_grp.
+
+   Naujas klientas neatejo.
+
+T = 17
+   Pacientai, laukiantys, kol susidarys grupe:
+	Tuscia.
+
+   Pacientai, kurie yra aptarnaujami:
+	Pac_6_grp grupineje terapijoje pas Psi_4_grp. Likes laikas: 2.
+	Pac_8_grp grupineje terapijoje pas Psi_4_grp. Likes laikas: 2. Issimtis.
+	Pac_9_grp grupineje terapijoje pas Psi_4_grp. Likes laikas: 2.
+
+   Psichiatrai, laukiantys klientu:
+	Psi_1_ind laukia paciento individualiai terapijai.
+	Psi_2_ind laukia paciento individualiai terapijai.
+	Psi_3_ind laukia paciento individualiai terapijai.
+
+   Psichiatrai, dirbantys su pacientais:
+	Psi_4_grp dirba su grupe: 
+	   Pac_6_grp;
+	   Pac_8_grp;
+	   Pac_9_grp.
+
+   Atejo naujas klientas Pac_10_ind, kuris nori lankytis pas psichologa individualiai.
+
+T = 18
+   Pacientai, laukiantys, kol susidarys grupe:
+	Tuscia.
+
+   Pacientai, kurie yra aptarnaujami:
+	Pac_10_ind individualioje terapijoje pas Psi_1_ind. Likes laikas: 2.
+	Pac_6_grp grupineje terapijoje pas Psi_4_grp. Likes laikas: 1.
+	Pac_8_grp grupineje terapijoje pas Psi_4_grp. Likes laikas: 1.
+	Pac_9_grp grupineje terapijoje pas Psi_4_grp. Likes laikas: 1.
+
+   Psichiatrai, laukiantys klientu:
+	Psi_2_ind laukia paciento individualiai terapijai.
+	Psi_3_ind laukia paciento individualiai terapijai.
+
+   Psichiatrai, dirbantys su pacientais:
+	Psi_1_ind dirba individualiai su Pac_10_ind.
+	Psi_4_grp dirba su grupe: 
+	   Pac_6_grp;
+	   Pac_8_grp;
+	   Pac_9_grp.
+
+   Naujas klientas neatejo.
+
+T = 19
+   Pacientai, laukiantys, kol susidarys grupe:
+	Tuscia.
+
+   Pacientai, kurie yra aptarnaujami:
+	Pac_10_ind individualioje terapijoje pas Psi_1_ind. Likes laikas: 1.
+	Pac_6_grp grupineje terapijoje pas Psi_4_grp. Likes laikas: 0. Issimtis.
+	Pac_8_grp grupineje terapijoje pas Psi_4_grp. Likes laikas: 0.
+	Pac_9_grp grupineje terapijoje pas Psi_4_grp. Likes laikas: 0.
+
+   Psichiatrai, laukiantys klientu:
+	Psi_2_ind laukia paciento individualiai terapijai.
+	Psi_3_ind laukia paciento individualiai terapijai.
+
+   Psichiatrai, dirbantys su pacientais:
+	Psi_1_ind dirba individualiai su Pac_10_ind.
+	Psi_4_grp dirba su grupe: 
+	   Pac_6_grp;
+	   Pac_8_grp;
+	   Pac_9_grp.
+
+   Naujas klientas neatejo.
+
+T = 20
+   Pacientai, laukiantys, kol susidarys grupe:
+	Tuscia.
+
+   Pacientai, kurie yra aptarnaujami:
+	Pac_10_ind individualioje terapijoje pas Psi_1_ind. Likes laikas: 0.
+
+   Psichiatrai, laukiantys klientu:
+	Psi_2_ind laukia paciento individualiai terapijai.
+	Psi_3_ind laukia paciento individualiai terapijai.
+	Psi_4_grp laukia, kol susirinks grupe.
+
+   Psichiatrai, dirbantys su pacientais:
+	Psi_1_ind dirba individualiai su Pac_10_ind.
+
+   Naujas klientas neatejo.
+
+Simuliacija baigesi.
+
+
+TRECIA DALIS. Rezultatas.
+
+Pac_1_ind
+Pac_2_ind
+Pac_3_ind
+Pac_4_ind
+Pac_5_ind
+Pac_6_grp
+Pac_7_ind
+Pac_8_grp
+Pac_9_grp

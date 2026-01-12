@@ -1,0 +1,92 @@
+1 DALIS. Salyga, informacija.
+
+UZDUOTIS nr. 2, VARIANTAS 8.
+AUTORIUS Nirtautas Sadauskas, GRUPE 2, POGRUPIS 2.
+SALYGA Parasyti programa sprendziancia sudoku.
+
+1.1. DALIS. Duomenys.
+
+--------------> Y
+|781|543|926
+|006|179|500
+|954|628|731
+------------
+|695|837|214
+|148|265|379
+|327|914|800
+------------
+|413|752|698
+|002|000|400
+|579|486|103
+|
+V X
+
+Tusciu langeliu 14. Uzpildytu langeliu 67.
+
+2 DALIS. Protokolas.
+
+         1) Dedamas skaicius 1 vietoje (X=2, Y=1). FAIL.
+         2) Dedamas skaicius 2 vietoje (X=2, Y=1). OK.
+         3) -Dedamas skaicius 1 vietoje (X=2, Y=2). FAIL.
+         4) -Dedamas skaicius 2 vietoje (X=2, Y=2). FAIL.
+         5) -Dedamas skaicius 3 vietoje (X=2, Y=2). OK.
+         6) --Dedamas skaicius 1 vietoje (X=2, Y=8). FAIL.
+         7) --Dedamas skaicius 2 vietoje (X=2, Y=8). FAIL.
+         8) --Dedamas skaicius 3 vietoje (X=2, Y=8). FAIL.
+         9) --Dedamas skaicius 4 vietoje (X=2, Y=8). OK.
+        10) ---Dedamas skaicius 1 vietoje (X=2, Y=9). FAIL.
+        11) ---Dedamas skaicius 2 vietoje (X=2, Y=9). FAIL.
+        12) ---Dedamas skaicius 3 vietoje (X=2, Y=9). FAIL.
+        13) ---Dedamas skaicius 4 vietoje (X=2, Y=9). FAIL.
+        14) ---Dedamas skaicius 5 vietoje (X=2, Y=9). FAIL.
+        15) ---Dedamas skaicius 6 vietoje (X=2, Y=9). FAIL.
+        16) ---Dedamas skaicius 7 vietoje (X=2, Y=9). FAIL.
+        17) ---Dedamas skaicius 8 vietoje (X=2, Y=9). FAIL.
+        18) ---Dedamas skaicius 9 vietoje (X=2, Y=9). FAIL, BACKTRACK 1 kartus.
+        19) --Dedamas skaicius 5 vietoje (X=2, Y=8). FAIL.
+        20) --Dedamas skaicius 6 vietoje (X=2, Y=8). FAIL.
+        21) --Dedamas skaicius 7 vietoje (X=2, Y=8). FAIL.
+        22) --Dedamas skaicius 8 vietoje (X=2, Y=8). OK.
+        23) ---Dedamas skaicius 1 vietoje (X=2, Y=9). FAIL.
+        24) ---Dedamas skaicius 2 vietoje (X=2, Y=9). FAIL.
+        25) ---Dedamas skaicius 3 vietoje (X=2, Y=9). FAIL.
+        26) ---Dedamas skaicius 4 vietoje (X=2, Y=9). FAIL.
+        27) ---Dedamas skaicius 5 vietoje (X=2, Y=9). FAIL.
+        28) ---Dedamas skaicius 6 vietoje (X=2, Y=9). FAIL.
+        29) ---Dedamas skaicius 7 vietoje (X=2, Y=9). FAIL.
+        30) ---Dedamas skaicius 8 vietoje (X=2, Y=9). FAIL.
+        31) ---Dedamas skaicius 9 vietoje (X=2, Y=9). FAIL, BACKTRACK 1 kartus.
+        32) --Dedamas skaicius 9 vietoje (X=2, Y=8). FAIL, BACKTRACK 1 kartus.
+        33) -Dedamas skaicius 4 vietoje (X=2, Y=2). FAIL.
+        34) -Dedamas skaicius 5 vietoje (X=2, Y=2). FAIL.
+        35) -Dedamas skaicius 6 vietoje (X=2, Y=2). FAIL.
+        36) -Dedamas skaicius 7 vietoje (X=2, Y=2). FAIL.
+        37) -Dedamas skaicius 8 vietoje (X=2, Y=2). FAIL.
+        38) -Dedamas skaicius 9 vietoje (X=2, Y=2). FAIL, BACKTRACK 1 kartus.
+        39) Dedamas skaicius 3 vietoje (X=2, Y=1). FAIL.
+        40) Dedamas skaicius 4 vietoje (X=2, Y=1). FAIL.
+        41) Dedamas skaicius 5 vietoje (X=2, Y=1). FAIL.
+        42) Dedamas skaicius 6 vietoje (X=2, Y=1). FAIL.
+        43) Dedamas skaicius 7 vietoje (X=2, Y=1). FAIL.
+        44) Dedamas skaicius 8 vietoje (X=2, Y=1). FAIL.
+        45) Dedamas skaicius 9 vietoje (X=2, Y=1). FAIL.
+
+3 DALIS. Rezultatas.
+
+Sudoku nera issprendziamas. Zingsniu skaicius 45.
+
+Sudoku sprendinys
+--------------> Y
+|781|543|926
+|006|179|500
+|954|628|731
+------------
+|695|837|214
+|148|265|379
+|327|914|800
+------------
+|413|752|698
+|002|000|400
+|579|486|103
+|
+V X

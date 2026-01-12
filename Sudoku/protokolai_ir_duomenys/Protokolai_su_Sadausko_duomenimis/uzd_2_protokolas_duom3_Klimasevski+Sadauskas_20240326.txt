@@ -1,0 +1,117 @@
+2 uzduotis. 8 variantas. A. Klimasevski. 1 kursas. 5 grupe. 1 pogrupis.
+
+Salyga. Sudoku. Parasyti programa, isprendziancia Sudoku.
+
+Veikimas. Algoritmas pradeda nuo langelio X=1, Y=1 ir keliauja iki eilutes galo X=9.
+Taip pereinamaos visos eilutes iki kol yra pasiekiamas langelis X=9, Y=9. 
+Jei sprendinys rastas, programa baigiasi.
+
+
+PIRMA DALIS. Duomenys.
+
+   Duomenu failo pavadinimas: "Sadauskas_duom3_20230329.txt".
+   Nuskaityti pradiniai duomenys:
+
+ Y ^
+   |
+ 9 | 7 8 1  5 4 3  9 2 6 
+ 8 | 0 0 6  1 7 9  5 0 0 
+ 7 | 9 5 4  6 2 8  7 3 1 
+   |
+ 6 | 6 9 5  8 3 7  2 1 4 
+ 5 | 1 4 8  2 6 5  3 7 9 
+ 4 | 3 2 7  9 1 4  8 0 0 
+   |
+ 3 | 4 1 3  7 5 2  6 9 8 
+ 2 | 0 0 2  0 0 0  4 0 0 
+ 1 | 5 7 9  4 8 6  1 0 3 
+   ----------------------> X
+     1 2 3  4 5 6  7 8 9
+
+
+ANTRA DALIS. Protokolas.
+
+     1)  X=1; Y=9. Langelis uzimtas skaiciumi 7. Pereinama prie sekancio skaiciaus eiluteje.
+     2)  X=2; Y=9. Langelis uzimtas skaiciumi 8. Pereinama prie sekancio skaiciaus eiluteje.
+     3)  X=3; Y=9. Langelis uzimtas skaiciumi 1. Pereinama prie sekancio skaiciaus eiluteje.
+     4)  X=4; Y=9. Langelis uzimtas skaiciumi 5. Pereinama prie sekancio skaiciaus eiluteje.
+     5)  X=5; Y=9. Langelis uzimtas skaiciumi 4. Pereinama prie sekancio skaiciaus eiluteje.
+     6)  X=6; Y=9. Langelis uzimtas skaiciumi 3. Pereinama prie sekancio skaiciaus eiluteje.
+     7)  X=7; Y=9. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+     8)  X=8; Y=9. Langelis uzimtas skaiciumi 2. Pereinama prie sekancio skaiciaus eiluteje.
+     9)  X=9; Y=9. Langelis uzimtas skaiciumi 6. Pereinama prie sekancio skaiciaus zemesneje eiluteje.
+    10)  X=1; Y=8. Bandomas skaicius 1. FAIL.
+    11)  X=1; Y=8. Bandomas skaicius 2. GERAI. Skaicius 2 issaugotas.
+    12) - X=2; Y=8. Bandomas skaicius 1. FAIL.
+    13) - X=2; Y=8. Bandomas skaicius 2. FAIL.
+    14) - X=2; Y=8. Bandomas skaicius 3. GERAI. Skaicius 3 issaugotas.
+    15) -- X=3; Y=8. Langelis uzimtas skaiciumi 6. Pereinama prie sekancio skaiciaus eiluteje.
+    16) -- X=4; Y=8. Langelis uzimtas skaiciumi 1. Pereinama prie sekancio skaiciaus eiluteje.
+    17) -- X=5; Y=8. Langelis uzimtas skaiciumi 7. Pereinama prie sekancio skaiciaus eiluteje.
+    18) -- X=6; Y=8. Langelis uzimtas skaiciumi 9. Pereinama prie sekancio skaiciaus eiluteje.
+    19) -- X=7; Y=8. Langelis uzimtas skaiciumi 5. Pereinama prie sekancio skaiciaus eiluteje.
+    20) -- X=8; Y=8. Bandomas skaicius 1. FAIL.
+    21) -- X=8; Y=8. Bandomas skaicius 2. FAIL.
+    22) -- X=8; Y=8. Bandomas skaicius 3. FAIL.
+    23) -- X=8; Y=8. Bandomas skaicius 4. GERAI. Skaicius 4 issaugotas.
+    24) --- X=9; Y=8. Bandomas skaicius 1. FAIL.
+    25) --- X=9; Y=8. Bandomas skaicius 2. FAIL.
+    26) --- X=9; Y=8. Bandomas skaicius 3. FAIL.
+    27) --- X=9; Y=8. Bandomas skaicius 4. FAIL.
+    28) --- X=9; Y=8. Bandomas skaicius 5. FAIL.
+    29) --- X=9; Y=8. Bandomas skaicius 6. FAIL.
+    30) --- X=9; Y=8. Bandomas skaicius 7. FAIL.
+    31) --- X=9; Y=8. Bandomas skaicius 8. FAIL.
+    32) --- X=9; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+    33) -- X=8; Y=8. Bandomas skaicius 5. FAIL.
+    34) -- X=8; Y=8. Bandomas skaicius 6. FAIL.
+    35) -- X=8; Y=8. Bandomas skaicius 7. FAIL.
+    36) -- X=8; Y=8. Bandomas skaicius 8. GERAI. Skaicius 8 issaugotas.
+    37) --- X=9; Y=8. Bandomas skaicius 1. FAIL.
+    38) --- X=9; Y=8. Bandomas skaicius 2. FAIL.
+    39) --- X=9; Y=8. Bandomas skaicius 3. FAIL.
+    40) --- X=9; Y=8. Bandomas skaicius 4. FAIL.
+    41) --- X=9; Y=8. Bandomas skaicius 5. FAIL.
+    42) --- X=9; Y=8. Bandomas skaicius 6. FAIL.
+    43) --- X=9; Y=8. Bandomas skaicius 7. FAIL.
+    44) --- X=9; Y=8. Bandomas skaicius 8. FAIL.
+    45) --- X=9; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+    46) -- X=8; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+    47) - X=2; Y=8. Bandomas skaicius 4. FAIL.
+    48) - X=2; Y=8. Bandomas skaicius 5. FAIL.
+    49) - X=2; Y=8. Bandomas skaicius 6. FAIL.
+    50) - X=2; Y=8. Bandomas skaicius 7. FAIL.
+    51) - X=2; Y=8. Bandomas skaicius 8. FAIL.
+    52) - X=2; Y=8. Bandomas skaicius 9. FAIL. BACKTRACK
+    53)  X=1; Y=8. Bandomas skaicius 3. FAIL.
+    54)  X=1; Y=8. Bandomas skaicius 4. FAIL.
+    55)  X=1; Y=8. Bandomas skaicius 5. FAIL.
+    56)  X=1; Y=8. Bandomas skaicius 6. FAIL.
+    57)  X=1; Y=8. Bandomas skaicius 7. FAIL.
+    58)  X=1; Y=8. Bandomas skaicius 8. FAIL.
+    59)  X=1; Y=8. Bandomas skaicius 9. FAIL.
+   Sprendinys nerastas.
+
+
+TRECIA DALIS. Rezultatas.
+
+   Sudoku neisprendziamas.
+   Pradiniai duomenys:
+
+ Y ^
+   |
+ 9 | 7 8 1  5 4 3  9 2 6 
+ 8 | 0 0 6  1 7 9  5 0 0 
+ 7 | 9 5 4  6 2 8  7 3 1 
+   |
+ 6 | 6 9 5  8 3 7  2 1 4 
+ 5 | 1 4 8  2 6 5  3 7 9 
+ 4 | 3 2 7  9 1 4  8 0 0 
+   |
+ 3 | 4 1 3  7 5 2  6 9 8 
+ 2 | 0 0 2  0 0 0  4 0 0 
+ 1 | 5 7 9  4 8 6  1 0 3 
+   ----------------------> X
+     1 2 3  4 5 6  7 8 9
+
+

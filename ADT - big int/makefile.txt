@@ -1,0 +1,10 @@
+all: programa testavimas
+
+programa: main2.c funkcijos.c klaiduPranesimai.c
+	gcc main2.c funkcijos.c klaiduPranesimai.c -o programa
+
+testavimas: testai.c funkcijos.c klaiduPranesimai.c
+	gcc testai.c funkcijos.c klaiduPranesimai.c -o testavimas
+
+clean:
+	cmd /c del programa.exe testavimas.exe

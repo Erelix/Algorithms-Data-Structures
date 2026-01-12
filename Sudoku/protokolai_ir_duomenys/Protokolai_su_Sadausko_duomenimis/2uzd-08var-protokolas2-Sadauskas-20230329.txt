@@ -1,0 +1,1230 @@
+1 DALIS. Salyga, informacija.
+
+UZDUOTIS nr. 2, VARIANTAS 8.
+AUTORIUS Nirtautas Sadauskas, GRUPE 2, POGRUPIS 2.
+SALYGA Parasyti programa sprendziancia sudoku.
+
+1.1. DALIS. Duomenys.
+
+--------------> Y
+|040|020|865
+|700|608|000
+|100|004|702
+------------
+|018|740|000
+|005|209|600
+|000|086|150
+------------
+|901|500|006
+|000|802|007
+|873|060|020
+|
+V X
+
+Tusciu langeliu 45. Uzpildytu langeliu 36.
+
+2 DALIS. Protokolas.
+
+         1) Dedamas skaicius 1 vietoje (X=1, Y=1). FAIL.
+         2) Dedamas skaicius 2 vietoje (X=1, Y=1). FAIL.
+         3) Dedamas skaicius 3 vietoje (X=1, Y=1). OK.
+         4) -Dedamas skaicius 1 vietoje (X=1, Y=3). FAIL.
+         5) -Dedamas skaicius 2 vietoje (X=1, Y=3). FAIL.
+         6) -Dedamas skaicius 3 vietoje (X=1, Y=3). FAIL.
+         7) -Dedamas skaicius 4 vietoje (X=1, Y=3). FAIL.
+         8) -Dedamas skaicius 5 vietoje (X=1, Y=3). FAIL.
+         9) -Dedamas skaicius 6 vietoje (X=1, Y=3). FAIL.
+        10) -Dedamas skaicius 7 vietoje (X=1, Y=3). FAIL.
+        11) -Dedamas skaicius 8 vietoje (X=1, Y=3). FAIL.
+        12) -Dedamas skaicius 9 vietoje (X=1, Y=3). OK.
+        13) --Dedamas skaicius 1 vietoje (X=1, Y=4). OK.
+        14) ---Dedamas skaicius 1 vietoje (X=1, Y=6). FAIL.
+        15) ---Dedamas skaicius 2 vietoje (X=1, Y=6). FAIL.
+        16) ---Dedamas skaicius 3 vietoje (X=1, Y=6). FAIL.
+        17) ---Dedamas skaicius 4 vietoje (X=1, Y=6). FAIL.
+        18) ---Dedamas skaicius 5 vietoje (X=1, Y=6). FAIL.
+        19) ---Dedamas skaicius 6 vietoje (X=1, Y=6). FAIL.
+        20) ---Dedamas skaicius 7 vietoje (X=1, Y=6). OK.
+        21) ----Dedamas skaicius 1 vietoje (X=2, Y=2). FAIL.
+        22) ----Dedamas skaicius 2 vietoje (X=2, Y=2). OK.
+        23) -----Dedamas skaicius 1 vietoje (X=2, Y=3). FAIL.
+        24) -----Dedamas skaicius 2 vietoje (X=2, Y=3). FAIL.
+        25) -----Dedamas skaicius 3 vietoje (X=2, Y=3). FAIL.
+        26) -----Dedamas skaicius 4 vietoje (X=2, Y=3). FAIL.
+        27) -----Dedamas skaicius 5 vietoje (X=2, Y=3). FAIL.
+        28) -----Dedamas skaicius 6 vietoje (X=2, Y=3). FAIL.
+        29) -----Dedamas skaicius 7 vietoje (X=2, Y=3). FAIL.
+        30) -----Dedamas skaicius 8 vietoje (X=2, Y=3). FAIL.
+        31) -----Dedamas skaicius 9 vietoje (X=2, Y=3). FAIL, BACKTRACK 1 kartus.
+        32) ----Dedamas skaicius 3 vietoje (X=2, Y=2). FAIL.
+        33) ----Dedamas skaicius 4 vietoje (X=2, Y=2). FAIL.
+        34) ----Dedamas skaicius 5 vietoje (X=2, Y=2). OK.
+        35) -----Dedamas skaicius 1 vietoje (X=2, Y=3). FAIL.
+        36) -----Dedamas skaicius 2 vietoje (X=2, Y=3). OK.
+        37) ------Dedamas skaicius 1 vietoje (X=2, Y=5). FAIL.
+        38) ------Dedamas skaicius 2 vietoje (X=2, Y=5). FAIL.
+        39) ------Dedamas skaicius 3 vietoje (X=2, Y=5). OK.
+        40) -------Dedamas skaicius 1 vietoje (X=2, Y=7). FAIL.
+        41) -------Dedamas skaicius 2 vietoje (X=2, Y=7). FAIL.
+        42) -------Dedamas skaicius 3 vietoje (X=2, Y=7). FAIL.
+        43) -------Dedamas skaicius 4 vietoje (X=2, Y=7). OK.
+        44) --------Dedamas skaicius 1 vietoje (X=2, Y=8). OK.
+        45) ---------Dedamas skaicius 1 vietoje (X=2, Y=9). FAIL.
+        46) ---------Dedamas skaicius 2 vietoje (X=2, Y=9). FAIL.
+        47) ---------Dedamas skaicius 3 vietoje (X=2, Y=9). FAIL.
+        48) ---------Dedamas skaicius 4 vietoje (X=2, Y=9). FAIL.
+        49) ---------Dedamas skaicius 5 vietoje (X=2, Y=9). FAIL.
+        50) ---------Dedamas skaicius 6 vietoje (X=2, Y=9). FAIL.
+        51) ---------Dedamas skaicius 7 vietoje (X=2, Y=9). FAIL.
+        52) ---------Dedamas skaicius 8 vietoje (X=2, Y=9). FAIL.
+        53) ---------Dedamas skaicius 9 vietoje (X=2, Y=9). OK.
+        54) ----------Dedamas skaicius 1 vietoje (X=3, Y=2). FAIL.
+        55) ----------Dedamas skaicius 2 vietoje (X=3, Y=2). FAIL.
+        56) ----------Dedamas skaicius 3 vietoje (X=3, Y=2). FAIL.
+        57) ----------Dedamas skaicius 4 vietoje (X=3, Y=2). FAIL.
+        58) ----------Dedamas skaicius 5 vietoje (X=3, Y=2). FAIL.
+        59) ----------Dedamas skaicius 6 vietoje (X=3, Y=2). OK.
+        60) -----------Dedamas skaicius 1 vietoje (X=3, Y=3). FAIL.
+        61) -----------Dedamas skaicius 2 vietoje (X=3, Y=3). FAIL.
+        62) -----------Dedamas skaicius 3 vietoje (X=3, Y=3). FAIL.
+        63) -----------Dedamas skaicius 4 vietoje (X=3, Y=3). FAIL.
+        64) -----------Dedamas skaicius 5 vietoje (X=3, Y=3). FAIL.
+        65) -----------Dedamas skaicius 6 vietoje (X=3, Y=3). FAIL.
+        66) -----------Dedamas skaicius 7 vietoje (X=3, Y=3). FAIL.
+        67) -----------Dedamas skaicius 8 vietoje (X=3, Y=3). FAIL.
+        68) -----------Dedamas skaicius 9 vietoje (X=3, Y=3). FAIL, BACKTRACK 1 kartus.
+        69) ----------Dedamas skaicius 7 vietoje (X=3, Y=2). FAIL.
+        70) ----------Dedamas skaicius 8 vietoje (X=3, Y=2). OK.
+        71) -----------Dedamas skaicius 1 vietoje (X=3, Y=3). FAIL.
+        72) -----------Dedamas skaicius 2 vietoje (X=3, Y=3). FAIL.
+        73) -----------Dedamas skaicius 3 vietoje (X=3, Y=3). FAIL.
+        74) -----------Dedamas skaicius 4 vietoje (X=3, Y=3). FAIL.
+        75) -----------Dedamas skaicius 5 vietoje (X=3, Y=3). FAIL.
+        76) -----------Dedamas skaicius 6 vietoje (X=3, Y=3). OK.
+        77) ------------Dedamas skaicius 1 vietoje (X=3, Y=4). FAIL.
+        78) ------------Dedamas skaicius 2 vietoje (X=3, Y=4). FAIL.
+        79) ------------Dedamas skaicius 3 vietoje (X=3, Y=4). FAIL.
+        80) ------------Dedamas skaicius 4 vietoje (X=3, Y=4). FAIL.
+        81) ------------Dedamas skaicius 5 vietoje (X=3, Y=4). FAIL.
+        82) ------------Dedamas skaicius 6 vietoje (X=3, Y=4). FAIL.
+        83) ------------Dedamas skaicius 7 vietoje (X=3, Y=4). FAIL.
+        84) ------------Dedamas skaicius 8 vietoje (X=3, Y=4). FAIL.
+        85) ------------Dedamas skaicius 9 vietoje (X=3, Y=4). OK.
+        86) -------------Dedamas skaicius 1 vietoje (X=3, Y=5). FAIL.
+        87) -------------Dedamas skaicius 2 vietoje (X=3, Y=5). FAIL.
+        88) -------------Dedamas skaicius 3 vietoje (X=3, Y=5). FAIL.
+        89) -------------Dedamas skaicius 4 vietoje (X=3, Y=5). FAIL.
+        90) -------------Dedamas skaicius 5 vietoje (X=3, Y=5). OK.
+        91) --------------Dedamas skaicius 1 vietoje (X=3, Y=8). FAIL.
+        92) --------------Dedamas skaicius 2 vietoje (X=3, Y=8). FAIL.
+        93) --------------Dedamas skaicius 3 vietoje (X=3, Y=8). OK.
+        94) ---------------Dedamas skaicius 1 vietoje (X=4, Y=1). FAIL.
+        95) ---------------Dedamas skaicius 2 vietoje (X=4, Y=1). OK.
+        96) ----------------Dedamas skaicius 1 vietoje (X=4, Y=6). FAIL.
+        97) ----------------Dedamas skaicius 2 vietoje (X=4, Y=6). FAIL.
+        98) ----------------Dedamas skaicius 3 vietoje (X=4, Y=6). OK.
+        99) -----------------Dedamas skaicius 1 vietoje (X=4, Y=7). FAIL.
+       100) -----------------Dedamas skaicius 2 vietoje (X=4, Y=7). FAIL.
+       101) -----------------Dedamas skaicius 3 vietoje (X=4, Y=7). FAIL.
+       102) -----------------Dedamas skaicius 4 vietoje (X=4, Y=7). FAIL.
+       103) -----------------Dedamas skaicius 5 vietoje (X=4, Y=7). FAIL.
+       104) -----------------Dedamas skaicius 6 vietoje (X=4, Y=7). FAIL.
+       105) -----------------Dedamas skaicius 7 vietoje (X=4, Y=7). FAIL.
+       106) -----------------Dedamas skaicius 8 vietoje (X=4, Y=7). FAIL.
+       107) -----------------Dedamas skaicius 9 vietoje (X=4, Y=7). OK.
+       108) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       109) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       110) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       111) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       112) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       113) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       114) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       115) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       116) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). FAIL, BACKTRACK 2 kartus.
+       117) ----------------Dedamas skaicius 4 vietoje (X=4, Y=6). FAIL.
+       118) ----------------Dedamas skaicius 5 vietoje (X=4, Y=6). OK.
+       119) -----------------Dedamas skaicius 1 vietoje (X=4, Y=7). FAIL.
+       120) -----------------Dedamas skaicius 2 vietoje (X=4, Y=7). FAIL.
+       121) -----------------Dedamas skaicius 3 vietoje (X=4, Y=7). OK.
+       122) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       123) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       124) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       125) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       126) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       127) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       128) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       129) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       130) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). OK.
+       131) -------------------Dedamas skaicius 1 vietoje (X=4, Y=9). FAIL.
+       132) -------------------Dedamas skaicius 2 vietoje (X=4, Y=9). FAIL.
+       133) -------------------Dedamas skaicius 3 vietoje (X=4, Y=9). FAIL.
+       134) -------------------Dedamas skaicius 4 vietoje (X=4, Y=9). FAIL.
+       135) -------------------Dedamas skaicius 5 vietoje (X=4, Y=9). FAIL.
+       136) -------------------Dedamas skaicius 6 vietoje (X=4, Y=9). FAIL.
+       137) -------------------Dedamas skaicius 7 vietoje (X=4, Y=9). FAIL.
+       138) -------------------Dedamas skaicius 8 vietoje (X=4, Y=9). FAIL.
+       139) -------------------Dedamas skaicius 9 vietoje (X=4, Y=9). FAIL, BACKTRACK 2 kartus.
+       140) -----------------Dedamas skaicius 4 vietoje (X=4, Y=7). FAIL.
+       141) -----------------Dedamas skaicius 5 vietoje (X=4, Y=7). FAIL.
+       142) -----------------Dedamas skaicius 6 vietoje (X=4, Y=7). FAIL.
+       143) -----------------Dedamas skaicius 7 vietoje (X=4, Y=7). FAIL.
+       144) -----------------Dedamas skaicius 8 vietoje (X=4, Y=7). FAIL.
+       145) -----------------Dedamas skaicius 9 vietoje (X=4, Y=7). OK.
+       146) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       147) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       148) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       149) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       150) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       151) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       152) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       153) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       154) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). FAIL, BACKTRACK 2 kartus.
+       155) ----------------Dedamas skaicius 6 vietoje (X=4, Y=6). FAIL.
+       156) ----------------Dedamas skaicius 7 vietoje (X=4, Y=6). FAIL.
+       157) ----------------Dedamas skaicius 8 vietoje (X=4, Y=6). FAIL.
+       158) ----------------Dedamas skaicius 9 vietoje (X=4, Y=6). FAIL, BACKTRACK 1 kartus.
+       159) ---------------Dedamas skaicius 3 vietoje (X=4, Y=1). FAIL.
+       160) ---------------Dedamas skaicius 4 vietoje (X=4, Y=1). FAIL.
+       161) ---------------Dedamas skaicius 5 vietoje (X=4, Y=1). FAIL.
+       162) ---------------Dedamas skaicius 6 vietoje (X=4, Y=1). OK.
+       163) ----------------Dedamas skaicius 1 vietoje (X=4, Y=6). FAIL.
+       164) ----------------Dedamas skaicius 2 vietoje (X=4, Y=6). FAIL.
+       165) ----------------Dedamas skaicius 3 vietoje (X=4, Y=6). OK.
+       166) -----------------Dedamas skaicius 1 vietoje (X=4, Y=7). FAIL.
+       167) -----------------Dedamas skaicius 2 vietoje (X=4, Y=7). OK.
+       168) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       169) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       170) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       171) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       172) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       173) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       174) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       175) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       176) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). OK.
+       177) -------------------Dedamas skaicius 1 vietoje (X=4, Y=9). FAIL.
+       178) -------------------Dedamas skaicius 2 vietoje (X=4, Y=9). FAIL.
+       179) -------------------Dedamas skaicius 3 vietoje (X=4, Y=9). FAIL.
+       180) -------------------Dedamas skaicius 4 vietoje (X=4, Y=9). FAIL.
+       181) -------------------Dedamas skaicius 5 vietoje (X=4, Y=9). FAIL.
+       182) -------------------Dedamas skaicius 6 vietoje (X=4, Y=9). FAIL.
+       183) -------------------Dedamas skaicius 7 vietoje (X=4, Y=9). FAIL.
+       184) -------------------Dedamas skaicius 8 vietoje (X=4, Y=9). FAIL.
+       185) -------------------Dedamas skaicius 9 vietoje (X=4, Y=9). FAIL, BACKTRACK 2 kartus.
+       186) -----------------Dedamas skaicius 3 vietoje (X=4, Y=7). FAIL.
+       187) -----------------Dedamas skaicius 4 vietoje (X=4, Y=7). FAIL.
+       188) -----------------Dedamas skaicius 5 vietoje (X=4, Y=7). FAIL.
+       189) -----------------Dedamas skaicius 6 vietoje (X=4, Y=7). FAIL.
+       190) -----------------Dedamas skaicius 7 vietoje (X=4, Y=7). FAIL.
+       191) -----------------Dedamas skaicius 8 vietoje (X=4, Y=7). FAIL.
+       192) -----------------Dedamas skaicius 9 vietoje (X=4, Y=7). OK.
+       193) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       194) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       195) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       196) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       197) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       198) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       199) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       200) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       201) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). FAIL, BACKTRACK 2 kartus.
+       202) ----------------Dedamas skaicius 4 vietoje (X=4, Y=6). FAIL.
+       203) ----------------Dedamas skaicius 5 vietoje (X=4, Y=6). OK.
+       204) -----------------Dedamas skaicius 1 vietoje (X=4, Y=7). FAIL.
+       205) -----------------Dedamas skaicius 2 vietoje (X=4, Y=7). OK.
+       206) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       207) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       208) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       209) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       210) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       211) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       212) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       213) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       214) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). OK.
+       215) -------------------Dedamas skaicius 1 vietoje (X=4, Y=9). FAIL.
+       216) -------------------Dedamas skaicius 2 vietoje (X=4, Y=9). FAIL.
+       217) -------------------Dedamas skaicius 3 vietoje (X=4, Y=9). OK.
+       218) --------------------Dedamas skaicius 1 vietoje (X=5, Y=1). FAIL.
+       219) --------------------Dedamas skaicius 2 vietoje (X=5, Y=1). FAIL.
+       220) --------------------Dedamas skaicius 3 vietoje (X=5, Y=1). FAIL.
+       221) --------------------Dedamas skaicius 4 vietoje (X=5, Y=1). OK.
+       222) ---------------------Dedamas skaicius 1 vietoje (X=5, Y=2). FAIL.
+       223) ---------------------Dedamas skaicius 2 vietoje (X=5, Y=2). FAIL.
+       224) ---------------------Dedamas skaicius 3 vietoje (X=5, Y=2). OK.
+       225) ----------------------Dedamas skaicius 1 vietoje (X=5, Y=5). OK.
+       226) -----------------------Dedamas skaicius 1 vietoje (X=5, Y=8). FAIL.
+       227) -----------------------Dedamas skaicius 2 vietoje (X=5, Y=8). FAIL.
+       228) -----------------------Dedamas skaicius 3 vietoje (X=5, Y=8). FAIL.
+       229) -----------------------Dedamas skaicius 4 vietoje (X=5, Y=8). FAIL.
+       230) -----------------------Dedamas skaicius 5 vietoje (X=5, Y=8). FAIL.
+       231) -----------------------Dedamas skaicius 6 vietoje (X=5, Y=8). FAIL.
+       232) -----------------------Dedamas skaicius 7 vietoje (X=5, Y=8). OK.
+       233) ------------------------Dedamas skaicius 1 vietoje (X=5, Y=9). FAIL.
+       234) ------------------------Dedamas skaicius 2 vietoje (X=5, Y=9). FAIL.
+       235) ------------------------Dedamas skaicius 3 vietoje (X=5, Y=9). FAIL.
+       236) ------------------------Dedamas skaicius 4 vietoje (X=5, Y=9). FAIL.
+       237) ------------------------Dedamas skaicius 5 vietoje (X=5, Y=9). FAIL.
+       238) ------------------------Dedamas skaicius 6 vietoje (X=5, Y=9). FAIL.
+       239) ------------------------Dedamas skaicius 7 vietoje (X=5, Y=9). FAIL.
+       240) ------------------------Dedamas skaicius 8 vietoje (X=5, Y=9). OK.
+       241) -------------------------Dedamas skaicius 1 vietoje (X=6, Y=1). FAIL.
+       242) -------------------------Dedamas skaicius 2 vietoje (X=6, Y=1). OK.
+       243) --------------------------Dedamas skaicius 1 vietoje (X=6, Y=2). FAIL.
+       244) --------------------------Dedamas skaicius 2 vietoje (X=6, Y=2). FAIL.
+       245) --------------------------Dedamas skaicius 3 vietoje (X=6, Y=2). FAIL.
+       246) --------------------------Dedamas skaicius 4 vietoje (X=6, Y=2). FAIL.
+       247) --------------------------Dedamas skaicius 5 vietoje (X=6, Y=2). FAIL.
+       248) --------------------------Dedamas skaicius 6 vietoje (X=6, Y=2). FAIL.
+       249) --------------------------Dedamas skaicius 7 vietoje (X=6, Y=2). FAIL.
+       250) --------------------------Dedamas skaicius 8 vietoje (X=6, Y=2). FAIL.
+       251) --------------------------Dedamas skaicius 9 vietoje (X=6, Y=2). OK.
+       252) ---------------------------Dedamas skaicius 1 vietoje (X=6, Y=3). FAIL.
+       253) ---------------------------Dedamas skaicius 2 vietoje (X=6, Y=3). FAIL.
+       254) ---------------------------Dedamas skaicius 3 vietoje (X=6, Y=3). FAIL.
+       255) ---------------------------Dedamas skaicius 4 vietoje (X=6, Y=3). FAIL.
+       256) ---------------------------Dedamas skaicius 5 vietoje (X=6, Y=3). FAIL.
+       257) ---------------------------Dedamas skaicius 6 vietoje (X=6, Y=3). FAIL.
+       258) ---------------------------Dedamas skaicius 7 vietoje (X=6, Y=3). OK.
+       259) ----------------------------Dedamas skaicius 1 vietoje (X=6, Y=4). FAIL.
+       260) ----------------------------Dedamas skaicius 2 vietoje (X=6, Y=4). FAIL.
+       261) ----------------------------Dedamas skaicius 3 vietoje (X=6, Y=4). OK.
+       262) -----------------------------Dedamas skaicius 1 vietoje (X=6, Y=9). FAIL.
+       263) -----------------------------Dedamas skaicius 2 vietoje (X=6, Y=9). FAIL.
+       264) -----------------------------Dedamas skaicius 3 vietoje (X=6, Y=9). FAIL.
+       265) -----------------------------Dedamas skaicius 4 vietoje (X=6, Y=9). OK.
+       266) ------------------------------Dedamas skaicius 1 vietoje (X=7, Y=2). FAIL.
+       267) ------------------------------Dedamas skaicius 2 vietoje (X=7, Y=2). OK.
+       268) -------------------------------Dedamas skaicius 1 vietoje (X=7, Y=5). FAIL.
+       269) -------------------------------Dedamas skaicius 2 vietoje (X=7, Y=5). FAIL.
+       270) -------------------------------Dedamas skaicius 3 vietoje (X=7, Y=5). FAIL.
+       271) -------------------------------Dedamas skaicius 4 vietoje (X=7, Y=5). FAIL.
+       272) -------------------------------Dedamas skaicius 5 vietoje (X=7, Y=5). FAIL.
+       273) -------------------------------Dedamas skaicius 6 vietoje (X=7, Y=5). FAIL.
+       274) -------------------------------Dedamas skaicius 7 vietoje (X=7, Y=5). OK.
+       275) --------------------------------Dedamas skaicius 1 vietoje (X=7, Y=6). FAIL.
+       276) --------------------------------Dedamas skaicius 2 vietoje (X=7, Y=6). FAIL.
+       277) --------------------------------Dedamas skaicius 3 vietoje (X=7, Y=6). OK.
+       278) ---------------------------------Dedamas skaicius 1 vietoje (X=7, Y=7). FAIL.
+       279) ---------------------------------Dedamas skaicius 2 vietoje (X=7, Y=7). FAIL.
+       280) ---------------------------------Dedamas skaicius 3 vietoje (X=7, Y=7). FAIL.
+       281) ---------------------------------Dedamas skaicius 4 vietoje (X=7, Y=7). FAIL.
+       282) ---------------------------------Dedamas skaicius 5 vietoje (X=7, Y=7). FAIL.
+       283) ---------------------------------Dedamas skaicius 6 vietoje (X=7, Y=7). FAIL.
+       284) ---------------------------------Dedamas skaicius 7 vietoje (X=7, Y=7). FAIL.
+       285) ---------------------------------Dedamas skaicius 8 vietoje (X=7, Y=7). FAIL.
+       286) ---------------------------------Dedamas skaicius 9 vietoje (X=7, Y=7). FAIL, BACKTRACK 1 kartus.
+       287) --------------------------------Dedamas skaicius 4 vietoje (X=7, Y=6). FAIL.
+       288) --------------------------------Dedamas skaicius 5 vietoje (X=7, Y=6). FAIL.
+       289) --------------------------------Dedamas skaicius 6 vietoje (X=7, Y=6). FAIL.
+       290) --------------------------------Dedamas skaicius 7 vietoje (X=7, Y=6). FAIL.
+       291) --------------------------------Dedamas skaicius 8 vietoje (X=7, Y=6). FAIL.
+       292) --------------------------------Dedamas skaicius 9 vietoje (X=7, Y=6). FAIL, BACKTRACK 1 kartus.
+       293) -------------------------------Dedamas skaicius 8 vietoje (X=7, Y=5). FAIL.
+       294) -------------------------------Dedamas skaicius 9 vietoje (X=7, Y=5). FAIL, BACKTRACK 1 kartus.
+       295) ------------------------------Dedamas skaicius 3 vietoje (X=7, Y=2). FAIL.
+       296) ------------------------------Dedamas skaicius 4 vietoje (X=7, Y=2). FAIL.
+       297) ------------------------------Dedamas skaicius 5 vietoje (X=7, Y=2). FAIL.
+       298) ------------------------------Dedamas skaicius 6 vietoje (X=7, Y=2). FAIL.
+       299) ------------------------------Dedamas skaicius 7 vietoje (X=7, Y=2). FAIL.
+       300) ------------------------------Dedamas skaicius 8 vietoje (X=7, Y=2). FAIL.
+       301) ------------------------------Dedamas skaicius 9 vietoje (X=7, Y=2). FAIL, BACKTRACK 1 kartus.
+       302) -----------------------------Dedamas skaicius 5 vietoje (X=6, Y=9). FAIL.
+       303) -----------------------------Dedamas skaicius 6 vietoje (X=6, Y=9). FAIL.
+       304) -----------------------------Dedamas skaicius 7 vietoje (X=6, Y=9). FAIL.
+       305) -----------------------------Dedamas skaicius 8 vietoje (X=6, Y=9). FAIL.
+       306) -----------------------------Dedamas skaicius 9 vietoje (X=6, Y=9). FAIL, BACKTRACK 1 kartus.
+       307) ----------------------------Dedamas skaicius 4 vietoje (X=6, Y=4). FAIL.
+       308) ----------------------------Dedamas skaicius 5 vietoje (X=6, Y=4). FAIL.
+       309) ----------------------------Dedamas skaicius 6 vietoje (X=6, Y=4). FAIL.
+       310) ----------------------------Dedamas skaicius 7 vietoje (X=6, Y=4). FAIL.
+       311) ----------------------------Dedamas skaicius 8 vietoje (X=6, Y=4). FAIL.
+       312) ----------------------------Dedamas skaicius 9 vietoje (X=6, Y=4). FAIL, BACKTRACK 1 kartus.
+       313) ---------------------------Dedamas skaicius 8 vietoje (X=6, Y=3). FAIL.
+       314) ---------------------------Dedamas skaicius 9 vietoje (X=6, Y=3). FAIL, BACKTRACK 2 kartus.
+       315) -------------------------Dedamas skaicius 3 vietoje (X=6, Y=1). FAIL.
+       316) -------------------------Dedamas skaicius 4 vietoje (X=6, Y=1). FAIL.
+       317) -------------------------Dedamas skaicius 5 vietoje (X=6, Y=1). FAIL.
+       318) -------------------------Dedamas skaicius 6 vietoje (X=6, Y=1). FAIL.
+       319) -------------------------Dedamas skaicius 7 vietoje (X=6, Y=1). FAIL.
+       320) -------------------------Dedamas skaicius 8 vietoje (X=6, Y=1). FAIL.
+       321) -------------------------Dedamas skaicius 9 vietoje (X=6, Y=1). FAIL, BACKTRACK 1 kartus.
+       322) ------------------------Dedamas skaicius 9 vietoje (X=5, Y=9). FAIL, BACKTRACK 1 kartus.
+       323) -----------------------Dedamas skaicius 8 vietoje (X=5, Y=8). OK.
+       324) ------------------------Dedamas skaicius 1 vietoje (X=5, Y=9). FAIL.
+       325) ------------------------Dedamas skaicius 2 vietoje (X=5, Y=9). FAIL.
+       326) ------------------------Dedamas skaicius 3 vietoje (X=5, Y=9). FAIL.
+       327) ------------------------Dedamas skaicius 4 vietoje (X=5, Y=9). FAIL.
+       328) ------------------------Dedamas skaicius 5 vietoje (X=5, Y=9). FAIL.
+       329) ------------------------Dedamas skaicius 6 vietoje (X=5, Y=9). FAIL.
+       330) ------------------------Dedamas skaicius 7 vietoje (X=5, Y=9). FAIL.
+       331) ------------------------Dedamas skaicius 8 vietoje (X=5, Y=9). FAIL.
+       332) ------------------------Dedamas skaicius 9 vietoje (X=5, Y=9). FAIL, BACKTRACK 1 kartus.
+       333) -----------------------Dedamas skaicius 9 vietoje (X=5, Y=8). FAIL, BACKTRACK 1 kartus.
+       334) ----------------------Dedamas skaicius 2 vietoje (X=5, Y=5). FAIL.
+       335) ----------------------Dedamas skaicius 3 vietoje (X=5, Y=5). FAIL.
+       336) ----------------------Dedamas skaicius 4 vietoje (X=5, Y=5). FAIL.
+       337) ----------------------Dedamas skaicius 5 vietoje (X=5, Y=5). FAIL.
+       338) ----------------------Dedamas skaicius 6 vietoje (X=5, Y=5). FAIL.
+       339) ----------------------Dedamas skaicius 7 vietoje (X=5, Y=5). FAIL.
+       340) ----------------------Dedamas skaicius 8 vietoje (X=5, Y=5). FAIL.
+       341) ----------------------Dedamas skaicius 9 vietoje (X=5, Y=5). FAIL, BACKTRACK 1 kartus.
+       342) ---------------------Dedamas skaicius 4 vietoje (X=5, Y=2). FAIL.
+       343) ---------------------Dedamas skaicius 5 vietoje (X=5, Y=2). FAIL.
+       344) ---------------------Dedamas skaicius 6 vietoje (X=5, Y=2). FAIL.
+       345) ---------------------Dedamas skaicius 7 vietoje (X=5, Y=2). FAIL.
+       346) ---------------------Dedamas skaicius 8 vietoje (X=5, Y=2). FAIL.
+       347) ---------------------Dedamas skaicius 9 vietoje (X=5, Y=2). FAIL, BACKTRACK 1 kartus.
+       348) --------------------Dedamas skaicius 5 vietoje (X=5, Y=1). FAIL.
+       349) --------------------Dedamas skaicius 6 vietoje (X=5, Y=1). FAIL.
+       350) --------------------Dedamas skaicius 7 vietoje (X=5, Y=1). FAIL.
+       351) --------------------Dedamas skaicius 8 vietoje (X=5, Y=1). FAIL.
+       352) --------------------Dedamas skaicius 9 vietoje (X=5, Y=1). FAIL, BACKTRACK 1 kartus.
+       353) -------------------Dedamas skaicius 4 vietoje (X=4, Y=9). FAIL.
+       354) -------------------Dedamas skaicius 5 vietoje (X=4, Y=9). FAIL.
+       355) -------------------Dedamas skaicius 6 vietoje (X=4, Y=9). FAIL.
+       356) -------------------Dedamas skaicius 7 vietoje (X=4, Y=9). FAIL.
+       357) -------------------Dedamas skaicius 8 vietoje (X=4, Y=9). FAIL.
+       358) -------------------Dedamas skaicius 9 vietoje (X=4, Y=9). FAIL, BACKTRACK 2 kartus.
+       359) -----------------Dedamas skaicius 3 vietoje (X=4, Y=7). OK.
+       360) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       361) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       362) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       363) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       364) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       365) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       366) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       367) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       368) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). OK.
+       369) -------------------Dedamas skaicius 1 vietoje (X=4, Y=9). FAIL.
+       370) -------------------Dedamas skaicius 2 vietoje (X=4, Y=9). FAIL.
+       371) -------------------Dedamas skaicius 3 vietoje (X=4, Y=9). FAIL.
+       372) -------------------Dedamas skaicius 4 vietoje (X=4, Y=9). FAIL.
+       373) -------------------Dedamas skaicius 5 vietoje (X=4, Y=9). FAIL.
+       374) -------------------Dedamas skaicius 6 vietoje (X=4, Y=9). FAIL.
+       375) -------------------Dedamas skaicius 7 vietoje (X=4, Y=9). FAIL.
+       376) -------------------Dedamas skaicius 8 vietoje (X=4, Y=9). FAIL.
+       377) -------------------Dedamas skaicius 9 vietoje (X=4, Y=9). FAIL, BACKTRACK 2 kartus.
+       378) -----------------Dedamas skaicius 4 vietoje (X=4, Y=7). FAIL.
+       379) -----------------Dedamas skaicius 5 vietoje (X=4, Y=7). FAIL.
+       380) -----------------Dedamas skaicius 6 vietoje (X=4, Y=7). FAIL.
+       381) -----------------Dedamas skaicius 7 vietoje (X=4, Y=7). FAIL.
+       382) -----------------Dedamas skaicius 8 vietoje (X=4, Y=7). FAIL.
+       383) -----------------Dedamas skaicius 9 vietoje (X=4, Y=7). OK.
+       384) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       385) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       386) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       387) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       388) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       389) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       390) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       391) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       392) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). FAIL, BACKTRACK 2 kartus.
+       393) ----------------Dedamas skaicius 6 vietoje (X=4, Y=6). FAIL.
+       394) ----------------Dedamas skaicius 7 vietoje (X=4, Y=6). FAIL.
+       395) ----------------Dedamas skaicius 8 vietoje (X=4, Y=6). FAIL.
+       396) ----------------Dedamas skaicius 9 vietoje (X=4, Y=6). FAIL, BACKTRACK 1 kartus.
+       397) ---------------Dedamas skaicius 7 vietoje (X=4, Y=1). FAIL.
+       398) ---------------Dedamas skaicius 8 vietoje (X=4, Y=1). FAIL.
+       399) ---------------Dedamas skaicius 9 vietoje (X=4, Y=1). FAIL, BACKTRACK 1 kartus.
+       400) --------------Dedamas skaicius 4 vietoje (X=3, Y=8). FAIL.
+       401) --------------Dedamas skaicius 5 vietoje (X=3, Y=8). FAIL.
+       402) --------------Dedamas skaicius 6 vietoje (X=3, Y=8). FAIL.
+       403) --------------Dedamas skaicius 7 vietoje (X=3, Y=8). FAIL.
+       404) --------------Dedamas skaicius 8 vietoje (X=3, Y=8). FAIL.
+       405) --------------Dedamas skaicius 9 vietoje (X=3, Y=8). FAIL, BACKTRACK 1 kartus.
+       406) -------------Dedamas skaicius 6 vietoje (X=3, Y=5). FAIL.
+       407) -------------Dedamas skaicius 7 vietoje (X=3, Y=5). FAIL.
+       408) -------------Dedamas skaicius 8 vietoje (X=3, Y=5). FAIL.
+       409) -------------Dedamas skaicius 9 vietoje (X=3, Y=5). FAIL, BACKTRACK 2 kartus.
+       410) -----------Dedamas skaicius 7 vietoje (X=3, Y=3). FAIL.
+       411) -----------Dedamas skaicius 8 vietoje (X=3, Y=3). FAIL.
+       412) -----------Dedamas skaicius 9 vietoje (X=3, Y=3). FAIL, BACKTRACK 1 kartus.
+       413) ----------Dedamas skaicius 9 vietoje (X=3, Y=2). FAIL, BACKTRACK 2 kartus.
+       414) --------Dedamas skaicius 2 vietoje (X=2, Y=8). FAIL.
+       415) --------Dedamas skaicius 3 vietoje (X=2, Y=8). FAIL.
+       416) --------Dedamas skaicius 4 vietoje (X=2, Y=8). FAIL.
+       417) --------Dedamas skaicius 5 vietoje (X=2, Y=8). FAIL.
+       418) --------Dedamas skaicius 6 vietoje (X=2, Y=8). FAIL.
+       419) --------Dedamas skaicius 7 vietoje (X=2, Y=8). FAIL.
+       420) --------Dedamas skaicius 8 vietoje (X=2, Y=8). FAIL.
+       421) --------Dedamas skaicius 9 vietoje (X=2, Y=8). OK.
+       422) ---------Dedamas skaicius 1 vietoje (X=2, Y=9). OK.
+       423) ----------Dedamas skaicius 1 vietoje (X=3, Y=2). FAIL.
+       424) ----------Dedamas skaicius 2 vietoje (X=3, Y=2). FAIL.
+       425) ----------Dedamas skaicius 3 vietoje (X=3, Y=2). FAIL.
+       426) ----------Dedamas skaicius 4 vietoje (X=3, Y=2). FAIL.
+       427) ----------Dedamas skaicius 5 vietoje (X=3, Y=2). FAIL.
+       428) ----------Dedamas skaicius 6 vietoje (X=3, Y=2). OK.
+       429) -----------Dedamas skaicius 1 vietoje (X=3, Y=3). FAIL.
+       430) -----------Dedamas skaicius 2 vietoje (X=3, Y=3). FAIL.
+       431) -----------Dedamas skaicius 3 vietoje (X=3, Y=3). FAIL.
+       432) -----------Dedamas skaicius 4 vietoje (X=3, Y=3). FAIL.
+       433) -----------Dedamas skaicius 5 vietoje (X=3, Y=3). FAIL.
+       434) -----------Dedamas skaicius 6 vietoje (X=3, Y=3). FAIL.
+       435) -----------Dedamas skaicius 7 vietoje (X=3, Y=3). FAIL.
+       436) -----------Dedamas skaicius 8 vietoje (X=3, Y=3). FAIL.
+       437) -----------Dedamas skaicius 9 vietoje (X=3, Y=3). FAIL, BACKTRACK 1 kartus.
+       438) ----------Dedamas skaicius 7 vietoje (X=3, Y=2). FAIL.
+       439) ----------Dedamas skaicius 8 vietoje (X=3, Y=2). OK.
+       440) -----------Dedamas skaicius 1 vietoje (X=3, Y=3). FAIL.
+       441) -----------Dedamas skaicius 2 vietoje (X=3, Y=3). FAIL.
+       442) -----------Dedamas skaicius 3 vietoje (X=3, Y=3). FAIL.
+       443) -----------Dedamas skaicius 4 vietoje (X=3, Y=3). FAIL.
+       444) -----------Dedamas skaicius 5 vietoje (X=3, Y=3). FAIL.
+       445) -----------Dedamas skaicius 6 vietoje (X=3, Y=3). OK.
+       446) ------------Dedamas skaicius 1 vietoje (X=3, Y=4). FAIL.
+       447) ------------Dedamas skaicius 2 vietoje (X=3, Y=4). FAIL.
+       448) ------------Dedamas skaicius 3 vietoje (X=3, Y=4). FAIL.
+       449) ------------Dedamas skaicius 4 vietoje (X=3, Y=4). FAIL.
+       450) ------------Dedamas skaicius 5 vietoje (X=3, Y=4). FAIL.
+       451) ------------Dedamas skaicius 6 vietoje (X=3, Y=4). FAIL.
+       452) ------------Dedamas skaicius 7 vietoje (X=3, Y=4). FAIL.
+       453) ------------Dedamas skaicius 8 vietoje (X=3, Y=4). FAIL.
+       454) ------------Dedamas skaicius 9 vietoje (X=3, Y=4). OK.
+       455) -------------Dedamas skaicius 1 vietoje (X=3, Y=5). FAIL.
+       456) -------------Dedamas skaicius 2 vietoje (X=3, Y=5). FAIL.
+       457) -------------Dedamas skaicius 3 vietoje (X=3, Y=5). FAIL.
+       458) -------------Dedamas skaicius 4 vietoje (X=3, Y=5). FAIL.
+       459) -------------Dedamas skaicius 5 vietoje (X=3, Y=5). OK.
+       460) --------------Dedamas skaicius 1 vietoje (X=3, Y=8). FAIL.
+       461) --------------Dedamas skaicius 2 vietoje (X=3, Y=8). FAIL.
+       462) --------------Dedamas skaicius 3 vietoje (X=3, Y=8). OK.
+       463) ---------------Dedamas skaicius 1 vietoje (X=4, Y=1). FAIL.
+       464) ---------------Dedamas skaicius 2 vietoje (X=4, Y=1). OK.
+       465) ----------------Dedamas skaicius 1 vietoje (X=4, Y=6). FAIL.
+       466) ----------------Dedamas skaicius 2 vietoje (X=4, Y=6). FAIL.
+       467) ----------------Dedamas skaicius 3 vietoje (X=4, Y=6). OK.
+       468) -----------------Dedamas skaicius 1 vietoje (X=4, Y=7). FAIL.
+       469) -----------------Dedamas skaicius 2 vietoje (X=4, Y=7). FAIL.
+       470) -----------------Dedamas skaicius 3 vietoje (X=4, Y=7). FAIL.
+       471) -----------------Dedamas skaicius 4 vietoje (X=4, Y=7). FAIL.
+       472) -----------------Dedamas skaicius 5 vietoje (X=4, Y=7). FAIL.
+       473) -----------------Dedamas skaicius 6 vietoje (X=4, Y=7). FAIL.
+       474) -----------------Dedamas skaicius 7 vietoje (X=4, Y=7). FAIL.
+       475) -----------------Dedamas skaicius 8 vietoje (X=4, Y=7). FAIL.
+       476) -----------------Dedamas skaicius 9 vietoje (X=4, Y=7). OK.
+       477) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       478) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       479) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       480) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       481) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       482) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       483) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       484) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       485) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). FAIL, BACKTRACK 2 kartus.
+       486) ----------------Dedamas skaicius 4 vietoje (X=4, Y=6). FAIL.
+       487) ----------------Dedamas skaicius 5 vietoje (X=4, Y=6). OK.
+       488) -----------------Dedamas skaicius 1 vietoje (X=4, Y=7). FAIL.
+       489) -----------------Dedamas skaicius 2 vietoje (X=4, Y=7). FAIL.
+       490) -----------------Dedamas skaicius 3 vietoje (X=4, Y=7). OK.
+       491) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       492) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       493) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       494) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       495) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       496) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       497) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       498) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       499) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). FAIL, BACKTRACK 1 kartus.
+       500) -----------------Dedamas skaicius 4 vietoje (X=4, Y=7). FAIL.
+       501) -----------------Dedamas skaicius 5 vietoje (X=4, Y=7). FAIL.
+       502) -----------------Dedamas skaicius 6 vietoje (X=4, Y=7). FAIL.
+       503) -----------------Dedamas skaicius 7 vietoje (X=4, Y=7). FAIL.
+       504) -----------------Dedamas skaicius 8 vietoje (X=4, Y=7). FAIL.
+       505) -----------------Dedamas skaicius 9 vietoje (X=4, Y=7). OK.
+       506) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       507) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       508) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       509) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       510) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       511) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       512) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       513) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       514) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). FAIL, BACKTRACK 2 kartus.
+       515) ----------------Dedamas skaicius 6 vietoje (X=4, Y=6). FAIL.
+       516) ----------------Dedamas skaicius 7 vietoje (X=4, Y=6). FAIL.
+       517) ----------------Dedamas skaicius 8 vietoje (X=4, Y=6). FAIL.
+       518) ----------------Dedamas skaicius 9 vietoje (X=4, Y=6). FAIL, BACKTRACK 1 kartus.
+       519) ---------------Dedamas skaicius 3 vietoje (X=4, Y=1). FAIL.
+       520) ---------------Dedamas skaicius 4 vietoje (X=4, Y=1). FAIL.
+       521) ---------------Dedamas skaicius 5 vietoje (X=4, Y=1). FAIL.
+       522) ---------------Dedamas skaicius 6 vietoje (X=4, Y=1). OK.
+       523) ----------------Dedamas skaicius 1 vietoje (X=4, Y=6). FAIL.
+       524) ----------------Dedamas skaicius 2 vietoje (X=4, Y=6). FAIL.
+       525) ----------------Dedamas skaicius 3 vietoje (X=4, Y=6). OK.
+       526) -----------------Dedamas skaicius 1 vietoje (X=4, Y=7). FAIL.
+       527) -----------------Dedamas skaicius 2 vietoje (X=4, Y=7). OK.
+       528) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       529) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       530) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       531) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       532) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       533) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       534) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       535) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       536) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). FAIL, BACKTRACK 1 kartus.
+       537) -----------------Dedamas skaicius 3 vietoje (X=4, Y=7). FAIL.
+       538) -----------------Dedamas skaicius 4 vietoje (X=4, Y=7). FAIL.
+       539) -----------------Dedamas skaicius 5 vietoje (X=4, Y=7). FAIL.
+       540) -----------------Dedamas skaicius 6 vietoje (X=4, Y=7). FAIL.
+       541) -----------------Dedamas skaicius 7 vietoje (X=4, Y=7). FAIL.
+       542) -----------------Dedamas skaicius 8 vietoje (X=4, Y=7). FAIL.
+       543) -----------------Dedamas skaicius 9 vietoje (X=4, Y=7). OK.
+       544) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       545) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       546) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       547) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       548) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       549) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       550) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       551) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       552) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). FAIL, BACKTRACK 2 kartus.
+       553) ----------------Dedamas skaicius 4 vietoje (X=4, Y=6). FAIL.
+       554) ----------------Dedamas skaicius 5 vietoje (X=4, Y=6). OK.
+       555) -----------------Dedamas skaicius 1 vietoje (X=4, Y=7). FAIL.
+       556) -----------------Dedamas skaicius 2 vietoje (X=4, Y=7). OK.
+       557) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       558) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       559) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       560) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       561) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       562) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       563) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       564) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       565) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). FAIL, BACKTRACK 1 kartus.
+       566) -----------------Dedamas skaicius 3 vietoje (X=4, Y=7). OK.
+       567) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       568) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       569) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       570) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       571) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       572) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       573) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       574) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       575) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). FAIL, BACKTRACK 1 kartus.
+       576) -----------------Dedamas skaicius 4 vietoje (X=4, Y=7). FAIL.
+       577) -----------------Dedamas skaicius 5 vietoje (X=4, Y=7). FAIL.
+       578) -----------------Dedamas skaicius 6 vietoje (X=4, Y=7). FAIL.
+       579) -----------------Dedamas skaicius 7 vietoje (X=4, Y=7). FAIL.
+       580) -----------------Dedamas skaicius 8 vietoje (X=4, Y=7). FAIL.
+       581) -----------------Dedamas skaicius 9 vietoje (X=4, Y=7). OK.
+       582) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       583) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       584) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       585) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       586) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       587) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       588) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       589) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       590) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). FAIL, BACKTRACK 2 kartus.
+       591) ----------------Dedamas skaicius 6 vietoje (X=4, Y=6). FAIL.
+       592) ----------------Dedamas skaicius 7 vietoje (X=4, Y=6). FAIL.
+       593) ----------------Dedamas skaicius 8 vietoje (X=4, Y=6). FAIL.
+       594) ----------------Dedamas skaicius 9 vietoje (X=4, Y=6). FAIL, BACKTRACK 1 kartus.
+       595) ---------------Dedamas skaicius 7 vietoje (X=4, Y=1). FAIL.
+       596) ---------------Dedamas skaicius 8 vietoje (X=4, Y=1). FAIL.
+       597) ---------------Dedamas skaicius 9 vietoje (X=4, Y=1). FAIL, BACKTRACK 1 kartus.
+       598) --------------Dedamas skaicius 4 vietoje (X=3, Y=8). FAIL.
+       599) --------------Dedamas skaicius 5 vietoje (X=3, Y=8). FAIL.
+       600) --------------Dedamas skaicius 6 vietoje (X=3, Y=8). FAIL.
+       601) --------------Dedamas skaicius 7 vietoje (X=3, Y=8). FAIL.
+       602) --------------Dedamas skaicius 8 vietoje (X=3, Y=8). FAIL.
+       603) --------------Dedamas skaicius 9 vietoje (X=3, Y=8). FAIL, BACKTRACK 1 kartus.
+       604) -------------Dedamas skaicius 6 vietoje (X=3, Y=5). FAIL.
+       605) -------------Dedamas skaicius 7 vietoje (X=3, Y=5). FAIL.
+       606) -------------Dedamas skaicius 8 vietoje (X=3, Y=5). FAIL.
+       607) -------------Dedamas skaicius 9 vietoje (X=3, Y=5). FAIL, BACKTRACK 2 kartus.
+       608) -----------Dedamas skaicius 7 vietoje (X=3, Y=3). FAIL.
+       609) -----------Dedamas skaicius 8 vietoje (X=3, Y=3). FAIL.
+       610) -----------Dedamas skaicius 9 vietoje (X=3, Y=3). FAIL, BACKTRACK 1 kartus.
+       611) ----------Dedamas skaicius 9 vietoje (X=3, Y=2). FAIL, BACKTRACK 1 kartus.
+       612) ---------Dedamas skaicius 2 vietoje (X=2, Y=9). FAIL.
+       613) ---------Dedamas skaicius 3 vietoje (X=2, Y=9). FAIL.
+       614) ---------Dedamas skaicius 4 vietoje (X=2, Y=9). FAIL.
+       615) ---------Dedamas skaicius 5 vietoje (X=2, Y=9). FAIL.
+       616) ---------Dedamas skaicius 6 vietoje (X=2, Y=9). FAIL.
+       617) ---------Dedamas skaicius 7 vietoje (X=2, Y=9). FAIL.
+       618) ---------Dedamas skaicius 8 vietoje (X=2, Y=9). FAIL.
+       619) ---------Dedamas skaicius 9 vietoje (X=2, Y=9). FAIL, BACKTRACK 2 kartus.
+       620) -------Dedamas skaicius 5 vietoje (X=2, Y=7). FAIL.
+       621) -------Dedamas skaicius 6 vietoje (X=2, Y=7). FAIL.
+       622) -------Dedamas skaicius 7 vietoje (X=2, Y=7). FAIL.
+       623) -------Dedamas skaicius 8 vietoje (X=2, Y=7). FAIL.
+       624) -------Dedamas skaicius 9 vietoje (X=2, Y=7). OK.
+       625) --------Dedamas skaicius 1 vietoje (X=2, Y=8). OK.
+       626) ---------Dedamas skaicius 1 vietoje (X=2, Y=9). FAIL.
+       627) ---------Dedamas skaicius 2 vietoje (X=2, Y=9). FAIL.
+       628) ---------Dedamas skaicius 3 vietoje (X=2, Y=9). FAIL.
+       629) ---------Dedamas skaicius 4 vietoje (X=2, Y=9). OK.
+       630) ----------Dedamas skaicius 1 vietoje (X=3, Y=2). FAIL.
+       631) ----------Dedamas skaicius 2 vietoje (X=3, Y=2). FAIL.
+       632) ----------Dedamas skaicius 3 vietoje (X=3, Y=2). FAIL.
+       633) ----------Dedamas skaicius 4 vietoje (X=3, Y=2). FAIL.
+       634) ----------Dedamas skaicius 5 vietoje (X=3, Y=2). FAIL.
+       635) ----------Dedamas skaicius 6 vietoje (X=3, Y=2). OK.
+       636) -----------Dedamas skaicius 1 vietoje (X=3, Y=3). FAIL.
+       637) -----------Dedamas skaicius 2 vietoje (X=3, Y=3). FAIL.
+       638) -----------Dedamas skaicius 3 vietoje (X=3, Y=3). FAIL.
+       639) -----------Dedamas skaicius 4 vietoje (X=3, Y=3). FAIL.
+       640) -----------Dedamas skaicius 5 vietoje (X=3, Y=3). FAIL.
+       641) -----------Dedamas skaicius 6 vietoje (X=3, Y=3). FAIL.
+       642) -----------Dedamas skaicius 7 vietoje (X=3, Y=3). FAIL.
+       643) -----------Dedamas skaicius 8 vietoje (X=3, Y=3). FAIL.
+       644) -----------Dedamas skaicius 9 vietoje (X=3, Y=3). FAIL, BACKTRACK 1 kartus.
+       645) ----------Dedamas skaicius 7 vietoje (X=3, Y=2). FAIL.
+       646) ----------Dedamas skaicius 8 vietoje (X=3, Y=2). OK.
+       647) -----------Dedamas skaicius 1 vietoje (X=3, Y=3). FAIL.
+       648) -----------Dedamas skaicius 2 vietoje (X=3, Y=3). FAIL.
+       649) -----------Dedamas skaicius 3 vietoje (X=3, Y=3). FAIL.
+       650) -----------Dedamas skaicius 4 vietoje (X=3, Y=3). FAIL.
+       651) -----------Dedamas skaicius 5 vietoje (X=3, Y=3). FAIL.
+       652) -----------Dedamas skaicius 6 vietoje (X=3, Y=3). OK.
+       653) ------------Dedamas skaicius 1 vietoje (X=3, Y=4). FAIL.
+       654) ------------Dedamas skaicius 2 vietoje (X=3, Y=4). FAIL.
+       655) ------------Dedamas skaicius 3 vietoje (X=3, Y=4). FAIL.
+       656) ------------Dedamas skaicius 4 vietoje (X=3, Y=4). FAIL.
+       657) ------------Dedamas skaicius 5 vietoje (X=3, Y=4). FAIL.
+       658) ------------Dedamas skaicius 6 vietoje (X=3, Y=4). FAIL.
+       659) ------------Dedamas skaicius 7 vietoje (X=3, Y=4). FAIL.
+       660) ------------Dedamas skaicius 8 vietoje (X=3, Y=4). FAIL.
+       661) ------------Dedamas skaicius 9 vietoje (X=3, Y=4). OK.
+       662) -------------Dedamas skaicius 1 vietoje (X=3, Y=5). FAIL.
+       663) -------------Dedamas skaicius 2 vietoje (X=3, Y=5). FAIL.
+       664) -------------Dedamas skaicius 3 vietoje (X=3, Y=5). FAIL.
+       665) -------------Dedamas skaicius 4 vietoje (X=3, Y=5). FAIL.
+       666) -------------Dedamas skaicius 5 vietoje (X=3, Y=5). OK.
+       667) --------------Dedamas skaicius 1 vietoje (X=3, Y=8). FAIL.
+       668) --------------Dedamas skaicius 2 vietoje (X=3, Y=8). FAIL.
+       669) --------------Dedamas skaicius 3 vietoje (X=3, Y=8). OK.
+       670) ---------------Dedamas skaicius 1 vietoje (X=4, Y=1). FAIL.
+       671) ---------------Dedamas skaicius 2 vietoje (X=4, Y=1). OK.
+       672) ----------------Dedamas skaicius 1 vietoje (X=4, Y=6). FAIL.
+       673) ----------------Dedamas skaicius 2 vietoje (X=4, Y=6). FAIL.
+       674) ----------------Dedamas skaicius 3 vietoje (X=4, Y=6). OK.
+       675) -----------------Dedamas skaicius 1 vietoje (X=4, Y=7). FAIL.
+       676) -----------------Dedamas skaicius 2 vietoje (X=4, Y=7). FAIL.
+       677) -----------------Dedamas skaicius 3 vietoje (X=4, Y=7). FAIL.
+       678) -----------------Dedamas skaicius 4 vietoje (X=4, Y=7). FAIL.
+       679) -----------------Dedamas skaicius 5 vietoje (X=4, Y=7). FAIL.
+       680) -----------------Dedamas skaicius 6 vietoje (X=4, Y=7). FAIL.
+       681) -----------------Dedamas skaicius 7 vietoje (X=4, Y=7). FAIL.
+       682) -----------------Dedamas skaicius 8 vietoje (X=4, Y=7). FAIL.
+       683) -----------------Dedamas skaicius 9 vietoje (X=4, Y=7). FAIL, BACKTRACK 1 kartus.
+       684) ----------------Dedamas skaicius 4 vietoje (X=4, Y=6). FAIL.
+       685) ----------------Dedamas skaicius 5 vietoje (X=4, Y=6). OK.
+       686) -----------------Dedamas skaicius 1 vietoje (X=4, Y=7). FAIL.
+       687) -----------------Dedamas skaicius 2 vietoje (X=4, Y=7). FAIL.
+       688) -----------------Dedamas skaicius 3 vietoje (X=4, Y=7). OK.
+       689) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       690) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       691) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       692) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       693) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       694) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       695) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       696) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       697) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). OK.
+       698) -------------------Dedamas skaicius 1 vietoje (X=4, Y=9). FAIL.
+       699) -------------------Dedamas skaicius 2 vietoje (X=4, Y=9). FAIL.
+       700) -------------------Dedamas skaicius 3 vietoje (X=4, Y=9). FAIL.
+       701) -------------------Dedamas skaicius 4 vietoje (X=4, Y=9). FAIL.
+       702) -------------------Dedamas skaicius 5 vietoje (X=4, Y=9). FAIL.
+       703) -------------------Dedamas skaicius 6 vietoje (X=4, Y=9). FAIL.
+       704) -------------------Dedamas skaicius 7 vietoje (X=4, Y=9). FAIL.
+       705) -------------------Dedamas skaicius 8 vietoje (X=4, Y=9). FAIL.
+       706) -------------------Dedamas skaicius 9 vietoje (X=4, Y=9). FAIL, BACKTRACK 2 kartus.
+       707) -----------------Dedamas skaicius 4 vietoje (X=4, Y=7). FAIL.
+       708) -----------------Dedamas skaicius 5 vietoje (X=4, Y=7). FAIL.
+       709) -----------------Dedamas skaicius 6 vietoje (X=4, Y=7). FAIL.
+       710) -----------------Dedamas skaicius 7 vietoje (X=4, Y=7). FAIL.
+       711) -----------------Dedamas skaicius 8 vietoje (X=4, Y=7). FAIL.
+       712) -----------------Dedamas skaicius 9 vietoje (X=4, Y=7). FAIL, BACKTRACK 1 kartus.
+       713) ----------------Dedamas skaicius 6 vietoje (X=4, Y=6). FAIL.
+       714) ----------------Dedamas skaicius 7 vietoje (X=4, Y=6). FAIL.
+       715) ----------------Dedamas skaicius 8 vietoje (X=4, Y=6). FAIL.
+       716) ----------------Dedamas skaicius 9 vietoje (X=4, Y=6). FAIL, BACKTRACK 1 kartus.
+       717) ---------------Dedamas skaicius 3 vietoje (X=4, Y=1). FAIL.
+       718) ---------------Dedamas skaicius 4 vietoje (X=4, Y=1). FAIL.
+       719) ---------------Dedamas skaicius 5 vietoje (X=4, Y=1). FAIL.
+       720) ---------------Dedamas skaicius 6 vietoje (X=4, Y=1). OK.
+       721) ----------------Dedamas skaicius 1 vietoje (X=4, Y=6). FAIL.
+       722) ----------------Dedamas skaicius 2 vietoje (X=4, Y=6). FAIL.
+       723) ----------------Dedamas skaicius 3 vietoje (X=4, Y=6). OK.
+       724) -----------------Dedamas skaicius 1 vietoje (X=4, Y=7). FAIL.
+       725) -----------------Dedamas skaicius 2 vietoje (X=4, Y=7). OK.
+       726) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       727) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       728) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       729) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       730) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       731) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       732) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       733) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       734) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). OK.
+       735) -------------------Dedamas skaicius 1 vietoje (X=4, Y=9). FAIL.
+       736) -------------------Dedamas skaicius 2 vietoje (X=4, Y=9). FAIL.
+       737) -------------------Dedamas skaicius 3 vietoje (X=4, Y=9). FAIL.
+       738) -------------------Dedamas skaicius 4 vietoje (X=4, Y=9). FAIL.
+       739) -------------------Dedamas skaicius 5 vietoje (X=4, Y=9). FAIL.
+       740) -------------------Dedamas skaicius 6 vietoje (X=4, Y=9). FAIL.
+       741) -------------------Dedamas skaicius 7 vietoje (X=4, Y=9). FAIL.
+       742) -------------------Dedamas skaicius 8 vietoje (X=4, Y=9). FAIL.
+       743) -------------------Dedamas skaicius 9 vietoje (X=4, Y=9). FAIL, BACKTRACK 2 kartus.
+       744) -----------------Dedamas skaicius 3 vietoje (X=4, Y=7). FAIL.
+       745) -----------------Dedamas skaicius 4 vietoje (X=4, Y=7). FAIL.
+       746) -----------------Dedamas skaicius 5 vietoje (X=4, Y=7). FAIL.
+       747) -----------------Dedamas skaicius 6 vietoje (X=4, Y=7). FAIL.
+       748) -----------------Dedamas skaicius 7 vietoje (X=4, Y=7). FAIL.
+       749) -----------------Dedamas skaicius 8 vietoje (X=4, Y=7). FAIL.
+       750) -----------------Dedamas skaicius 9 vietoje (X=4, Y=7). FAIL, BACKTRACK 1 kartus.
+       751) ----------------Dedamas skaicius 4 vietoje (X=4, Y=6). FAIL.
+       752) ----------------Dedamas skaicius 5 vietoje (X=4, Y=6). OK.
+       753) -----------------Dedamas skaicius 1 vietoje (X=4, Y=7). FAIL.
+       754) -----------------Dedamas skaicius 2 vietoje (X=4, Y=7). OK.
+       755) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       756) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       757) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       758) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       759) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       760) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       761) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       762) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       763) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). OK.
+       764) -------------------Dedamas skaicius 1 vietoje (X=4, Y=9). FAIL.
+       765) -------------------Dedamas skaicius 2 vietoje (X=4, Y=9). FAIL.
+       766) -------------------Dedamas skaicius 3 vietoje (X=4, Y=9). OK.
+       767) --------------------Dedamas skaicius 1 vietoje (X=5, Y=1). FAIL.
+       768) --------------------Dedamas skaicius 2 vietoje (X=5, Y=1). FAIL.
+       769) --------------------Dedamas skaicius 3 vietoje (X=5, Y=1). FAIL.
+       770) --------------------Dedamas skaicius 4 vietoje (X=5, Y=1). OK.
+       771) ---------------------Dedamas skaicius 1 vietoje (X=5, Y=2). FAIL.
+       772) ---------------------Dedamas skaicius 2 vietoje (X=5, Y=2). FAIL.
+       773) ---------------------Dedamas skaicius 3 vietoje (X=5, Y=2). OK.
+       774) ----------------------Dedamas skaicius 1 vietoje (X=5, Y=5). OK.
+       775) -----------------------Dedamas skaicius 1 vietoje (X=5, Y=8). FAIL.
+       776) -----------------------Dedamas skaicius 2 vietoje (X=5, Y=8). FAIL.
+       777) -----------------------Dedamas skaicius 3 vietoje (X=5, Y=8). FAIL.
+       778) -----------------------Dedamas skaicius 4 vietoje (X=5, Y=8). FAIL.
+       779) -----------------------Dedamas skaicius 5 vietoje (X=5, Y=8). FAIL.
+       780) -----------------------Dedamas skaicius 6 vietoje (X=5, Y=8). FAIL.
+       781) -----------------------Dedamas skaicius 7 vietoje (X=5, Y=8). OK.
+       782) ------------------------Dedamas skaicius 1 vietoje (X=5, Y=9). FAIL.
+       783) ------------------------Dedamas skaicius 2 vietoje (X=5, Y=9). FAIL.
+       784) ------------------------Dedamas skaicius 3 vietoje (X=5, Y=9). FAIL.
+       785) ------------------------Dedamas skaicius 4 vietoje (X=5, Y=9). FAIL.
+       786) ------------------------Dedamas skaicius 5 vietoje (X=5, Y=9). FAIL.
+       787) ------------------------Dedamas skaicius 6 vietoje (X=5, Y=9). FAIL.
+       788) ------------------------Dedamas skaicius 7 vietoje (X=5, Y=9). FAIL.
+       789) ------------------------Dedamas skaicius 8 vietoje (X=5, Y=9). OK.
+       790) -------------------------Dedamas skaicius 1 vietoje (X=6, Y=1). FAIL.
+       791) -------------------------Dedamas skaicius 2 vietoje (X=6, Y=1). OK.
+       792) --------------------------Dedamas skaicius 1 vietoje (X=6, Y=2). FAIL.
+       793) --------------------------Dedamas skaicius 2 vietoje (X=6, Y=2). FAIL.
+       794) --------------------------Dedamas skaicius 3 vietoje (X=6, Y=2). FAIL.
+       795) --------------------------Dedamas skaicius 4 vietoje (X=6, Y=2). FAIL.
+       796) --------------------------Dedamas skaicius 5 vietoje (X=6, Y=2). FAIL.
+       797) --------------------------Dedamas skaicius 6 vietoje (X=6, Y=2). FAIL.
+       798) --------------------------Dedamas skaicius 7 vietoje (X=6, Y=2). FAIL.
+       799) --------------------------Dedamas skaicius 8 vietoje (X=6, Y=2). FAIL.
+       800) --------------------------Dedamas skaicius 9 vietoje (X=6, Y=2). OK.
+       801) ---------------------------Dedamas skaicius 1 vietoje (X=6, Y=3). FAIL.
+       802) ---------------------------Dedamas skaicius 2 vietoje (X=6, Y=3). FAIL.
+       803) ---------------------------Dedamas skaicius 3 vietoje (X=6, Y=3). FAIL.
+       804) ---------------------------Dedamas skaicius 4 vietoje (X=6, Y=3). FAIL.
+       805) ---------------------------Dedamas skaicius 5 vietoje (X=6, Y=3). FAIL.
+       806) ---------------------------Dedamas skaicius 6 vietoje (X=6, Y=3). FAIL.
+       807) ---------------------------Dedamas skaicius 7 vietoje (X=6, Y=3). OK.
+       808) ----------------------------Dedamas skaicius 1 vietoje (X=6, Y=4). FAIL.
+       809) ----------------------------Dedamas skaicius 2 vietoje (X=6, Y=4). FAIL.
+       810) ----------------------------Dedamas skaicius 3 vietoje (X=6, Y=4). OK.
+       811) -----------------------------Dedamas skaicius 1 vietoje (X=6, Y=9). FAIL.
+       812) -----------------------------Dedamas skaicius 2 vietoje (X=6, Y=9). FAIL.
+       813) -----------------------------Dedamas skaicius 3 vietoje (X=6, Y=9). FAIL.
+       814) -----------------------------Dedamas skaicius 4 vietoje (X=6, Y=9). FAIL.
+       815) -----------------------------Dedamas skaicius 5 vietoje (X=6, Y=9). FAIL.
+       816) -----------------------------Dedamas skaicius 6 vietoje (X=6, Y=9). FAIL.
+       817) -----------------------------Dedamas skaicius 7 vietoje (X=6, Y=9). FAIL.
+       818) -----------------------------Dedamas skaicius 8 vietoje (X=6, Y=9). FAIL.
+       819) -----------------------------Dedamas skaicius 9 vietoje (X=6, Y=9). FAIL, BACKTRACK 1 kartus.
+       820) ----------------------------Dedamas skaicius 4 vietoje (X=6, Y=4). FAIL.
+       821) ----------------------------Dedamas skaicius 5 vietoje (X=6, Y=4). FAIL.
+       822) ----------------------------Dedamas skaicius 6 vietoje (X=6, Y=4). FAIL.
+       823) ----------------------------Dedamas skaicius 7 vietoje (X=6, Y=4). FAIL.
+       824) ----------------------------Dedamas skaicius 8 vietoje (X=6, Y=4). FAIL.
+       825) ----------------------------Dedamas skaicius 9 vietoje (X=6, Y=4). FAIL, BACKTRACK 1 kartus.
+       826) ---------------------------Dedamas skaicius 8 vietoje (X=6, Y=3). FAIL.
+       827) ---------------------------Dedamas skaicius 9 vietoje (X=6, Y=3). FAIL, BACKTRACK 2 kartus.
+       828) -------------------------Dedamas skaicius 3 vietoje (X=6, Y=1). FAIL.
+       829) -------------------------Dedamas skaicius 4 vietoje (X=6, Y=1). FAIL.
+       830) -------------------------Dedamas skaicius 5 vietoje (X=6, Y=1). FAIL.
+       831) -------------------------Dedamas skaicius 6 vietoje (X=6, Y=1). FAIL.
+       832) -------------------------Dedamas skaicius 7 vietoje (X=6, Y=1). FAIL.
+       833) -------------------------Dedamas skaicius 8 vietoje (X=6, Y=1). FAIL.
+       834) -------------------------Dedamas skaicius 9 vietoje (X=6, Y=1). FAIL, BACKTRACK 1 kartus.
+       835) ------------------------Dedamas skaicius 9 vietoje (X=5, Y=9). FAIL, BACKTRACK 1 kartus.
+       836) -----------------------Dedamas skaicius 8 vietoje (X=5, Y=8). OK.
+       837) ------------------------Dedamas skaicius 1 vietoje (X=5, Y=9). FAIL.
+       838) ------------------------Dedamas skaicius 2 vietoje (X=5, Y=9). FAIL.
+       839) ------------------------Dedamas skaicius 3 vietoje (X=5, Y=9). FAIL.
+       840) ------------------------Dedamas skaicius 4 vietoje (X=5, Y=9). FAIL.
+       841) ------------------------Dedamas skaicius 5 vietoje (X=5, Y=9). FAIL.
+       842) ------------------------Dedamas skaicius 6 vietoje (X=5, Y=9). FAIL.
+       843) ------------------------Dedamas skaicius 7 vietoje (X=5, Y=9). FAIL.
+       844) ------------------------Dedamas skaicius 8 vietoje (X=5, Y=9). FAIL.
+       845) ------------------------Dedamas skaicius 9 vietoje (X=5, Y=9). FAIL, BACKTRACK 1 kartus.
+       846) -----------------------Dedamas skaicius 9 vietoje (X=5, Y=8). FAIL, BACKTRACK 1 kartus.
+       847) ----------------------Dedamas skaicius 2 vietoje (X=5, Y=5). FAIL.
+       848) ----------------------Dedamas skaicius 3 vietoje (X=5, Y=5). FAIL.
+       849) ----------------------Dedamas skaicius 4 vietoje (X=5, Y=5). FAIL.
+       850) ----------------------Dedamas skaicius 5 vietoje (X=5, Y=5). FAIL.
+       851) ----------------------Dedamas skaicius 6 vietoje (X=5, Y=5). FAIL.
+       852) ----------------------Dedamas skaicius 7 vietoje (X=5, Y=5). FAIL.
+       853) ----------------------Dedamas skaicius 8 vietoje (X=5, Y=5). FAIL.
+       854) ----------------------Dedamas skaicius 9 vietoje (X=5, Y=5). FAIL, BACKTRACK 1 kartus.
+       855) ---------------------Dedamas skaicius 4 vietoje (X=5, Y=2). FAIL.
+       856) ---------------------Dedamas skaicius 5 vietoje (X=5, Y=2). FAIL.
+       857) ---------------------Dedamas skaicius 6 vietoje (X=5, Y=2). FAIL.
+       858) ---------------------Dedamas skaicius 7 vietoje (X=5, Y=2). FAIL.
+       859) ---------------------Dedamas skaicius 8 vietoje (X=5, Y=2). FAIL.
+       860) ---------------------Dedamas skaicius 9 vietoje (X=5, Y=2). FAIL, BACKTRACK 1 kartus.
+       861) --------------------Dedamas skaicius 5 vietoje (X=5, Y=1). FAIL.
+       862) --------------------Dedamas skaicius 6 vietoje (X=5, Y=1). FAIL.
+       863) --------------------Dedamas skaicius 7 vietoje (X=5, Y=1). FAIL.
+       864) --------------------Dedamas skaicius 8 vietoje (X=5, Y=1). FAIL.
+       865) --------------------Dedamas skaicius 9 vietoje (X=5, Y=1). FAIL, BACKTRACK 1 kartus.
+       866) -------------------Dedamas skaicius 4 vietoje (X=4, Y=9). FAIL.
+       867) -------------------Dedamas skaicius 5 vietoje (X=4, Y=9). FAIL.
+       868) -------------------Dedamas skaicius 6 vietoje (X=4, Y=9). FAIL.
+       869) -------------------Dedamas skaicius 7 vietoje (X=4, Y=9). FAIL.
+       870) -------------------Dedamas skaicius 8 vietoje (X=4, Y=9). FAIL.
+       871) -------------------Dedamas skaicius 9 vietoje (X=4, Y=9). FAIL, BACKTRACK 2 kartus.
+       872) -----------------Dedamas skaicius 3 vietoje (X=4, Y=7). OK.
+       873) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       874) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       875) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       876) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       877) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       878) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       879) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       880) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       881) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). OK.
+       882) -------------------Dedamas skaicius 1 vietoje (X=4, Y=9). FAIL.
+       883) -------------------Dedamas skaicius 2 vietoje (X=4, Y=9). FAIL.
+       884) -------------------Dedamas skaicius 3 vietoje (X=4, Y=9). FAIL.
+       885) -------------------Dedamas skaicius 4 vietoje (X=4, Y=9). FAIL.
+       886) -------------------Dedamas skaicius 5 vietoje (X=4, Y=9). FAIL.
+       887) -------------------Dedamas skaicius 6 vietoje (X=4, Y=9). FAIL.
+       888) -------------------Dedamas skaicius 7 vietoje (X=4, Y=9). FAIL.
+       889) -------------------Dedamas skaicius 8 vietoje (X=4, Y=9). FAIL.
+       890) -------------------Dedamas skaicius 9 vietoje (X=4, Y=9). FAIL, BACKTRACK 2 kartus.
+       891) -----------------Dedamas skaicius 4 vietoje (X=4, Y=7). FAIL.
+       892) -----------------Dedamas skaicius 5 vietoje (X=4, Y=7). FAIL.
+       893) -----------------Dedamas skaicius 6 vietoje (X=4, Y=7). FAIL.
+       894) -----------------Dedamas skaicius 7 vietoje (X=4, Y=7). FAIL.
+       895) -----------------Dedamas skaicius 8 vietoje (X=4, Y=7). FAIL.
+       896) -----------------Dedamas skaicius 9 vietoje (X=4, Y=7). FAIL, BACKTRACK 1 kartus.
+       897) ----------------Dedamas skaicius 6 vietoje (X=4, Y=6). FAIL.
+       898) ----------------Dedamas skaicius 7 vietoje (X=4, Y=6). FAIL.
+       899) ----------------Dedamas skaicius 8 vietoje (X=4, Y=6). FAIL.
+       900) ----------------Dedamas skaicius 9 vietoje (X=4, Y=6). FAIL, BACKTRACK 1 kartus.
+       901) ---------------Dedamas skaicius 7 vietoje (X=4, Y=1). FAIL.
+       902) ---------------Dedamas skaicius 8 vietoje (X=4, Y=1). FAIL.
+       903) ---------------Dedamas skaicius 9 vietoje (X=4, Y=1). FAIL, BACKTRACK 1 kartus.
+       904) --------------Dedamas skaicius 4 vietoje (X=3, Y=8). FAIL.
+       905) --------------Dedamas skaicius 5 vietoje (X=3, Y=8). FAIL.
+       906) --------------Dedamas skaicius 6 vietoje (X=3, Y=8). FAIL.
+       907) --------------Dedamas skaicius 7 vietoje (X=3, Y=8). FAIL.
+       908) --------------Dedamas skaicius 8 vietoje (X=3, Y=8). FAIL.
+       909) --------------Dedamas skaicius 9 vietoje (X=3, Y=8). FAIL, BACKTRACK 1 kartus.
+       910) -------------Dedamas skaicius 6 vietoje (X=3, Y=5). FAIL.
+       911) -------------Dedamas skaicius 7 vietoje (X=3, Y=5). FAIL.
+       912) -------------Dedamas skaicius 8 vietoje (X=3, Y=5). FAIL.
+       913) -------------Dedamas skaicius 9 vietoje (X=3, Y=5). FAIL, BACKTRACK 2 kartus.
+       914) -----------Dedamas skaicius 7 vietoje (X=3, Y=3). FAIL.
+       915) -----------Dedamas skaicius 8 vietoje (X=3, Y=3). FAIL.
+       916) -----------Dedamas skaicius 9 vietoje (X=3, Y=3). FAIL, BACKTRACK 1 kartus.
+       917) ----------Dedamas skaicius 9 vietoje (X=3, Y=2). FAIL, BACKTRACK 1 kartus.
+       918) ---------Dedamas skaicius 5 vietoje (X=2, Y=9). FAIL.
+       919) ---------Dedamas skaicius 6 vietoje (X=2, Y=9). FAIL.
+       920) ---------Dedamas skaicius 7 vietoje (X=2, Y=9). FAIL.
+       921) ---------Dedamas skaicius 8 vietoje (X=2, Y=9). FAIL.
+       922) ---------Dedamas skaicius 9 vietoje (X=2, Y=9). FAIL, BACKTRACK 1 kartus.
+       923) --------Dedamas skaicius 2 vietoje (X=2, Y=8). FAIL.
+       924) --------Dedamas skaicius 3 vietoje (X=2, Y=8). FAIL.
+       925) --------Dedamas skaicius 4 vietoje (X=2, Y=8). OK.
+       926) ---------Dedamas skaicius 1 vietoje (X=2, Y=9). OK.
+       927) ----------Dedamas skaicius 1 vietoje (X=3, Y=2). FAIL.
+       928) ----------Dedamas skaicius 2 vietoje (X=3, Y=2). FAIL.
+       929) ----------Dedamas skaicius 3 vietoje (X=3, Y=2). FAIL.
+       930) ----------Dedamas skaicius 4 vietoje (X=3, Y=2). FAIL.
+       931) ----------Dedamas skaicius 5 vietoje (X=3, Y=2). FAIL.
+       932) ----------Dedamas skaicius 6 vietoje (X=3, Y=2). OK.
+       933) -----------Dedamas skaicius 1 vietoje (X=3, Y=3). FAIL.
+       934) -----------Dedamas skaicius 2 vietoje (X=3, Y=3). FAIL.
+       935) -----------Dedamas skaicius 3 vietoje (X=3, Y=3). FAIL.
+       936) -----------Dedamas skaicius 4 vietoje (X=3, Y=3). FAIL.
+       937) -----------Dedamas skaicius 5 vietoje (X=3, Y=3). FAIL.
+       938) -----------Dedamas skaicius 6 vietoje (X=3, Y=3). FAIL.
+       939) -----------Dedamas skaicius 7 vietoje (X=3, Y=3). FAIL.
+       940) -----------Dedamas skaicius 8 vietoje (X=3, Y=3). FAIL.
+       941) -----------Dedamas skaicius 9 vietoje (X=3, Y=3). FAIL, BACKTRACK 1 kartus.
+       942) ----------Dedamas skaicius 7 vietoje (X=3, Y=2). FAIL.
+       943) ----------Dedamas skaicius 8 vietoje (X=3, Y=2). OK.
+       944) -----------Dedamas skaicius 1 vietoje (X=3, Y=3). FAIL.
+       945) -----------Dedamas skaicius 2 vietoje (X=3, Y=3). FAIL.
+       946) -----------Dedamas skaicius 3 vietoje (X=3, Y=3). FAIL.
+       947) -----------Dedamas skaicius 4 vietoje (X=3, Y=3). FAIL.
+       948) -----------Dedamas skaicius 5 vietoje (X=3, Y=3). FAIL.
+       949) -----------Dedamas skaicius 6 vietoje (X=3, Y=3). OK.
+       950) ------------Dedamas skaicius 1 vietoje (X=3, Y=4). FAIL.
+       951) ------------Dedamas skaicius 2 vietoje (X=3, Y=4). FAIL.
+       952) ------------Dedamas skaicius 3 vietoje (X=3, Y=4). FAIL.
+       953) ------------Dedamas skaicius 4 vietoje (X=3, Y=4). FAIL.
+       954) ------------Dedamas skaicius 5 vietoje (X=3, Y=4). FAIL.
+       955) ------------Dedamas skaicius 6 vietoje (X=3, Y=4). FAIL.
+       956) ------------Dedamas skaicius 7 vietoje (X=3, Y=4). FAIL.
+       957) ------------Dedamas skaicius 8 vietoje (X=3, Y=4). FAIL.
+       958) ------------Dedamas skaicius 9 vietoje (X=3, Y=4). OK.
+       959) -------------Dedamas skaicius 1 vietoje (X=3, Y=5). FAIL.
+       960) -------------Dedamas skaicius 2 vietoje (X=3, Y=5). FAIL.
+       961) -------------Dedamas skaicius 3 vietoje (X=3, Y=5). FAIL.
+       962) -------------Dedamas skaicius 4 vietoje (X=3, Y=5). FAIL.
+       963) -------------Dedamas skaicius 5 vietoje (X=3, Y=5). OK.
+       964) --------------Dedamas skaicius 1 vietoje (X=3, Y=8). FAIL.
+       965) --------------Dedamas skaicius 2 vietoje (X=3, Y=8). FAIL.
+       966) --------------Dedamas skaicius 3 vietoje (X=3, Y=8). OK.
+       967) ---------------Dedamas skaicius 1 vietoje (X=4, Y=1). FAIL.
+       968) ---------------Dedamas skaicius 2 vietoje (X=4, Y=1). OK.
+       969) ----------------Dedamas skaicius 1 vietoje (X=4, Y=6). FAIL.
+       970) ----------------Dedamas skaicius 2 vietoje (X=4, Y=6). FAIL.
+       971) ----------------Dedamas skaicius 3 vietoje (X=4, Y=6). OK.
+       972) -----------------Dedamas skaicius 1 vietoje (X=4, Y=7). FAIL.
+       973) -----------------Dedamas skaicius 2 vietoje (X=4, Y=7). FAIL.
+       974) -----------------Dedamas skaicius 3 vietoje (X=4, Y=7). FAIL.
+       975) -----------------Dedamas skaicius 4 vietoje (X=4, Y=7). FAIL.
+       976) -----------------Dedamas skaicius 5 vietoje (X=4, Y=7). FAIL.
+       977) -----------------Dedamas skaicius 6 vietoje (X=4, Y=7). FAIL.
+       978) -----------------Dedamas skaicius 7 vietoje (X=4, Y=7). FAIL.
+       979) -----------------Dedamas skaicius 8 vietoje (X=4, Y=7). FAIL.
+       980) -----------------Dedamas skaicius 9 vietoje (X=4, Y=7). FAIL, BACKTRACK 1 kartus.
+       981) ----------------Dedamas skaicius 4 vietoje (X=4, Y=6). FAIL.
+       982) ----------------Dedamas skaicius 5 vietoje (X=4, Y=6). OK.
+       983) -----------------Dedamas skaicius 1 vietoje (X=4, Y=7). FAIL.
+       984) -----------------Dedamas skaicius 2 vietoje (X=4, Y=7). FAIL.
+       985) -----------------Dedamas skaicius 3 vietoje (X=4, Y=7). OK.
+       986) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+       987) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+       988) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+       989) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+       990) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+       991) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+       992) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+       993) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+       994) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). OK.
+       995) -------------------Dedamas skaicius 1 vietoje (X=4, Y=9). FAIL.
+       996) -------------------Dedamas skaicius 2 vietoje (X=4, Y=9). FAIL.
+       997) -------------------Dedamas skaicius 3 vietoje (X=4, Y=9). FAIL.
+       998) -------------------Dedamas skaicius 4 vietoje (X=4, Y=9). FAIL.
+       999) -------------------Dedamas skaicius 5 vietoje (X=4, Y=9). FAIL.
+      1000) -------------------Dedamas skaicius 6 vietoje (X=4, Y=9). FAIL.
+      1001) -------------------Dedamas skaicius 7 vietoje (X=4, Y=9). FAIL.
+      1002) -------------------Dedamas skaicius 8 vietoje (X=4, Y=9). FAIL.
+      1003) -------------------Dedamas skaicius 9 vietoje (X=4, Y=9). FAIL, BACKTRACK 2 kartus.
+      1004) -----------------Dedamas skaicius 4 vietoje (X=4, Y=7). FAIL.
+      1005) -----------------Dedamas skaicius 5 vietoje (X=4, Y=7). FAIL.
+      1006) -----------------Dedamas skaicius 6 vietoje (X=4, Y=7). FAIL.
+      1007) -----------------Dedamas skaicius 7 vietoje (X=4, Y=7). FAIL.
+      1008) -----------------Dedamas skaicius 8 vietoje (X=4, Y=7). FAIL.
+      1009) -----------------Dedamas skaicius 9 vietoje (X=4, Y=7). FAIL, BACKTRACK 1 kartus.
+      1010) ----------------Dedamas skaicius 6 vietoje (X=4, Y=6). FAIL.
+      1011) ----------------Dedamas skaicius 7 vietoje (X=4, Y=6). FAIL.
+      1012) ----------------Dedamas skaicius 8 vietoje (X=4, Y=6). FAIL.
+      1013) ----------------Dedamas skaicius 9 vietoje (X=4, Y=6). FAIL, BACKTRACK 1 kartus.
+      1014) ---------------Dedamas skaicius 3 vietoje (X=4, Y=1). FAIL.
+      1015) ---------------Dedamas skaicius 4 vietoje (X=4, Y=1). FAIL.
+      1016) ---------------Dedamas skaicius 5 vietoje (X=4, Y=1). FAIL.
+      1017) ---------------Dedamas skaicius 6 vietoje (X=4, Y=1). OK.
+      1018) ----------------Dedamas skaicius 1 vietoje (X=4, Y=6). FAIL.
+      1019) ----------------Dedamas skaicius 2 vietoje (X=4, Y=6). FAIL.
+      1020) ----------------Dedamas skaicius 3 vietoje (X=4, Y=6). OK.
+      1021) -----------------Dedamas skaicius 1 vietoje (X=4, Y=7). FAIL.
+      1022) -----------------Dedamas skaicius 2 vietoje (X=4, Y=7). OK.
+      1023) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+      1024) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+      1025) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+      1026) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+      1027) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+      1028) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+      1029) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+      1030) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+      1031) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). OK.
+      1032) -------------------Dedamas skaicius 1 vietoje (X=4, Y=9). FAIL.
+      1033) -------------------Dedamas skaicius 2 vietoje (X=4, Y=9). FAIL.
+      1034) -------------------Dedamas skaicius 3 vietoje (X=4, Y=9). FAIL.
+      1035) -------------------Dedamas skaicius 4 vietoje (X=4, Y=9). FAIL.
+      1036) -------------------Dedamas skaicius 5 vietoje (X=4, Y=9). FAIL.
+      1037) -------------------Dedamas skaicius 6 vietoje (X=4, Y=9). FAIL.
+      1038) -------------------Dedamas skaicius 7 vietoje (X=4, Y=9). FAIL.
+      1039) -------------------Dedamas skaicius 8 vietoje (X=4, Y=9). FAIL.
+      1040) -------------------Dedamas skaicius 9 vietoje (X=4, Y=9). FAIL, BACKTRACK 2 kartus.
+      1041) -----------------Dedamas skaicius 3 vietoje (X=4, Y=7). FAIL.
+      1042) -----------------Dedamas skaicius 4 vietoje (X=4, Y=7). FAIL.
+      1043) -----------------Dedamas skaicius 5 vietoje (X=4, Y=7). FAIL.
+      1044) -----------------Dedamas skaicius 6 vietoje (X=4, Y=7). FAIL.
+      1045) -----------------Dedamas skaicius 7 vietoje (X=4, Y=7). FAIL.
+      1046) -----------------Dedamas skaicius 8 vietoje (X=4, Y=7). FAIL.
+      1047) -----------------Dedamas skaicius 9 vietoje (X=4, Y=7). FAIL, BACKTRACK 1 kartus.
+      1048) ----------------Dedamas skaicius 4 vietoje (X=4, Y=6). FAIL.
+      1049) ----------------Dedamas skaicius 5 vietoje (X=4, Y=6). OK.
+      1050) -----------------Dedamas skaicius 1 vietoje (X=4, Y=7). FAIL.
+      1051) -----------------Dedamas skaicius 2 vietoje (X=4, Y=7). OK.
+      1052) ------------------Dedamas skaicius 1 vietoje (X=4, Y=8). FAIL.
+      1053) ------------------Dedamas skaicius 2 vietoje (X=4, Y=8). FAIL.
+      1054) ------------------Dedamas skaicius 3 vietoje (X=4, Y=8). FAIL.
+      1055) ------------------Dedamas skaicius 4 vietoje (X=4, Y=8). FAIL.
+      1056) ------------------Dedamas skaicius 5 vietoje (X=4, Y=8). FAIL.
+      1057) ------------------Dedamas skaicius 6 vietoje (X=4, Y=8). FAIL.
+      1058) ------------------Dedamas skaicius 7 vietoje (X=4, Y=8). FAIL.
+      1059) ------------------Dedamas skaicius 8 vietoje (X=4, Y=8). FAIL.
+      1060) ------------------Dedamas skaicius 9 vietoje (X=4, Y=8). OK.
+      1061) -------------------Dedamas skaicius 1 vietoje (X=4, Y=9). FAIL.
+      1062) -------------------Dedamas skaicius 2 vietoje (X=4, Y=9). FAIL.
+      1063) -------------------Dedamas skaicius 3 vietoje (X=4, Y=9). OK.
+      1064) --------------------Dedamas skaicius 1 vietoje (X=5, Y=1). FAIL.
+      1065) --------------------Dedamas skaicius 2 vietoje (X=5, Y=1). FAIL.
+      1066) --------------------Dedamas skaicius 3 vietoje (X=5, Y=1). FAIL.
+      1067) --------------------Dedamas skaicius 4 vietoje (X=5, Y=1). OK.
+      1068) ---------------------Dedamas skaicius 1 vietoje (X=5, Y=2). FAIL.
+      1069) ---------------------Dedamas skaicius 2 vietoje (X=5, Y=2). FAIL.
+      1070) ---------------------Dedamas skaicius 3 vietoje (X=5, Y=2). OK.
+      1071) ----------------------Dedamas skaicius 1 vietoje (X=5, Y=5). OK.
+      1072) -----------------------Dedamas skaicius 1 vietoje (X=5, Y=8). FAIL.
+      1073) -----------------------Dedamas skaicius 2 vietoje (X=5, Y=8). FAIL.
+      1074) -----------------------Dedamas skaicius 3 vietoje (X=5, Y=8). FAIL.
+      1075) -----------------------Dedamas skaicius 4 vietoje (X=5, Y=8). FAIL.
+      1076) -----------------------Dedamas skaicius 5 vietoje (X=5, Y=8). FAIL.
+      1077) -----------------------Dedamas skaicius 6 vietoje (X=5, Y=8). FAIL.
+      1078) -----------------------Dedamas skaicius 7 vietoje (X=5, Y=8). OK.
+      1079) ------------------------Dedamas skaicius 1 vietoje (X=5, Y=9). FAIL.
+      1080) ------------------------Dedamas skaicius 2 vietoje (X=5, Y=9). FAIL.
+      1081) ------------------------Dedamas skaicius 3 vietoje (X=5, Y=9). FAIL.
+      1082) ------------------------Dedamas skaicius 4 vietoje (X=5, Y=9). FAIL.
+      1083) ------------------------Dedamas skaicius 5 vietoje (X=5, Y=9). FAIL.
+      1084) ------------------------Dedamas skaicius 6 vietoje (X=5, Y=9). FAIL.
+      1085) ------------------------Dedamas skaicius 7 vietoje (X=5, Y=9). FAIL.
+      1086) ------------------------Dedamas skaicius 8 vietoje (X=5, Y=9). OK.
+      1087) -------------------------Dedamas skaicius 1 vietoje (X=6, Y=1). FAIL.
+      1088) -------------------------Dedamas skaicius 2 vietoje (X=6, Y=1). OK.
+      1089) --------------------------Dedamas skaicius 1 vietoje (X=6, Y=2). FAIL.
+      1090) --------------------------Dedamas skaicius 2 vietoje (X=6, Y=2). FAIL.
+      1091) --------------------------Dedamas skaicius 3 vietoje (X=6, Y=2). FAIL.
+      1092) --------------------------Dedamas skaicius 4 vietoje (X=6, Y=2). FAIL.
+      1093) --------------------------Dedamas skaicius 5 vietoje (X=6, Y=2). FAIL.
+      1094) --------------------------Dedamas skaicius 6 vietoje (X=6, Y=2). FAIL.
+      1095) --------------------------Dedamas skaicius 7 vietoje (X=6, Y=2). FAIL.
+      1096) --------------------------Dedamas skaicius 8 vietoje (X=6, Y=2). FAIL.
+      1097) --------------------------Dedamas skaicius 9 vietoje (X=6, Y=2). OK.
+      1098) ---------------------------Dedamas skaicius 1 vietoje (X=6, Y=3). FAIL.
+      1099) ---------------------------Dedamas skaicius 2 vietoje (X=6, Y=3). FAIL.
+      1100) ---------------------------Dedamas skaicius 3 vietoje (X=6, Y=3). FAIL.
+      1101) ---------------------------Dedamas skaicius 4 vietoje (X=6, Y=3). FAIL.
+      1102) ---------------------------Dedamas skaicius 5 vietoje (X=6, Y=3). FAIL.
+      1103) ---------------------------Dedamas skaicius 6 vietoje (X=6, Y=3). FAIL.
+      1104) ---------------------------Dedamas skaicius 7 vietoje (X=6, Y=3). OK.
+      1105) ----------------------------Dedamas skaicius 1 vietoje (X=6, Y=4). FAIL.
+      1106) ----------------------------Dedamas skaicius 2 vietoje (X=6, Y=4). FAIL.
+      1107) ----------------------------Dedamas skaicius 3 vietoje (X=6, Y=4). OK.
+      1108) -----------------------------Dedamas skaicius 1 vietoje (X=6, Y=9). FAIL.
+      1109) -----------------------------Dedamas skaicius 2 vietoje (X=6, Y=9). FAIL.
+      1110) -----------------------------Dedamas skaicius 3 vietoje (X=6, Y=9). FAIL.
+      1111) -----------------------------Dedamas skaicius 4 vietoje (X=6, Y=9). OK.
+      1112) ------------------------------Dedamas skaicius 1 vietoje (X=7, Y=2). FAIL.
+      1113) ------------------------------Dedamas skaicius 2 vietoje (X=7, Y=2). OK.
+      1114) -------------------------------Dedamas skaicius 1 vietoje (X=7, Y=5). FAIL.
+      1115) -------------------------------Dedamas skaicius 2 vietoje (X=7, Y=5). FAIL.
+      1116) -------------------------------Dedamas skaicius 3 vietoje (X=7, Y=5). FAIL.
+      1117) -------------------------------Dedamas skaicius 4 vietoje (X=7, Y=5). FAIL.
+      1118) -------------------------------Dedamas skaicius 5 vietoje (X=7, Y=5). FAIL.
+      1119) -------------------------------Dedamas skaicius 6 vietoje (X=7, Y=5). FAIL.
+      1120) -------------------------------Dedamas skaicius 7 vietoje (X=7, Y=5). OK.
+      1121) --------------------------------Dedamas skaicius 1 vietoje (X=7, Y=6). FAIL.
+      1122) --------------------------------Dedamas skaicius 2 vietoje (X=7, Y=6). FAIL.
+      1123) --------------------------------Dedamas skaicius 3 vietoje (X=7, Y=6). OK.
+      1124) ---------------------------------Dedamas skaicius 1 vietoje (X=7, Y=7). FAIL.
+      1125) ---------------------------------Dedamas skaicius 2 vietoje (X=7, Y=7). FAIL.
+      1126) ---------------------------------Dedamas skaicius 3 vietoje (X=7, Y=7). FAIL.
+      1127) ---------------------------------Dedamas skaicius 4 vietoje (X=7, Y=7). OK.
+      1128) ----------------------------------Dedamas skaicius 1 vietoje (X=7, Y=8). FAIL.
+      1129) ----------------------------------Dedamas skaicius 2 vietoje (X=7, Y=8). FAIL.
+      1130) ----------------------------------Dedamas skaicius 3 vietoje (X=7, Y=8). FAIL.
+      1131) ----------------------------------Dedamas skaicius 4 vietoje (X=7, Y=8). FAIL.
+      1132) ----------------------------------Dedamas skaicius 5 vietoje (X=7, Y=8). FAIL.
+      1133) ----------------------------------Dedamas skaicius 6 vietoje (X=7, Y=8). FAIL.
+      1134) ----------------------------------Dedamas skaicius 7 vietoje (X=7, Y=8). FAIL.
+      1135) ----------------------------------Dedamas skaicius 8 vietoje (X=7, Y=8). OK.
+      1136) -----------------------------------Dedamas skaicius 1 vietoje (X=8, Y=1). FAIL.
+      1137) -----------------------------------Dedamas skaicius 2 vietoje (X=8, Y=1). FAIL.
+      1138) -----------------------------------Dedamas skaicius 3 vietoje (X=8, Y=1). FAIL.
+      1139) -----------------------------------Dedamas skaicius 4 vietoje (X=8, Y=1). FAIL.
+      1140) -----------------------------------Dedamas skaicius 5 vietoje (X=8, Y=1). OK.
+      1141) ------------------------------------Dedamas skaicius 1 vietoje (X=8, Y=2). FAIL.
+      1142) ------------------------------------Dedamas skaicius 2 vietoje (X=8, Y=2). FAIL.
+      1143) ------------------------------------Dedamas skaicius 3 vietoje (X=8, Y=2). FAIL.
+      1144) ------------------------------------Dedamas skaicius 4 vietoje (X=8, Y=2). FAIL.
+      1145) ------------------------------------Dedamas skaicius 5 vietoje (X=8, Y=2). FAIL.
+      1146) ------------------------------------Dedamas skaicius 6 vietoje (X=8, Y=2). OK.
+      1147) -------------------------------------Dedamas skaicius 1 vietoje (X=8, Y=3). FAIL.
+      1148) -------------------------------------Dedamas skaicius 2 vietoje (X=8, Y=3). FAIL.
+      1149) -------------------------------------Dedamas skaicius 3 vietoje (X=8, Y=3). FAIL.
+      1150) -------------------------------------Dedamas skaicius 4 vietoje (X=8, Y=3). OK.
+      1151) --------------------------------------Dedamas skaicius 1 vietoje (X=8, Y=5). FAIL.
+      1152) --------------------------------------Dedamas skaicius 2 vietoje (X=8, Y=5). FAIL.
+      1153) --------------------------------------Dedamas skaicius 3 vietoje (X=8, Y=5). FAIL.
+      1154) --------------------------------------Dedamas skaicius 4 vietoje (X=8, Y=5). FAIL.
+      1155) --------------------------------------Dedamas skaicius 5 vietoje (X=8, Y=5). FAIL.
+      1156) --------------------------------------Dedamas skaicius 6 vietoje (X=8, Y=5). FAIL.
+      1157) --------------------------------------Dedamas skaicius 7 vietoje (X=8, Y=5). FAIL.
+      1158) --------------------------------------Dedamas skaicius 8 vietoje (X=8, Y=5). FAIL.
+      1159) --------------------------------------Dedamas skaicius 9 vietoje (X=8, Y=5). OK.
+      1160) ---------------------------------------Dedamas skaicius 1 vietoje (X=8, Y=7). FAIL.
+      1161) ---------------------------------------Dedamas skaicius 2 vietoje (X=8, Y=7). FAIL.
+      1162) ---------------------------------------Dedamas skaicius 3 vietoje (X=8, Y=7). OK.
+      1163) ----------------------------------------Dedamas skaicius 1 vietoje (X=8, Y=8). OK.
+      1164) -----------------------------------------Dedamas skaicius 1 vietoje (X=9, Y=4). FAIL.
+      1165) -----------------------------------------Dedamas skaicius 2 vietoje (X=9, Y=4). FAIL.
+      1166) -----------------------------------------Dedamas skaicius 3 vietoje (X=9, Y=4). FAIL.
+      1167) -----------------------------------------Dedamas skaicius 4 vietoje (X=9, Y=4). OK.
+      1168) ------------------------------------------Dedamas skaicius 1 vietoje (X=9, Y=6). OK.
+      1169) -------------------------------------------Dedamas skaicius 1 vietoje (X=9, Y=7). FAIL.
+      1170) -------------------------------------------Dedamas skaicius 2 vietoje (X=9, Y=7). FAIL.
+      1171) -------------------------------------------Dedamas skaicius 3 vietoje (X=9, Y=7). FAIL.
+      1172) -------------------------------------------Dedamas skaicius 4 vietoje (X=9, Y=7). FAIL.
+      1173) -------------------------------------------Dedamas skaicius 5 vietoje (X=9, Y=7). OK.
+      1174) --------------------------------------------Dedamas skaicius 1 vietoje (X=9, Y=9). FAIL.
+      1175) --------------------------------------------Dedamas skaicius 2 vietoje (X=9, Y=9). FAIL.
+      1176) --------------------------------------------Dedamas skaicius 3 vietoje (X=9, Y=9). FAIL.
+      1177) --------------------------------------------Dedamas skaicius 4 vietoje (X=9, Y=9). FAIL.
+      1178) --------------------------------------------Dedamas skaicius 5 vietoje (X=9, Y=9). FAIL.
+      1179) --------------------------------------------Dedamas skaicius 6 vietoje (X=9, Y=9). FAIL.
+      1180) --------------------------------------------Dedamas skaicius 7 vietoje (X=9, Y=9). FAIL.
+      1181) --------------------------------------------Dedamas skaicius 8 vietoje (X=9, Y=9). FAIL.
+      1182) --------------------------------------------Dedamas skaicius 9 vietoje (X=9, Y=9). OK.
+      1183) Nebera tusciu langeliu.
+
+3 DALIS. Rezultatas.
+
+Sudoku issprendziamas. Zingsniu skaicius 1183.
+
+Sudoku sprendinys
+--------------> Y
+|349|127|865
+|752|638|941
+|186|954|732
+------------
+|618|745|293
+|435|219|678
+|297|386|154
+------------
+|921|573|486
+|564|892|317
+|873|461|529
+|
+V X

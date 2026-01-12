@@ -1,0 +1,4476 @@
+3 uzduotis. 10 variantas. A. Klimasevski. 1 kursas. 5 grupe. 1 pogrupis.
+
+Salyga. Apsilankymas pas psichologą (ADT: eile, ilgas sveikas skaicius). 
+Konsultacijas teikia keli psichologai. Dalis ju (N) formuoja grupes is K zmoniu (grupines terapijos trukme GrT valandu). 
+Kiti (M) priima pacientus individualiai terapijai (trukmė InT valandu). Kiekvienas naujai atėjes pacientas 
+(naujo paciento pasirodymo tikimybė P1, pakartotinai pacientai ateina po tam tikro laiko D) gali pasirinkti individualia 
+terapija (su tikimybe P3) ar grupine terapija (su tikimybe 1 minus P3). Kol susirenka grupe grupinei terapijai, 
+i ja pretenduojantys pacientai turi laukti. Pakartotinai ateje pacientai pas savo psichologa gali rinktis 
+ir mazesnemis grupemis, taciau negali eiti kartu su naujokais. Individualus pacientai sveiksta greiciau nei grupiniai 
+(jiems butina maziau terapiju). Taciau pasitaiko isimciu, kai grupiniai pacientai (tikimybe P2) pasveiksta 
+per H procentu butinu grupiniu terapiju. Individuli terapija kainuoja InK euru, grupine GrK euru.
+
+Koki terapijos metoda turetu pasirinkti pacientas, optimizuodamas savo isteklius, bei kiek ir kokiu psichologu 
+turetu samdyti istaiga?
+
+Simuliavimo trukme 100 val.
+Testas1. Individualiu psichologu 3, grupiniu 2. Individualios terapijos trukme InT=2 val., grupines GrT=5 val. 
+Pacientu skaicius grupeje: nauju K=5 pacientai arba pakartotinu K=3 pacientai. Tikimybe ateiti naujam pacientui 
+P1=70 %. Tikimybe grupiniam pacientui pasveikti greiciau P2=50 % ir H=50 %. Tikimybe naujam pacientui pasirinkti 
+individualia terapija P3=20 %. Pakartotinai pacientas ateiti gali po D=2 val. Pasveikti butina individualiu 
+terapiju: 2, grupiniu: 3. Individualios terapijos kaina InK=20 Eur, grupines GrK=10 Eur.
+Testas2. Kaip Teste1, bet P3=50 %.
+Testas3. Kaip Teste1, bet P3=80 %.
+Studento sukurti testai:
+Testas4. Tik individualus klientai. Kaip Teste 1, bet P1=100 %, P3=100 %.
+Testas5. Tik grupiniai klientai. Kaip Teste 1, bet P1=100 %, P3=0 %.
+
+Protokole bus naudojami trumpiniai:
+  2) Individualus klientas:		   I
+  3) Grupinis klientas:			   G
+  4) Pakartotinis grupinis klientas:	   G(p=(terapiju likutis))
+  5) Individualus psichologas:		   P
+  6) Grupinis psichologas:		   S
+
+
+PIRMOJI DALIS. Pradiniai duomenys
+  1) Simuliavimo trukme:						100 valandu
+  2) Individualiu psichologu skaicius:					  3 individualus psichologai
+  3) Grupiniu psichologu skaicius:					  2 grupiniai psichologai
+  4) Indvidualios terapijos trukme:					  2 valandos
+  5) Grupines terapijos trukme:						  5 valandos
+  6) Klientu skaicius naujoku grupeje:					  5 klientai
+  7) Klientu skaicius pakartotiniu grupeje:				  3 klientai
+  8) Tikimybe ateiti naujam klientui:					 70 %
+  9) Tikimybe grupiniam klientui pasveikti greiciau:			 50 %
+ 10) Pasveikimo greiciau procentas butinu grupiniu terapiju:		 50 %
+ 11) Tikimybe naujam klientui pasirinkti individualia terapija:		 50 %
+ 12) Po kiek laiko gali pakartotinai ateiti klientas:			  2 valandu
+ 13) Pasveikti butina individualiu terapiju:				  2 terapiju
+ 14) Pasveikti butina grupiniu terapiju:				  3 terapiju
+ 15) Individualios terapijos kaina:					 20 Eur
+ 16) Grupines terapijos kaina:						 10 Eur
+
+
+ANTROJI DALIS. Vykdymo zingsniai
+
+T = 0 val.
+ BUSENA_0
+   Naujas klientas I1 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I1 }
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_1
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I1 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 1 val. perioda: 0 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai: tuscia.
+
+
+T = 1 val.
+ BUSENA_1
+   Naujas klientas I2 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I2 }
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_2
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I1 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I2 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I1 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I2 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 2 val. perioda: 20 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai: tuscia.
+
+
+T = 2 val.
+ BUSENA_2
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_3
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I2 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I2 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 3 val. perioda: 40 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai: tuscia.
+
+
+T = 3 val.
+ BUSENA_3
+   Naujas klientas I3 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I3 }
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_4
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I3 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I3 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 4 val. perioda: 40 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai: tuscia.
+
+
+T = 4 val.
+ BUSENA_4
+   Naujas klientas G1 prie duru. Klientas G1 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   Pakartotinis klientas I1 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I1 }
+	Grupines terapijos laukimo eile:
+	   { G1 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_5
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I3 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I1 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I3 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 5 val. perioda: 60 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G1 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai: tuscia.
+
+
+T = 5 val.
+ BUSENA_5
+   Naujas klientas I4 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I4 }
+	Grupines terapijos laukimo eile:
+	   { G1 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_6
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I1 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I4 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I1 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I4 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 6 val. perioda: 80 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G1 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 }
+
+
+T = 6 val.
+ BUSENA_6
+   Naujas klientas I5 prie duru.
+   Pakartotinis klientas I2 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I5 I2 }
+	Grupines terapijos laukimo eile:
+	   { G1 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_7
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I4 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I5 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I4 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I5 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 7 val. perioda: 100 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I2 }
+	Grupines terapijos laukimo eile:
+	   { G1 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 }
+
+
+T = 7 val.
+ BUSENA_7
+   Pakartotinis klientas I4 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I2 I4 }
+	Grupines terapijos laukimo eile:
+	   { G1 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_8
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I5 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I2 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I5 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I2 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 8 val. perioda: 120 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I4 }
+	Grupines terapijos laukimo eile:
+	   { G1 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 }
+
+
+T = 8 val.
+ BUSENA_8
+   Naujas klientas G2 prie duru. Klientas G2 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   Pakartotinis klientas I5 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I4 I5 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_9
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I2 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I4 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I2 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I4 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 9 val. perioda: 140 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I5 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 }
+
+
+T = 9 val.
+ BUSENA_9
+   Naujas klientas G3 prie duru.
+   Pakartotinis klientas I3 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I5 I3 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_10
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I4 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I5 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I4 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I5 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 10 val. perioda: 160 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I3 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 }
+
+
+T = 10 val.
+ BUSENA_10
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I3 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_11
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I5 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I3 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I5 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I3 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 11 val. perioda: 180 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 }
+
+
+T = 11 val.
+ BUSENA_11
+   Naujas klientas I6 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I6 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_12
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I3 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I6 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I3 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I6 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 12 val. perioda: 200 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 }
+
+
+T = 12 val.
+ BUSENA_12
+   Naujas klientas I7 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I7 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_13
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I6 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I7 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I6 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I7 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 13 val. perioda: 220 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 }
+
+
+T = 13 val.
+ BUSENA_13
+   Naujas klientas G4 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_14
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I7 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I7 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 14 val. perioda: 240 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 }
+
+
+T = 14 val.
+ BUSENA_14
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_15
+   1) Klientai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 15 val. perioda: 240 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 }
+
+
+T = 15 val.
+ BUSENA_15
+   Naujas klientas I8 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I8 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_16
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I8 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I8 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 16 val. perioda: 240 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 }
+
+
+T = 16 val.
+ BUSENA_16
+   Naujas klientas I9 prie duru.
+   Pakartotinis klientas I6 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I9 I6 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_17
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I8 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I9 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I8 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I9 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 17 val. perioda: 260 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I6 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 }
+
+
+T = 17 val.
+ BUSENA_17
+   Naujas klientas I10 prie duru.
+   Pakartotinis klientas I8 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I6 I10 I8 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_18
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I9 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I6 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I9 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I6 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 18 val. perioda: 280 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I10 I8 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 }
+
+
+T = 18 val.
+ BUSENA_18
+   Naujas klientas I11 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I10 I8 I11 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_19
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I6 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I10 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I6 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I10 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 19 val. perioda: 300 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I8 I11 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 }
+
+
+T = 19 val.
+ BUSENA_19
+   Naujas klientas I12 prie duru.
+   Pakartotinis klientas I7 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I8 I11 I12 I7 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_20
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I10 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I8 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I10 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I8 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 20 val. perioda: 320 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I11 I12 I7 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 }
+
+
+T = 20 val.
+ BUSENA_20
+   Pakartotinis klientas I10 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I11 I12 I7 I10 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_21
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I8 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I11 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I8 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I11 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 21 val. perioda: 340 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I12 I7 I10 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 }
+
+
+T = 21 val.
+ BUSENA_21
+   Pakartotinis klientas I9 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I12 I7 I10 I9 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_22
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I11 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I12 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I11 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I12 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 22 val. perioda: 360 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I7 I10 I9 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 }
+
+
+T = 22 val.
+ BUSENA_22
+   Naujas klientas I13 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I7 I10 I9 I13 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_23
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I12 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I7 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I12 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I7 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 23 val. perioda: 380 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I10 I9 I13 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 }
+
+
+T = 23 val.
+ BUSENA_23
+   Naujas klientas I14 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I10 I9 I13 I14 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_24
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I7 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I10 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I7 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I10 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 24 val. perioda: 400 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I9 I13 I14 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 }
+
+
+T = 24 val.
+ BUSENA_24
+   Naujas klientas G5 prie duru. Klientas G5 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   Pakartotinis klientas I12 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I9 I13 I14 I12 }
+	Grupines terapijos laukimo eile:
+	   { G1 G2 G3 G4 G5 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_25
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I10 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I9 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G1 pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G2 pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G3 pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G4 pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G5 pas psichologa S1 1-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I10 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I9 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja naujus klientus: G1, G2, G3, G4, G5. 1-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 25 val. perioda: 420 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I13 I14 I12 }
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 }
+
+
+T = 25 val.
+ BUSENA_25
+   Pakartotinis klientas I11 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I13 I14 I12 I11 }
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_26
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I9 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I13 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G1 pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G2 pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G3 pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G4 pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G5 pas psichologa S1 2-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I9 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I13 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja naujus klientus: G1, G2, G3, G4, G5. 2-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 26 val. perioda: 440 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I14 I12 I11 }
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 }
+
+
+T = 26 val.
+ BUSENA_26
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I14 I12 I11 }
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_27
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I13 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I14 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G1 pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G2 pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G3 pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G4 pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G5 pas psichologa S1 3-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I13 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I14 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja naujus klientus: G1, G2, G3, G4, G5. 3-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 27 val. perioda: 460 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I12 I11 }
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 }
+
+
+T = 27 val.
+ BUSENA_27
+   Naujas klientas I15 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I12 I11 I15 }
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_28
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I14 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I12 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G1 pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G2 pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G3 pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G4 pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G5 pas psichologa S1 4-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I14 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I12 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja naujus klientus: G1, G2, G3, G4, G5. 4-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 28 val. perioda: 480 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I11 I15 }
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 }
+
+
+T = 28 val.
+ BUSENA_28
+   Naujas klientas I16 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I11 I15 I16 }
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_29
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I12 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I11 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G1 pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G2 pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G3 pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G4 pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G5 pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I12 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I11 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja naujus klientus: G1, G2, G3, G4, G5. 5-aja valanda is 5 val. +50 Eur
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 70 Eur
+   Istaigos pajamos per 29 val. perioda: 550 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I15 I16 }
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 }
+
+
+T = 29 val.
+ BUSENA_29
+   Naujas klientas G6 prie duru. Klientas G6 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I15 I16 }
+	Grupines terapijos laukimo eile:
+	   { G6 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_30
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I11 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I15 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I11 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I15 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 30 val. perioda: 570 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I16 }
+	Grupines terapijos laukimo eile:
+	   { G6 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 }
+
+
+T = 30 val.
+ BUSENA_30
+   Naujas klientas G7 prie duru. Klientas G7 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   Pakartotinis klientas I14 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I16 I14 }
+	Grupines terapijos laukimo eile:
+	   { G6 G7 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_31
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I15 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I16 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I15 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I16 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 31 val. perioda: 590 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I14 }
+	Grupines terapijos laukimo eile:
+	   { G6 G7 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 }
+
+
+T = 31 val.
+ BUSENA_31
+   Naujas klientas I17 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I14 I17 }
+	Grupines terapijos laukimo eile:
+	   { G6 G7 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_32
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I16 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I14 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I16 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I14 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 32 val. perioda: 610 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I17 }
+	Grupines terapijos laukimo eile:
+	   { G6 G7 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 }
+
+
+T = 32 val.
+ BUSENA_32
+   Pakartotinis klientas I13 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I17 I13 }
+	Grupines terapijos laukimo eile:
+	   { G6 G7 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_33
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I14 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I17 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I14 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I17 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 33 val. perioda: 630 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I13 }
+	Grupines terapijos laukimo eile:
+	   { G6 G7 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 }
+
+
+T = 33 val.
+ BUSENA_33
+   Naujas klientas G8 prie duru. Klientas G8 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I13 }
+	Grupines terapijos laukimo eile:
+	   { G6 G7 G8 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_34
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I17 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I13 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I17 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I13 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 34 val. perioda: 650 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G6 G7 G8 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 }
+
+
+T = 34 val.
+ BUSENA_34
+   Pakartotinis klientas G2(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G6 G7 G8 G2(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_35
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I13 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I13 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 35 val. perioda: 670 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G6 G7 G8 G2(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 }
+
+
+T = 35 val.
+ BUSENA_35
+   Naujas klientas I18 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I18 }
+	Grupines terapijos laukimo eile:
+	   { G6 G7 G8 G2(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_36
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I18 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I18 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 36 val. perioda: 670 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G6 G7 G8 G2(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 }
+
+
+T = 36 val.
+ BUSENA_36
+   Naujas klientas G9 prie duru.
+   Pakartotinis klientas I15 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I15 }
+	Grupines terapijos laukimo eile:
+	   { G6 G7 G8 G2(p=1) G9 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_37
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I18 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I15 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I18 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I15 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 37 val. perioda: 690 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G6 G7 G8 G2(p=1) G9 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 }
+
+
+T = 37 val.
+ BUSENA_37
+   Naujas klientas G10 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G6 G7 G8 G2(p=1) G9 G10 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_38
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I15 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje:
+	   Klientas G6 pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G7 pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G8 pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G9 pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G10 pas psichologa S1 1-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I15 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja naujus klientus: G6, G7, G8, G9, G10. 1-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 38 val. perioda: 710 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G2(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 }
+
+
+T = 38 val.
+ BUSENA_38
+   Naujas klientas G11 prie duru.
+   Pakartotinis klientas I16 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I16 }
+	Grupines terapijos laukimo eile:
+	   { G2(p=1) G11 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_39
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I16 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G6 pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G7 pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G8 pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G9 pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G10 pas psichologa S1 2-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I16 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja naujus klientus: G6, G7, G8, G9, G10. 2-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 39 val. perioda: 710 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G2(p=1) G11 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 }
+
+
+T = 39 val.
+ BUSENA_39
+   Pakartotinis klientas G1(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G2(p=1) G11 G1(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_40
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I16 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje:
+	   Klientas G6 pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G7 pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G8 pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G9 pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G10 pas psichologa S1 3-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I16 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja naujus klientus: G6, G7, G8, G9, G10. 3-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 40 val. perioda: 730 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G2(p=1) G11 G1(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 }
+
+
+T = 40 val.
+ BUSENA_40
+   Naujas klientas G12 prie duru. Klientas G12 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   Pakartotinis klientas I17 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I17 }
+	Grupines terapijos laukimo eile:
+	   { G2(p=1) G11 G1(p=1) G12 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_41
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I17 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G6 pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G7 pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G8 pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G9 pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G10 pas psichologa S1 4-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I17 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja naujus klientus: G6, G7, G8, G9, G10. 4-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 41 val. perioda: 730 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G2(p=1) G11 G1(p=1) G12 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 }
+
+
+T = 41 val.
+ BUSENA_41
+   Naujas klientas G13 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G2(p=1) G11 G1(p=1) G12 G13 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_42
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I17 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje:
+	   Klientas G6 pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G7 pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G8 pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G9 pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G10 pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I17 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja naujus klientus: G6, G7, G8, G9, G10. 5-aja valanda is 5 val. +50 Eur
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 70 Eur
+   Istaigos pajamos per 42 val. perioda: 800 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G2(p=1) G11 G1(p=1) G12 G13 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 }
+
+
+T = 42 val.
+ BUSENA_42
+   Naujas klientas G14 prie duru. Klientas G14 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   Pakartotinis klientas G5(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G2(p=1) G11 G1(p=1) G12 G13 G14 G5(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_43
+   1) Klientai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Klientas G2(p=1) pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G1(p=1) pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G5(p=1) pas psichologa S1 1-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G2, G1, G5. 1-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 43 val. perioda: 800 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G11 G12 G13 G14 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 }
+
+
+T = 43 val.
+ BUSENA_43
+   Naujas klientas G15 prie duru. Klientas G15 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G11 G12 G13 G14 G15 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_44
+   1) Klientai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Klientas G11 pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G12 pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G13 pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G14 pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G15 pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G2(p=1) pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G1(p=1) pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G5(p=1) pas psichologa S1 2-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja naujus klientus: G11, G12, G13, G14, G15. 1-aja valanda is 5 val.
+	   Psichologas S1 aptarnauja pakartotinius klientus: G2, G1, G5. 2-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 44 val. perioda: 800 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 }
+
+
+T = 44 val.
+ BUSENA_44
+   Naujas klientas G16 prie duru.
+   Pakartotinis klientas G9(p=2) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G9(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_45
+   1) Klientai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Klientas G11 pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G12 pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G13 pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G14 pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G15 pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G2(p=1) pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G1(p=1) pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G5(p=1) pas psichologa S1 3-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja naujus klientus: G11, G12, G13, G14, G15. 2-aja valanda is 5 val.
+	   Psichologas S1 aptarnauja pakartotinius klientus: G2, G1, G5. 3-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 45 val. perioda: 800 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G9(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 }
+
+
+T = 45 val.
+ BUSENA_45
+   Naujas klientas G17 prie duru. Klientas G17 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G9(p=2) G17 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_46
+   1) Klientai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Klientas G11 pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G12 pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G13 pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G14 pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G15 pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G2(p=1) pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G1(p=1) pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G5(p=1) pas psichologa S1 4-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja naujus klientus: G11, G12, G13, G14, G15. 3-aja valanda is 5 val.
+	   Psichologas S1 aptarnauja pakartotinius klientus: G2, G1, G5. 4-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 46 val. perioda: 800 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G9(p=2) G17 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 }
+
+
+T = 46 val.
+ BUSENA_46
+   Naujas klientas G18 prie duru. Klientas G18 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   Pakartotinis klientas G8(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G9(p=2) G17 G18 G8(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_47
+   1) Klientai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Klientas G11 pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G12 pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G13 pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G14 pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G15 pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G2(p=0) pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G1(p=0) pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G5(p=0) pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+   2) Psichologai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja naujus klientus: G11, G12, G13, G14, G15. 4-aja valanda is 5 val.
+	   Psichologas S1 aptarnauja pakartotinius klientus: G2, G1, G5. 5-aja valanda is 5 val. +30 Eur
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 30 Eur
+   Istaigos pajamos per 47 val. perioda: 830 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G9(p=2) G17 G18 G8(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 }
+
+
+T = 47 val.
+ BUSENA_47
+   Pakartotinis klientas G10(p=2) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G9(p=2) G17 G18 G8(p=1) G10(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_48
+   1) Klientai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Klientas G11 pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G12 pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G13 pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G14 pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G15 pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G9(p=2) pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G8(p=1) pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G10(p=2) pas psichologa S1 1-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja naujus klientus: G11, G12, G13, G14, G15. 5-aja valanda is 5 val. +50 Eur
+	   Psichologas S1 aptarnauja pakartotinius klientus: G9, G8, G10. 1-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 50 Eur
+   Istaigos pajamos per 48 val. perioda: 880 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 }
+
+
+T = 48 val.
+ BUSENA_48
+   Pakartotinis klientas I18 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I18 }
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_49
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I18 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G9(p=2) pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G8(p=1) pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G10(p=2) pas psichologa S1 2-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I18 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G9, G8, G10. 2-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 49 val. perioda: 880 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 }
+
+
+T = 49 val.
+ BUSENA_49
+   Naujas klientas I19 prie duru.
+   Pakartotinis klientas G3(p=2) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I19 }
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 G3(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_50
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I18 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I19 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G9(p=2) pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G8(p=1) pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G10(p=2) pas psichologa S1 3-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I18 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I19 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G9, G8, G10. 3-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 50 val. perioda: 900 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 G3(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 }
+
+
+T = 50 val.
+ BUSENA_50
+   Pakartotinis klientas G7(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 G3(p=2) G7(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_51
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I19 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje:
+	   Klientas G9(p=2) pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G8(p=1) pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G10(p=2) pas psichologa S1 4-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I19 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G9, G8, G10. 4-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 51 val. perioda: 920 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 G3(p=2) G7(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 }
+
+
+T = 51 val.
+ BUSENA_51
+   Pakartotinis klientas G12(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 G3(p=2) G7(p=1) G12(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_52
+   1) Klientai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Klientas G9(p=1) pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G8(p=0) pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G10(p=1) pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G3(p=2) pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G7(p=1) pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G12(p=1) pas psichologa S2 1-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G9, G8, G10. 5-aja valanda is 5 val. +30 Eur
+	   Psichologas S2 aptarnauja pakartotinius klientus: G3, G7, G12. 1-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 30 Eur
+   Istaigos pajamos per 52 val. perioda: 950 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 }
+
+
+T = 52 val.
+ BUSENA_52
+   Pakartotinis klientas G9(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 G9(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_53
+   1) Klientai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Klientas G3(p=2) pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G7(p=1) pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G12(p=1) pas psichologa S2 2-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja pakartotinius klientus: G3, G7, G12. 2-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 53 val. perioda: 950 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 G9(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 }
+
+
+T = 53 val.
+ BUSENA_53
+   Naujas klientas I20 prie duru.
+   Pakartotinis klientas G15(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I20 }
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 G9(p=1) G15(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_54
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I20 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G3(p=2) pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G7(p=1) pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G12(p=1) pas psichologa S2 3-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I20 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja pakartotinius klientus: G3, G7, G12. 3-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 54 val. perioda: 950 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 G9(p=1) G15(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 }
+
+
+T = 54 val.
+ BUSENA_54
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 G9(p=1) G15(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_55
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I20 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje:
+	   Klientas G3(p=2) pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G7(p=1) pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G12(p=1) pas psichologa S2 4-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I20 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja pakartotinius klientus: G3, G7, G12. 4-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 55 val. perioda: 970 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 G9(p=1) G15(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 }
+
+
+T = 55 val.
+ BUSENA_55
+   Naujas klientas G19 prie duru. Klientas G19 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   Pakartotinis klientas G13(p=2) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 G9(p=1) G15(p=1) G19 G13(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_56
+   1) Klientai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Klientas G3(p=1) pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G7(p=0) pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G12(p=0) pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G9(p=1) pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G15(p=1) pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G13(p=2) pas psichologa S1 1-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja pakartotinius klientus: G3, G7, G12. 5-aja valanda is 5 val. +30 Eur
+	   Psichologas S1 aptarnauja pakartotinius klientus: G9, G15, G13. 1-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 30 Eur
+   Istaigos pajamos per 56 val. perioda: 1000 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 G19 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 }
+
+
+T = 56 val.
+ BUSENA_56
+   Pakartotinis klientas I20 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I20 }
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 G19 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_57
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I20 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G9(p=1) pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G15(p=1) pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G13(p=2) pas psichologa S1 2-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I20 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G9, G15, G13. 2-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 57 val. perioda: 1000 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 G19 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 }
+
+
+T = 57 val.
+ BUSENA_57
+   Naujas klientas G20 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G16 G17 G18 G19 G20 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_58
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I20 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje:
+	   Klientas G16 pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G17 pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G18 pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G19 pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G20 pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G9(p=1) pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G15(p=1) pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G13(p=2) pas psichologa S1 3-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I20 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja naujus klientus: G16, G17, G18, G19, G20. 1-aja valanda is 5 val.
+	   Psichologas S1 aptarnauja pakartotinius klientus: G9, G15, G13. 3-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 58 val. perioda: 1020 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 }
+
+
+T = 58 val.
+ BUSENA_58
+   Naujas klientas I21 prie duru.
+   Pakartotinis klientas G10(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I21 }
+	Grupines terapijos laukimo eile:
+	   { G10(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_59
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I21 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G16 pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G17 pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G18 pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G19 pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G20 pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G9(p=1) pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G15(p=1) pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G13(p=2) pas psichologa S1 4-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I21 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja naujus klientus: G16, G17, G18, G19, G20. 2-aja valanda is 5 val.
+	   Psichologas S1 aptarnauja pakartotinius klientus: G9, G15, G13. 4-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 59 val. perioda: 1020 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G10(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 }
+
+
+T = 59 val.
+ BUSENA_59
+   Naujas klientas I22 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I22 }
+	Grupines terapijos laukimo eile:
+	   { G10(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_60
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I21 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I22 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G16 pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G17 pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G18 pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G19 pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G20 pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G9(p=0) pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G15(p=0) pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G13(p=1) pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I21 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I22 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja naujus klientus: G16, G17, G18, G19, G20. 3-aja valanda is 5 val.
+	   Psichologas S1 aptarnauja pakartotinius klientus: G9, G15, G13. 5-aja valanda is 5 val. +30 Eur
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 50 Eur
+   Istaigos pajamos per 60 val. perioda: 1070 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G10(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 }
+
+
+T = 60 val.
+ BUSENA_60
+   Naujas klientas G21 prie duru. Klientas G21 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   Pakartotinis klientas G4(p=2) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G10(p=1) G21 G4(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_61
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I22 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje:
+	   Klientas G16 pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G17 pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G18 pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G19 pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G20 pas psichologa S2 4-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I22 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja naujus klientus: G16, G17, G18, G19, G20. 4-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 61 val. perioda: 1090 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G10(p=1) G21 G4(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 }
+
+
+T = 61 val.
+ BUSENA_61
+   Naujas klientas I23 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I23 }
+	Grupines terapijos laukimo eile:
+	   { G10(p=1) G21 G4(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_62
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I23 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G16 pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G17 pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G18 pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G19 pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G20 pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I23 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja naujus klientus: G16, G17, G18, G19, G20. 5-aja valanda is 5 val. +50 Eur
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 50 Eur
+   Istaigos pajamos per 62 val. perioda: 1140 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G10(p=1) G21 G4(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 }
+
+
+T = 62 val.
+ BUSENA_62
+   Naujas klientas I24 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I24 }
+	Grupines terapijos laukimo eile:
+	   { G10(p=1) G21 G4(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 S2 }
+
+ VEIKSMAI_63
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I23 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I24 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I23 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I24 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 63 val. perioda: 1160 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G10(p=1) G21 G4(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 }
+
+
+T = 63 val.
+ BUSENA_63
+   Naujas klientas G22 prie duru. Klientas G22 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   Pakartotinis klientas G18(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G10(p=1) G21 G4(p=2) G22 G18(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 S2 }
+
+ VEIKSMAI_64
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I24 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje:
+	   Klientas G10(p=1) pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G4(p=2) pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G18(p=1) pas psichologa S1 1-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I24 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G10, G4, G18. 1-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 64 val. perioda: 1180 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G21 G22 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 }
+
+
+T = 64 val.
+ BUSENA_64
+   Naujas klientas G23 prie duru. Klientas G23 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   Pakartotinis klientas I24 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I24 }
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_65
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I24 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G10(p=1) pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G4(p=2) pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G18(p=1) pas psichologa S1 2-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I24 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G10, G4, G18. 2-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 65 val. perioda: 1180 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 }
+
+
+T = 65 val.
+ BUSENA_65
+   Pakartotinis klientas G6(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 G6(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_66
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I24 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje:
+	   Klientas G10(p=1) pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G4(p=2) pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G18(p=1) pas psichologa S1 3-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I24 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G10, G4, G18. 3-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 66 val. perioda: 1200 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 G6(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 }
+
+
+T = 66 val.
+ BUSENA_66
+   Pakartotinis klientas I21 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I21 }
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 G6(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_67
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I21 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G10(p=1) pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G4(p=2) pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G18(p=1) pas psichologa S1 4-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I21 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G10, G4, G18. 4-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 67 val. perioda: 1200 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 G6(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 }
+
+
+T = 67 val.
+ BUSENA_67
+   Naujas klientas I25 prie duru.
+   Pakartotinis klientas G13(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I25 }
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 G6(p=1) G13(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_68
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I21 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I25 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G10(p=0) pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G4(p=1) pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G18(p=0) pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I21 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I25 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G10, G4, G18. 5-aja valanda is 5 val. +30 Eur
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 50 Eur
+   Istaigos pajamos per 68 val. perioda: 1250 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 G6(p=1) G13(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 }
+
+
+T = 68 val.
+ BUSENA_68
+   Naujas klientas I26 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I26 }
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 G6(p=1) G13(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 S1 }
+
+ VEIKSMAI_69
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I25 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I26 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I25 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I26 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 69 val. perioda: 1270 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 G6(p=1) G13(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 }
+
+
+T = 69 val.
+ BUSENA_69
+   Naujas klientas I27 prie duru.
+   Pakartotinis klientas G14(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I27 }
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 G6(p=1) G13(p=1) G14(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 S1 }
+
+ VEIKSMAI_70
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I26 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I27 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G6(p=1) pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G13(p=1) pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G14(p=1) pas psichologa S2 1-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I26 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I27 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja pakartotinius klientus: G6, G13, G14. 1-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 70 val. perioda: 1290 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 }
+
+
+T = 70 val.
+ BUSENA_70
+   Naujas klientas I28 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I28 }
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_71
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I27 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I28 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G6(p=1) pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G13(p=1) pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G14(p=1) pas psichologa S2 2-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I27 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I28 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja pakartotinius klientus: G6, G13, G14. 2-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 71 val. perioda: 1310 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 }
+
+
+T = 71 val.
+ BUSENA_71
+   Naujas klientas I29 prie duru.
+   Pakartotinis klientas G4(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I29 }
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 G4(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_72
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I28 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I29 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G6(p=1) pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G13(p=1) pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G14(p=1) pas psichologa S2 3-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I28 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I29 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja pakartotinius klientus: G6, G13, G14. 3-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 72 val. perioda: 1330 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 G4(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 }
+
+
+T = 72 val.
+ BUSENA_72
+   Naujas klientas G24 prie duru. Klientas G24 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   Pakartotinis klientas I22 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I22 }
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 G4(p=1) G24 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_73
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I29 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I22 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G6(p=1) pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G13(p=1) pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G14(p=1) pas psichologa S2 4-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I29 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I22 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja pakartotinius klientus: G6, G13, G14. 4-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 73 val. perioda: 1350 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 G4(p=1) G24 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 }
+
+
+T = 73 val.
+ BUSENA_73
+   Pakartotinis klientas I26 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I26 }
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 G4(p=1) G24 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_74
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I22 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I26 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G6(p=0) pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G13(p=0) pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G14(p=0) pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I22 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I26 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja pakartotinius klientus: G6, G13, G14. 5-aja valanda is 5 val. +30 Eur
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 50 Eur
+   Istaigos pajamos per 74 val. perioda: 1400 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 G4(p=1) G24 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 }
+
+
+T = 74 val.
+ BUSENA_74
+   Naujas klientas G25 prie duru.
+   Pakartotinis klientas I19 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I19 }
+	Grupines terapijos laukimo eile:
+	   { G21 G22 G23 G4(p=1) G24 G25 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 S2 }
+
+ VEIKSMAI_75
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I26 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I19 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G21 pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G22 pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G23 pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G24 pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G25 pas psichologa S1 1-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I26 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I19 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja naujus klientus: G21, G22, G23, G24, G25. 1-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 75 val. perioda: 1420 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G4(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 }
+
+
+T = 75 val.
+ BUSENA_75
+   Pakartotinis klientas G16(p=2) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G4(p=1) G16(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_76
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I19 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje:
+	   Klientas G21 pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G22 pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G23 pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G24 pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G25 pas psichologa S1 2-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I19 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja naujus klientus: G21, G22, G23, G24, G25. 2-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 76 val. perioda: 1440 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G4(p=1) G16(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 }
+
+
+T = 76 val.
+ BUSENA_76
+   Naujas klientas I30 prie duru.
+   Pakartotinis klientas I25 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I30 I25 }
+	Grupines terapijos laukimo eile:
+	   { G4(p=1) G16(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_77
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I30 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G21 pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G22 pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G23 pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G24 pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G25 pas psichologa S1 3-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I30 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja naujus klientus: G21, G22, G23, G24, G25. 3-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 77 val. perioda: 1440 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I25 }
+	Grupines terapijos laukimo eile:
+	   { G4(p=1) G16(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 }
+
+
+T = 77 val.
+ BUSENA_77
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I25 }
+	Grupines terapijos laukimo eile:
+	   { G4(p=1) G16(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_78
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I30 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I25 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G21 pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G22 pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G23 pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G24 pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G25 pas psichologa S1 4-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I30 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I25 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja naujus klientus: G21, G22, G23, G24, G25. 4-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 78 val. perioda: 1460 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G4(p=1) G16(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 }
+
+
+T = 78 val.
+ BUSENA_78
+   Pakartotinis klientas G19(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G4(p=1) G16(p=2) G19(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_79
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I25 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje:
+	   Klientas G21 pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G22 pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G23 pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G24 pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G25 pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G4(p=1) pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G16(p=2) pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G19(p=1) pas psichologa S2 1-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I25 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja naujus klientus: G21, G22, G23, G24, G25. 5-aja valanda is 5 val. +50 Eur
+	   Psichologas S2 aptarnauja pakartotinius klientus: G4, G16, G19. 1-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 70 Eur
+   Istaigos pajamos per 79 val. perioda: 1530 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 }
+
+
+T = 79 val.
+ BUSENA_79
+   Naujas klientas G26 prie duru.
+   Pakartotinis klientas G24(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G26 G24(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_80
+   1) Klientai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Klientas G4(p=1) pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G16(p=2) pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G19(p=1) pas psichologa S2 2-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja pakartotinius klientus: G4, G16, G19. 2-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 80 val. perioda: 1530 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G26 G24(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 }
+
+
+T = 80 val.
+ BUSENA_80
+   Pakartotinis klientas G17(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G26 G24(p=1) G17(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_81
+   1) Klientai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Klientas G4(p=1) pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G16(p=2) pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G19(p=1) pas psichologa S2 3-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje: tuscia.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja pakartotinius klientus: G4, G16, G19. 3-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 81 val. perioda: 1530 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G26 G24(p=1) G17(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 }
+
+
+T = 81 val.
+ BUSENA_81
+   Naujas klientas I31 prie duru.
+   Pakartotinis klientas G21(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I31 }
+	Grupines terapijos laukimo eile:
+	   { G26 G24(p=1) G17(p=1) G21(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_82
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I31 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G4(p=1) pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G16(p=2) pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G19(p=1) pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G24(p=1) pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G17(p=1) pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G21(p=1) pas psichologa S1 1-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I31 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja pakartotinius klientus: G4, G16, G19. 4-aja valanda is 5 val.
+	   Psichologas S1 aptarnauja pakartotinius klientus: G24, G17, G21. 1-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 82 val. perioda: 1530 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G26 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 }
+
+
+T = 82 val.
+ BUSENA_82
+   Naujas klientas G27 prie duru. Klientas G27 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   Pakartotinis klientas I23 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I23 }
+	Grupines terapijos laukimo eile:
+	   { G26 G27 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile: tuscia.
+
+ VEIKSMAI_83
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I31 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I23 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G4(p=0) pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G16(p=1) pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G19(p=0) pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G24(p=1) pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G17(p=1) pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G21(p=1) pas psichologa S1 2-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I31 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I23 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja pakartotinius klientus: G4, G16, G19. 5-aja valanda is 5 val. +30 Eur
+	   Psichologas S1 aptarnauja pakartotinius klientus: G24, G17, G21. 2-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 50 Eur
+   Istaigos pajamos per 83 val. perioda: 1580 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G26 G27 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 G4 G19 }
+
+
+T = 83 val.
+ BUSENA_83
+   Naujas klientas G28 prie duru.
+   Pakartotinis klientas G22(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G26 G27 G28 G22(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_84
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I23 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje:
+	   Klientas G24(p=1) pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G17(p=1) pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G21(p=1) pas psichologa S1 3-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I23 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G24, G17, G21. 3-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 84 val. perioda: 1600 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G26 G27 G28 G22(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 G4 G19 I23 }
+
+
+T = 84 val.
+ BUSENA_84
+   Naujas klientas I32 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I32 }
+	Grupines terapijos laukimo eile:
+	   { G26 G27 G28 G22(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_85
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I32 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G24(p=1) pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G17(p=1) pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G21(p=1) pas psichologa S1 4-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I32 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G24, G17, G21. 4-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 85 val. perioda: 1600 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G26 G27 G28 G22(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 G4 G19 I23 }
+
+
+T = 85 val.
+ BUSENA_85
+   Pakartotinis klientas I27 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I27 }
+	Grupines terapijos laukimo eile:
+	   { G26 G27 G28 G22(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_86
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I32 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I27 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G24(p=0) pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G17(p=0) pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G21(p=0) pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I32 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I27 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G24, G17, G21. 5-aja valanda is 5 val. +30 Eur
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 50 Eur
+   Istaigos pajamos per 86 val. perioda: 1650 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G26 G27 G28 G22(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 G4 G19 I23 G24 G17 G21 }
+
+
+T = 86 val.
+ BUSENA_86
+   Naujas klientas G29 prie duru.
+   Pakartotinis klientas I29 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I29 }
+	Grupines terapijos laukimo eile:
+	   { G26 G27 G28 G22(p=1) G29 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 S1 }
+
+ VEIKSMAI_87
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I27 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I29 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I27 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I29 1-aja valanda is 2 val.
+	Grupineje terapijoje: nesusidare grupe.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 87 val. perioda: 1670 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G26 G27 G28 G22(p=1) G29 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 G4 G19 I23 G24 G17 G21 I27 }
+
+
+T = 87 val.
+ BUSENA_87
+   Naujas klientas G30 prie duru. Klientas G30 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   Pakartotinis klientas G23(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G26 G27 G28 G22(p=1) G29 G30 G23(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 S1 }
+
+ VEIKSMAI_88
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I29 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje:
+	   Klientas G26 pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G27 pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G28 pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G29 pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G30 pas psichologa S2 1-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I29 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja naujus klientus: G26, G27, G28, G29, G30. 1-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 88 val. perioda: 1690 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G22(p=1) G23(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 G4 G19 I23 G24 G17 G21 I27 I29 }
+
+
+T = 88 val.
+ BUSENA_88
+   Naujas klientas I33 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I33 }
+	Grupines terapijos laukimo eile:
+	   { G22(p=1) G23(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_89
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I33 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G26 pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G27 pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G28 pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G29 pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G30 pas psichologa S2 2-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I33 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja naujus klientus: G26, G27, G28, G29, G30. 2-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 89 val. perioda: 1690 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G22(p=1) G23(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 G4 G19 I23 G24 G17 G21 I27 I29 }
+
+
+T = 89 val.
+ BUSENA_89
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G22(p=1) G23(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_90
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I33 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje:
+	   Klientas G26 pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G27 pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G28 pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G29 pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G30 pas psichologa S2 3-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I33 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja naujus klientus: G26, G27, G28, G29, G30. 3-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 90 val. perioda: 1710 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G22(p=1) G23(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 G4 G19 I23 G24 G17 G21 I27 I29 }
+
+
+T = 90 val.
+ BUSENA_90
+   Naujas klientas I34 prie duru.
+   Pakartotinis klientas I28 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I34 I28 }
+	Grupines terapijos laukimo eile:
+	   { G22(p=1) G23(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_91
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I34 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G26 pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G27 pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G28 pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G29 pas psichologa S2 4-aja valanda is 5 val.
+	   Klientas G30 pas psichologa S2 4-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I34 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja naujus klientus: G26, G27, G28, G29, G30. 4-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 91 val. perioda: 1710 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I28 }
+	Grupines terapijos laukimo eile:
+	   { G22(p=1) G23(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 G4 G19 I23 G24 G17 G21 I27 I29 }
+
+
+T = 91 val.
+ BUSENA_91
+   Pakartotinis klientas I32 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I28 I32 }
+	Grupines terapijos laukimo eile:
+	   { G22(p=1) G23(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_92
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I34 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I28 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G26 pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G27 pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G28 pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G29 pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+	   Klientas G30 pas psichologa S2 5-aja valanda is 5 val. -10 Eur
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I34 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I28 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja naujus klientus: G26, G27, G28, G29, G30. 5-aja valanda is 5 val. +50 Eur
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 70 Eur
+   Istaigos pajamos per 92 val. perioda: 1780 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I32 }
+	Grupines terapijos laukimo eile:
+	   { G22(p=1) G23(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 G4 G19 I23 G24 G17 G21 I27 I29 }
+
+
+T = 92 val.
+ BUSENA_92
+   Pakartotinis klientas G28(p=2) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I32 }
+	Grupines terapijos laukimo eile:
+	   { G22(p=1) G23(p=1) G28(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 S2 }
+
+ VEIKSMAI_93
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I28 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I32 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G22(p=1) pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G23(p=1) pas psichologa S1 1-aja valanda is 5 val.
+	   Klientas G28(p=2) pas psichologa S1 1-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I28 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I32 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G22, G23, G28. 1-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 93 val. perioda: 1800 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile: tuscia.
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 G4 G19 I23 G24 G17 G21 I27 I29 I28 }
+
+
+T = 93 val.
+ BUSENA_93
+   Naujas klientas G31 prie duru.
+   Pakartotinis klientas G20(p=2) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G31 G20(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_94
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I32 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje:
+	   Klientas G22(p=1) pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G23(p=1) pas psichologa S1 2-aja valanda is 5 val.
+	   Klientas G28(p=2) pas psichologa S1 2-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I32 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G22, G23, G28. 2-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 94 val. perioda: 1820 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G31 G20(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 G4 G19 I23 G24 G17 G21 I27 I29 I28 I32 }
+
+
+T = 94 val.
+ BUSENA_94
+   Naujas klientas I35 prie duru.
+   Pakartotinis klientas G29(p=2) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I35 }
+	Grupines terapijos laukimo eile:
+	   { G31 G20(p=2) G29(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_95
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I35 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G22(p=1) pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G23(p=1) pas psichologa S1 3-aja valanda is 5 val.
+	   Klientas G28(p=2) pas psichologa S1 3-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I35 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G22, G23, G28. 3-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 95 val. perioda: 1820 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G31 G20(p=2) G29(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 G4 G19 I23 G24 G17 G21 I27 I29 I28 I32 }
+
+
+T = 95 val.
+ BUSENA_95
+   Naujas klientas I36 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I36 }
+	Grupines terapijos laukimo eile:
+	   { G31 G20(p=2) G29(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_96
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I35 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	   Klientas I36 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G22(p=1) pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G23(p=1) pas psichologa S1 4-aja valanda is 5 val.
+	   Klientas G28(p=2) pas psichologa S1 4-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I35 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P2 aptarnauja klienta I36 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G22, G23, G28. 4-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 96 val. perioda: 1840 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G31 G20(p=2) G29(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 G4 G19 I23 G24 G17 G21 I27 I29 I28 I32 }
+
+
+T = 96 val.
+ BUSENA_96
+   Naujas klientas I37 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I37 }
+	Grupines terapijos laukimo eile:
+	   { G31 G20(p=2) G29(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S2 }
+
+ VEIKSMAI_97
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I36 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	   Klientas I37 pas psichologa P1 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G22(p=0) pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G23(p=0) pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+	   Klientas G28(p=1) pas psichologa S1 5-aja valanda is 5 val. -10 Eur
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I36 2-aja valanda is 2 val. +20 Eur
+	   Psichologas P1 aptarnauja klienta I37 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S1 aptarnauja pakartotinius klientus: G22, G23, G28. 5-aja valanda is 5 val. +30 Eur
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 50 Eur
+   Istaigos pajamos per 97 val. perioda: 1890 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G31 G20(p=2) G29(p=2) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 G4 G19 I23 G24 G17 G21 I27 I29 I28 I32 G22 G23 }
+
+
+T = 97 val.
+ BUSENA_97
+   Naujas klientas G32 prie duru. Klientas G32 pasveiks greiciau, per 2 terapijas is 3 butinu.
+   Pakartotinis klientas G16(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G31 G20(p=2) G29(p=2) G32 G16(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 }
+	Grupines terapijos laukimo eile:
+	   { S2 S1 }
+
+ VEIKSMAI_98
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I37 pas psichologa P1 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje:
+	   Klientas G20(p=2) pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G29(p=2) pas psichologa S2 1-aja valanda is 5 val.
+	   Klientas G16(p=1) pas psichologa S2 1-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P1 aptarnauja klienta I37 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja pakartotinius klientus: G20, G29, G16. 1-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 98 val. perioda: 1910 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G31 G32 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 G4 G19 I23 G24 G17 G21 I27 I29 I28 I32 G22 G23 }
+
+
+T = 98 val.
+ BUSENA_98
+   Pakartotinis klientas I30 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I30 }
+	Grupines terapijos laukimo eile:
+	   { G31 G32 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P2 P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_99
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I30 pas psichologa P2 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Klientas G20(p=2) pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G29(p=2) pas psichologa S2 2-aja valanda is 5 val.
+	   Klientas G16(p=1) pas psichologa S2 2-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I30 1-aja valanda is 2 val.
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja pakartotinius klientus: G20, G29, G16. 2-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 0 Eur
+   Istaigos pajamos per 99 val. perioda: 1910 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G31 G32 }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 G4 G19 I23 G24 G17 G21 I27 I29 I28 I32 G22 G23 }
+
+
+T = 99 val.
+ BUSENA_99
+   Pakartotinis klientas G30(p=1) prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G31 G32 G30(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+ VEIKSMAI_100
+   1) Klientai:
+	Individualioje terapijoje:
+	   Klientas I30 pas psichologa P2 2-aja valanda is 2 val. -20 Eur
+	Grupineje terapijoje:
+	   Klientas G20(p=2) pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G29(p=2) pas psichologa S2 3-aja valanda is 5 val.
+	   Klientas G16(p=1) pas psichologa S2 3-aja valanda is 5 val.
+   2) Psichologai:
+	Individualioje terapijoje:
+	   Psichologas P2 aptarnauja klienta I30 2-aja valanda is 2 val. +20 Eur
+	Grupineje terapijoje:
+	   Psichologas S2 aptarnauja pakartotinius klientus: G20, G29, G16. 3-aja valanda is 5 val.
+
+ Busena valandos pabaigoje.
+   Istaiga per einamaja valanda uzdirbo: 20 Eur
+   Istaigos pajamos per 100 val. perioda: 1930 Eur
+   1) Klientai:
+	Individualios terapijos laukimo eile: tuscia.
+	Grupines terapijos laukimo eile:
+	   { G31 G32 G30(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+   3) Negriztamai aptarnauti klientai:
+	   { I1 I2 I4 I5 I3 I6 I8 I7 I10 I9 I12 I11 I14 I13 I15 I16 I17 G2 G1 G5 I18 G8 G7 G12 I20 G9 G15 I24 I21 G10 G18 I22 G6 G13 G14 I26 I19 I25 G4 G19 I23 G24 G17 G21 I27 I29 I28 I32 G22 G23 I30 }
+
+
+T = 100 val.
+ BUSENA_100
+   Pakartotinis klientas I37 prie duru.
+   1) Klientai:
+	Individualios terapijos laukimo eile:
+	   { I37 }
+	Grupines terapijos laukimo eile:
+	   { G31 G32 G30(p=1) }
+   2) Psichologai:
+	Individualios terapijos laukimo eile:
+	   { P1 P2 }
+	Grupines terapijos laukimo eile:
+	   { S1 }
+
+
+TRECIOJI DALIS. Rezultatai
+
+Atejusiu klientu skaicius:								   69 klientai
+Individualias terapijas lankanciu klientu skaicius:					   37 klientai
+Grupines terapijas lankanciu klientu skaicius:						   32 klientai
+
+Pasveikusiu klientu skaicius:								   51 klientas
+Individualiose terapijose pasveikusiu klientu skaicius:					   31 klientas
+Grupinese terapijose pasveikusiu klientu skaicius:					   20 klientu
+
+Dar galutinai nepasveikusiu klientu skaicius:						   18 klientai
+Individualias terapijas lankanciu dar galutinai nepasveikusiu klientu skaicius:		    6 klientai
+Grupines terapijas lankanciu dar galutinai nepasveikusiu klientu skaicius:		   12 klientai
+
+Individualiu galutinai pasveikusiu klientu procentas is visu individualiu klientu:	   83 %
+Grupiniu galutinai pasveikusiu klientu procentas is visu grupiniu klieientu:		   62 %
+
+1) ISVADA: Isgyjimo atzvilgiu klientas turetu rinktis individualu terapijos metoda.
+
+Galutinai pasveikusiu klientu islaidos:							 1680 Eur
+Individualias terapijas lankiusiu ir galutinai pasveikusiu klientu islaidos:		 1240 Eur
+Grupines terapijas lankiusiu ir galutinai pasveikusiu klientu islaidos:			  440 Eur
+
+Galutinai pasveikusiu klientu islaidu vidurkis:						   32 Eur
+Individualiu galutinai pasveikusiu klientu islaidu vidurkis:				   40 Eur
+Grupiniu galutinai pasveikusiu klientu islaidu vidurkis:				   22 Eur
+
+2) ISVADA: Piniginiu sanaudu atzvilgiu klientas turetu rinktis grupini terapijos metoda.
+
+Istaigos uzdarbis:									 1930 Eur
+Individualiu terapiju uzdarbis:								 1360 Eur
+Grupiniu terapiju uzdarbis:								  570 Eur
+
+3) ISVADA: Istaigai apsimoka tureti daugiau individualiu psichologu.
+
+Vidutinis vieno psicholgo uzdarbis:							  482 Eur
+Vidutinis individualiai su klientais dirbancio psichologo uzdarbis:			  680 Eur
+Vidutinis grupemis su klientais dirbancio psichologo uzdarbis:				  285 Eur
+
+4) ISVADA: Psichologams labiau apsimoka su klientais dirbti individualiai.
+
+Vidutiniskai eileje laukianciu individualiu klientu skaicius:				    0 klientu
+Vidutiniskai eileje laukianciu grupiniu klientu skaicius:				    2 klientai
+
+5) ISVADA: Istaigai papildomai individualiu psichologu nereikia.
+6) ISVADA: Istaigai dar reiktu bent 1 grupinio psichologo.
