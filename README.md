@@ -12,7 +12,7 @@ I broke the programmer's sacred code and gave variables Lithuanian names. I just
 My BIG INT does sum, subtraction, division, multiplication, and everything with negative numbers too.
 
 ### Sudoku
-Here I wrote at least the code in English, because Professor V. Čyras only looks at the protocols, not the code.
+Here I wrote at least the code in English, because I learned from experience that Professor V. Čyras only looks at the protocols, not the code.
 
 The program solves Sudoku by brute-forcing and using backtracking. Čyras cared only for protocols, so they are quite refined.
 
