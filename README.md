@@ -1,5 +1,5 @@
 # Algorithms-Data-Structures
-**2024 Spring Semester**
+**2023/2024 Spring Semester**
 
 **Course Coordinators:**
 - Vytautas Valaitis, Asist., Dr.
